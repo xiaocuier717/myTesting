@@ -1,8 +1,156 @@
 {
- "updated": "2026-11-27T08:35:49+00:00",
- "new_today": 2,
+ "updated": "2026-11-29T07:28:44+00:00",
+ "new_today": 7,
  "errors": [],
  "papers": [
+  {
+   "id": "doi:10.3389/fphar.2026.2019493",
+   "title": "Molecular mechanisms of DEHP-associated neuroblastoma: an integrated network toxicology and molecular experimental investigation",
+   "abstract": "Objective The study aimed to investigate the molecular mechanisms underlying neuroblastoma (NB) associated with Di(2-ethylhexyl) phthalate (DEHP) exposure. Methods DEHP-related target genes were downloaded from public databases. Differential expression analysis and WGCNA were performed to identify NB-related target genes. Enrichment analysis was performed to reveal the function of DEHP-associated NB target genes. Then, machine learning was performed to identify the core genes, the binding ability between DEHP and core genes was predicted by molecular docking. Finally, the protein expression and the effects of the top core gene in NB cell proliferation, migration, and invasion were validated. Results In this study, 24 DEHP-associated genes linked to the MYCN -amplified NB subtype were identified. Enrichment analysis indicated that these genes primarily associated with GABA−gated chloride ion channel activity, GABA receptor activity, and chemical carcinogenesis −reactive oxygen species. The machine learning results showed that seven genes (ALKBH2, CAD, ELOVL6, MAPK11, SGK2, PHGDH, GABRA5) in the random forest (RF) model were the core genes of DEHP affecting NB. SHAP analysis demonstrated PHGDH exerted the greatest contribution among these genes. Molecular docking predicted favourable binding interactions between DEHP and all seven hub genes. Experiments showed that PHGDH protein levels were significantly higher in MYCN -amplified NB tissues. After treatment of NB cells with the PHGDH inhibitor NCT-503, the proliferation, migration, and invasion abilities of NB cells were inhibited. Conclusion Our findings suggest that DEHP may be correlated with the progression of MYCN -amplified NB. PHGDH and relevant downstream signalling pathways represent candidate mediators.",
+   "authors": [
+    "Jingru Huang",
+    "Suwen Li",
+    "Lijian Cao",
+    "Siyi Yang",
+    "Shan Wang"
+   ],
+   "published": "2026-11-27",
+   "url": "https://doi.org/10.3389/fphar.2026.2019493",
+   "pdf": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.2019493/pdf",
+   "venue": "Frontiers in Pharmacology",
+   "source": "OpenAlex",
+   "tags": [],
+   "score": 0,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "doi:10.1002/cta.70712",
+   "title": "Device‐Level Synthesis of Mixed‐Signal CMOS In‐Memory‐Computing Circuits for Binarized CNNs",
+   "abstract": "This paper presents an electronic design automation methodology for translating binarized convolutional neural networks into hierarchical, device‐level mixed‐signal CMOS schematics. The proposed design flow parses high‐level network descriptions and weights, maps the resulting layers and filters onto a parameterized library of in‐memory‐computing SRAM‐based circuit blocks, and automatically generates both the target schematic hierarchy and the corresponding simulation testbench in Cadence Virtuoso through a SKILL implementation. The methodology is intended to close the gap between algorithm‐level quantized neural‐network design and transistor‐level mixed‐signal implementation, where manual schematic construction remains slow and error‐prone. As a case study, a compact MNIST binarized CNN is synthesized in a 180‐nm CMOS technology using two architectural mappings: a flash implementation optimized for throughput and a pipelined implementation optimized for silicon area and sensor‐aligned line processing. The generated schematics contain up to 465,696 10T SRAM computing cells and 51,744 convolution masks in the flash configuration, and 16,632 6T–10T computing cells and 1848 convolution masks in the pipelined configuration. Simulation‐based estimates are reported for latency, throughput, energy, and silicon area, illustrating how the tool enables early mixed‐signal design‐space exploration before layout generation.",
+   "authors": [
+    "Francisco Javier Andreo-Oliver",
+    "Ginés Doménech‐Asensi",
+    "José Ángel Díaz‐Madrid"
+   ],
+   "published": "2026-11-26",
+   "url": "https://doi.org/10.1002/cta.70712",
+   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cta.70712",
+   "venue": "International Journal of Circuit Theory and Applications",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片"
+   ],
+   "score": 5,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "doi:10.1016/j.jmsy.2026.11.004",
+   "title": "Design-to-Plan: A large language model-based multi-agent framework for manufacturing process planning from 3D CAD models and 2D engineering drawings",
+   "abstract": "",
+   "authors": [
+    "Muhammad Tayyab Khan",
+    "Lequn Chen",
+    "Wenhe Feng",
+    "Seung Ki Moon"
+   ],
+   "published": "2026-11-26",
+   "url": "https://doi.org/10.1016/j.jmsy.2026.11.004",
+   "pdf": "https://arxiv.org/pdf/2608.24039",
+   "venue": "Journal of Manufacturing Systems",
+   "source": "OpenAlex",
+   "tags": [
+    "LLM/智能体"
+   ],
+   "score": 1,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2611.32255",
+   "title": "TimeTravelContainer: A Live Forking Sandbox for Stateful Agent Exploration",
+   "abstract": "LLM agents that drive stateful tools (e.g., interactive shells, design environments, simulation engines) frequently need to clone, backtrack, and parallelize live sessions to support exploration. However, cloning a live session today requires serializing the tool's in-memory state to disk or relaunching from scratch, both prohibitively slow for interactive exploration. Existing agent sandboxes based on microVMs or kernel patches either serialize full guest memory to storage or require privileged deployment, limiting use on shared compute farms, personal computers, and other restricted environments. We present TimeTravelContainer (TTC), a rootless container runtime that live-forks an entire running container, including processes, memory, filesystem, and network, with copy-on-write (CoW) semantics. Because the bulk of a tool session's memory is typically read-only after the fork point, clones share it automatically and only diverged pages consume additional memory. TTC requires no kernel modifications, hardware virtualization, or root privileges, and runs on all major platforms including Linux, macOS (Apple Silicon), and Windows (WSL 2), making it deployable as a portable foundation for agent harnesses. We evaluate TTC on two agentic electronic design automation (EDA) flows as representative stateful-tool workloads: MAGE (Innovus) and EvoDRC (KLayout). TTC achieves 84.1$\\times$ environment cloning speedup, 31--72% memory reduction, and 1.7--9.4$\\times$ end-to-end speedup, demonstrating that live forking removes a scaling barrier for agent-driven exploration of stateful tool environments.",
+   "authors": [
+    "Zizheng Guo",
+    "Yanqing Zhang",
+    "Nathaniel Pinckney",
+    "Cunxi Yu",
+    "Brucek Khailany"
+   ],
+   "published": "2026-11-24",
+   "url": "https://doi.org/10.48550/arxiv.2611.32255",
+   "pdf": "https://arxiv.org/pdf/2611.32255",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2611.31674",
+   "title": "Translation Validation of SystemVerilog-to-SystemC RTL Conversion by Reading the Generated C++",
+   "abstract": "SystemC models of register-transfer level (RTL) designs are used for virtual platforms, firmware bring-up and simulation without a commercial license, and more of them now come from translators and language models. A wrong model usually compiles, and it usually agrees with the RTL. SystemVerilog evaluates an 8-bit sum in 8 bits while C++ evaluates it in 64, so a translation that forgets one truncation keeps a carry the RTL drops, and only inputs near the top of the range show it. I built svcc, an open-source SystemVerilog-to-SystemC converter, and my first check of its output read the generated C++ with SystemVerilog's rules. That check passed two wrong models. The check that replaced it gives the generated header the meaning C++17 and SystemC give it and turns undefined behavior into proof obligations. It prints what it read as SystemVerilog with every width change explicit, then proves that equivalent to a netlist of the source by induction over registers matched by name. On 50 author-written designs it proves 45 and reports 5 as outside its model. In a mutation experiment it accepted none of the 17 mutants that compiled SystemC showed to be wrong. Of 2,184 modules from 16 open-source code bases, 1,185 conversions match Verilator in random co-simulation and the check proves 600 of them. The same runs found defects in the front end, in svcc and in Verilator.",
+   "authors": [
+    "Mayur Kubavat"
+   ],
+   "published": "2026-11-23",
+   "url": "https://doi.org/10.48550/arxiv.2611.31674",
+   "pdf": "https://arxiv.org/pdf/2611.31674",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片"
+   ],
+   "score": 5,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2611.29461",
+   "title": "LLM-Assisted Verilog Code Refinement for Efficient RTL Clock Gating",
+   "abstract": "RTL clock gating is a popular technique for reducing clock power at the early design stage. Iterative updates of Verilog code, clock-gating inference, and analysis of clock-gating efficiency (CGE) are time-consuming and pose challenges to RTL designers. LLM-assisted automatic refinement of Verilog code for improving CGE is proposed. Since CGE and power depend on switching activity, LLMs generate Idle, Typical, and Peak workloads of the design, one of which is selected by the user as the optimization target. Four LLM clock-gating agents, each given a guideline for a particular clock-gating technique, then sequentially refine the Verilog code, focusing on the registers with low flop-gating efficiency (FGE) under the selected workload. Code updates are accepted only if they are functionally equivalent and reduce post-synthesis power without violating area and timing constraints. Experimental results with five RTL designs show an average FGE improvement of 12.1 percentage points and an average power reduction of 23.6% (up to 59.3%) under the selected workloads, compared to the original Verilog code, outperforming a commercial tool and an LLM baseline, which achieve average power reductions of only 4.1% and 8.6%, respectively.",
+   "authors": [
+    "Geuna Chang",
+    "Seohyun Kim",
+    "Youngsoo Shin"
+   ],
+   "published": "2026-11-22",
+   "url": "https://doi.org/10.48550/arxiv.2611.29461",
+   "pdf": "https://arxiv.org/pdf/2611.29461",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 2,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2611.28617",
+   "title": "VeriLadder: A Multi-Agent Specification Refinement System for Tool-Verified Verilog Datasets",
+   "abstract": "Training data is a bottleneck in AI, especially for large language models (LLMs) that write Verilog, because register-transfer-level (RTL) code is rarely published and existing datasets mostly check code for syntax, not instruction correctness. This paper presents VeriLadder, a five-level Verilog dataset, and the multi-agent framework that builds it, in which LLM agents write and revise specifications, and EDA tools (a synthesizer and a formal equivalence checker) decide what is accepted. Its levels follow an engineer's checks. Level 1 labels designs from two large Verilog corpora, namely RTLCoder and PyraNet, with synthesis results, failure causes, critical warnings and post-synthesis metrics. 28% of RTLCoder designs fail synthesis and are kept as negatives. Level 2 grades each instruction on four specification qualities, and low grades predict failed rebuilds. Level 3 rewrites each instruction into a refined specification and accepts it only if an LLM from another model family, reading only that specification, writes a circuit formally equivalent to the original. This raises the share of rebuildable designs from 26.1% to 78.2%, keeping every failed specification with its counterexample. Levels 4 and 5 add verified paraphrases and one-fact variants, hard negatives that differ only in one behavior from the verified design. VeriLadder labels the synthesizability of 716,627 designs and, from RTLCoder, provides 11,247 refined specifications, 32,393 paraphrases and 8,397 one-fact variants. Fine-tuning Qwen2.5-Coder-7B-Instruct on VeriLadder raises functional pass@1 from 31.7% to 50.0% on VerilogEval v2 and from 35.0% to 45.2% on RTLLM v2. The dataset and fine-tuned models are publicly available.",
+   "authors": [
+    "Saeid Rajabi",
+    "Chengmo Yang",
+    "Satwik Patnaik"
+   ],
+   "published": "2026-11-21",
+   "url": "https://doi.org/10.48550/arxiv.2611.28617",
+   "pdf": "https://arxiv.org/pdf/2611.28617",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-11-29"
+  },
   {
    "id": "doi:10.1111/cgf.70660",
    "title": "Reward‐Driven Learning of Concise CAD Command Sequences From Point Clouds",
