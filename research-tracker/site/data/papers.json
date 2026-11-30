@@ -1,8 +1,181 @@
 {
- "updated": "2026-11-29T07:28:44+00:00",
+ "updated": "2026-11-30T08:24:42+00:00",
  "new_today": 7,
  "errors": [],
  "papers": [
+  {
+   "id": "arxiv:2611.37679",
+   "title": "ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory",
+   "abstract": "Register-transfer level (RTL) code must be both functionally correct and physically efficient in timing, area, and energy, yet LLM-based RTL agents draft plausible designs without being able to certify correctness or reliably guide repair. We present ChipArc, an auditable multi-agent framework in which models propose RTL and diagnose failures while a deterministic controller verifies each candidate and promotes only strictly verified improvements, recording every decision for offline audit. A key design choice is a single verifier-gated global memory shared across concurrent agents: each stores a bounded record of an evaluated repair (hypothesis, change, and verifier-measured outcome), so agents reuse one another's verified experiences across tasks, while excluding current-task and hidden assets (e.g., golden references). Using Kimi K3, ChipArc solves 89 of 92 tasks in CVDP's non-commercial agentic code-generation subset at the lowest mean model cost per pass among the evaluated systems. On the 43 verifier-valid ChipBench Verilog-generation tasks, it solves a mean of 38 tasks, compared with 34 for ACE-RTL and 27 for MAGE. A controlled ablation shows the shared memory raises repair coverage by about 12%. Finally, we carry the same verifier-controlled discipline all the way to physical optimization of a GCD/RSA accelerator, reporting reductions in area, delay, and energy; a bounded formal gate also exposes a protocol bug that both the functional harness and a separate 24-test regression miss.",
+   "authors": [
+    "Kaili Wang",
+    "Ben Stoffelen",
+    "Alejandra Lopez de Aberasturi Gomez",
+    "Diederik M. Roijers",
+    "Ludovic Denoyer",
+    "Joyjit Kundu"
+   ],
+   "published": "2026-11-27",
+   "url": "https://arxiv.org/abs/2611.37679",
+   "pdf": "https://arxiv.org/pdf/2611.37679v1",
+   "venue": "arXiv cs.AR, cs.AI, cs.MA",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "arxiv:2611.37262",
+   "title": "CAD-from-Code: A Programmatic Data Engine for CAD Synthesis and Deterministic Evaluation",
+   "abstract": "High-quality data for 3D computer-aided design (CAD) are difficult to scale because geometry, engineering drawings, annotations, and assembly semantics are often created separately. We introduce CAD-from-Code, a programmatic data engine that compiles shared executable recipes and random seeds into validated boundary-representation (B-Rep) parts, dimensioned drawings, structured annotations, and multi-part assemblies. This shared generative specification defines ground truth, controls geometric complexity and diversity, and enables deterministic replay and provenance tracing. Stage-wise validation checks verify geometric validity, task consistency, and assembly constraints. The framework rapidly generates feature-rich cases with higher average geometric complexity than the expert reference sample, without per-case expert design or LLM-generated reference answers. We construct benchmark covering 3D CAD reconstruction, annotation recovery, and assembly, with a deterministic offline evaluator requiring no LLM judges. Six LLM-based agents achieve overall scores of 0.293-0.727, revealing differences in model capabilities. On reconstruction tasks, synthetic and expert-designed cases yield similar overall mean scores and model performance trends. These results support low-cost, reproducible generation of CAD evaluation tasks with verifiable ground truth.",
+   "authors": [
+    "Junchao Li",
+    "Jinghang Wang",
+    "Yuchen Zhang",
+    "Yun Wu",
+    "Wai Yuet Chiu",
+    "Jinxin Wang",
+    "Mingkai Miao"
+   ],
+   "published": "2026-11-27",
+   "url": "https://arxiv.org/abs/2611.37262",
+   "pdf": "https://arxiv.org/pdf/2611.37262v1",
+   "venue": "arXiv cs.AI, cs.DB",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "arxiv:2611.37830",
+   "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+   "abstract": "Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as \"move the bottle 10 cm to the right\". Following these commands requires tracking the object's motion and determining how much remains to reach the target, quantities that current VLAs typically leave implicit. We present Metric-VLA, which closes the loop directly between 3D object pose and action. A goal reasoner combines visual grounding with geometric composition to translate the instruction into a 3D object goal pose. Two continuous pose tokens provide the action expert with the current pose of the commanded object and its remaining residual to the goal. After each action chunk, a CAD-free tracker fuses visual tracks with gripper kinematics to update the object pose and goal residual. The consequence of acting becomes the next condition for planning. We evaluate metric instructions, spatial relations, and their compositions using the achieved object pose. For this, we introduce LIBERO-Pose and ROP to benchmark simulated and real robot actions. On LIBERO-Pose, Metric-VLA outperforms the strongest of seven learned baselines, raising overall success from 17.4% to 71.3%; on ROP, it improves over $π_{0.5}$ from 24.0% to 72.7%. Project page: https://colin-de.github.io/Metric-VLA/",
+   "authors": [
+    "Weihang Li",
+    "Junwen Huang",
+    "Muayad Chalabi",
+    "Yuan Feng",
+    "Yuming Li",
+    "Junsheng Ding",
+    "Yuan Tian",
+    "Can Lin",
+    "Slobodan Ilic",
+    "Benjamin Busam"
+   ],
+   "published": "2026-11-27",
+   "url": "https://arxiv.org/abs/2611.37830",
+   "pdf": "https://arxiv.org/pdf/2611.37830v1",
+   "venue": "arXiv cs.RO, cs.CV",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "LLM/智能体"
+   ],
+   "score": 5,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "doi:10.21203/rs.3.rs-11744792/v1",
+   "title": "Vision Language Models for OCR with Human-in-the-Loop in Ancient Culture Studies: Methods and Evaluation on the Chicago Assyrian Dictionary",
+   "abstract": "The digitization of print volumes of the Chicago Assyrian Dictionary (CAD) presents significant challenges for Optical Character Recognition (OCR) and a need for a robust multi-stage human-in-the-loop (HITL) paradigm. We present a framework to combine the OCR task of extracting text from the dense, multi-language, mixed-script print CAD page-images using Vision Language Models (VLMs), integrated with domain expert corrections using a web-based HITL platform. This study provides VLM benchmarks for open-weight Hugging Face models and proprietary Claude API models on a domain-expert-aligned gold standard dataset in zero-shot setting, optimal prompt design strategies for few-shot prompting, and automated post-processing techniques. With limited ground truth data coverage and gold standard dataset samples available, and constrained by the cost of domain expert corrections, we successfully leverage VLMs to extract text from dictionary print images. Results indicate frontier model limitations on historical data, and by leveraging the HITL correction platform, we are further bridging the gap between VLM-generated text and domain expert knowledge.",
+   "authors": [
+    "Himanshi Yadav",
+    "Mohsen Zand",
+    "Hervé Reculeau",
+    "Christian Borgen",
+    "Nola Baldassare",
+    "Anthony Ray",
+    "Foy Scalf"
+   ],
+   "published": "2026-11-27",
+   "url": "https://doi.org/10.21203/rs.3.rs-11744792/v1",
+   "pdf": "https://www.researchsquare.com/article/rs-11744792/latest.pdf",
+   "venue": "Research Square",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测"
+   ],
+   "score": 4,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "arxiv:2611.37350",
+   "title": "Error-Characteristic Analysis and Context-Aware Demodulation for Event-Camera-Based VLC",
+   "abstract": "Event-camera-based visible light communication (VLC) is promising for communicating high-bandwidth data, since event cameras offer high temporal resolution with low data redundancy, which is suitable for high-speed LED modulation. However, fixed-bit-bin demodulation based on event counts ignores temporal event spread across bit boundaries. Consequently, bit errors are affected by neighboring bit patterns. In this work, we analyze the error characteristics of a single-transmitter event-camera VLC setup by focusing on a target bit and its neighboring bits. The results show that errors are concentrated in specific local polarity patterns, e.g., 0101 and 0100. Based on this observation, we propose context-aware demodulation (CAD), which adjusts event weights and decision intervals based on the neighboring-bit context. We also propose an event-temporal convolutional neural network (ET-CNN) demodulator that learns the temporal distribution of events around each target bit. Indoor static and moving-transmitter experiments show that both methods improve demodulation performance. ET-CNN achieves a bit error rate (BER) below 0.0001 at a data rate of 192 kbit/s and a communication distance of 3 m.",
+   "authors": [
+    "Ryota Soga",
+    "Tsukasa Shimizu",
+    "Shintaro Shiba",
+    "Quan Kong",
+    "Shan Lu",
+    "Takaya Yamazato"
+   ],
+   "published": "2026-11-27",
+   "url": "https://arxiv.org/abs/2611.37350",
+   "pdf": "https://arxiv.org/pdf/2611.37350v1",
+   "venue": "arXiv cs.CV, cs.LG",
+   "source": "arXiv",
+   "tags": [],
+   "score": 0,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "arxiv:2611.35437",
+   "title": "SecRTL-Bench: Benchmarking LLMs on IP-Level RTL Vulnerability Detection, Localization, and Repair",
+   "abstract": "Large language models are increasingly applied to RTL security analysis, yet existing benchmarks often lack realistic design complexity, reproducible evidence of security violations, and unified evaluation across vulnerability detection, localization, and repair. To address these limitations, we present SecRTL-Bench, a unified RTL security benchmark constructed from real-world open-source IP-level designs through a multi-agent framework. The framework identifies security assets and protection mechanisms, generates source-grounded security contracts to guide vulnerability injection, and employs automatically calibrated verification environments and EDA simulation to validate actual security violations. Through execution feedback and independent repair, it produces reproducible vulnerability instances with functional and security verification packages, ground-truth annotations, and security violation evidence. SecRTL-Bench comprises 413 vulnerability instances spanning 31 hardware CWE weaknesses. We evaluate nine advanced LLMs using a composite scoring mechanism that jointly considers CWE identification accuracy, line-level localization accuracy, and the functional correctness and security of repair patches. The best-performing model achieves an overall score of only 59.83/100. Further analysis reveals that security verification pass rates consistently lag behind functional pass rates, highlighting the difficulty of generating reliable patches that satisfy both functional and security requirements. Our data and code are available at https://github.com/QianPeng369/SecRTL-Bench.",
+   "authors": [
+    "Qian Peng",
+    "Zhenwei Guo",
+    "Sibo Ma",
+    "Li Kuang"
+   ],
+   "published": "2026-11-26",
+   "url": "https://arxiv.org/abs/2611.35437",
+   "pdf": "https://arxiv.org/pdf/2611.35437v1",
+   "venue": "arXiv cs.CR, cs.AI, cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "arxiv:2611.35233",
+   "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+   "abstract": "Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had limited success on large designs. We study this challenge through proof graphs that capture dependencies among target properties and helper assertions. Our analysis identifies three recurring failure modes of LLM agents. To address them, we combine behavioral modeling and spurious-loop search to construct proofs with high depth and dense connectivity. We further define a progress measure on the proof graph and use it as a dense reward to train a customized model. Across 587 target properties spanning 13 design families, our approach proves 80.5% of targets on average across families, compared with 36.4% for the strongest baseline. It is also the only evaluated method to prove all 104 targets of a 68.4K-line production design. On production targets, helper-strengthened proofs have a median checking time of 7.3 minutes, while the proof engine alone leaves these targets unresolved after 12 hours.",
+   "authors": [
+    "Zijian Ding",
+    "Yunsheng Bai",
+    "Ghaith Bany Hamad",
+    "Chenhui Deng",
+    "Cunxi Yu",
+    "Jason Cong",
+    "Brucek Khailany"
+   ],
+   "published": "2026-11-25",
+   "url": "https://arxiv.org/abs/2611.35233",
+   "pdf": "https://arxiv.org/pdf/2611.35233v1",
+   "venue": "arXiv cs.AI",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-11-30"
+  },
   {
    "id": "doi:10.3389/fphar.2026.2019493",
    "title": "Molecular mechanisms of DEHP-associated neuroblastoma: an integrated network toxicology and molecular experimental investigation",
