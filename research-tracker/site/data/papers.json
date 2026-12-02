@@ -1,8 +1,167 @@
 {
- "updated": "2026-12-01T16:07:16+00:00",
- "new_today": 10,
+ "updated": "2026-12-02T21:38:23+00:00",
+ "new_today": 7,
  "errors": [],
  "papers": [
+  {
+   "id": "arxiv:2612.01783",
+   "title": "Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents",
+   "abstract": "Automated RTL optimization is conventionally verified by logical equivalence. The optimized design must reproduce the reference's cycle-by-cycle I/O behavior, which fixes the schedule and the memory access pattern. We relax the verification contract to the task level, where the only requirement is correctness of the output data for given input data, leaving the cycle schedule, memory access order, and internal architecture free. On six benchmarks ranging from matrix multiplication to a RISC-V ALU, an LLM optimization agent improves the baseline RTL design under both formulations. As objectives we use cycle-aware cost metrics on a fixed workload: the area-runtime product and its energy-weighted extension. Equivalence-constrained optimization reduces the area-runtime product by up to 62%, while task-level freedom reaches up to 82%. However, the winning design may consume more energy than the baseline. On matrix multiplication, where this occurs, we show that energy-directed optimization yields leaner designs that use 28% less energy than the baseline at competitive area-runtime product. A further analysis on the matrix multiplication benchmark weights the cost by data-movement count and shows that an exponent on the movement term acts as a dial over the accelerator design space, steering the optimal architecture from a single multiplier through operand-reuse tiles to a fully buffered parallel array.",
+   "authors": [
+    "Felix Arnold",
+    "Ryan Amaudruz",
+    "Renzo Andri",
+    "Lukas Cavigelli"
+   ],
+   "published": "2026-12-01",
+   "url": "https://arxiv.org/abs/2612.01783",
+   "pdf": "https://arxiv.org/pdf/2612.01783v1",
+   "venue": "arXiv cs.AR, cs.AI",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "arxiv:2612.01356",
+   "title": "VeriScope: Measuring Verification-Ready Verilog Artifacts",
+   "abstract": "Large language models (LLMs) are increasingly used in hardware-oriented coding workflows, yet open resources for evaluating first-pass RTL beyond execution remain limited. We present VeriScope, an open benchmark and evaluation suite of 568 problems spanning basic combinational gates through module-level designs and a 95-task L4+ top-end slice (92 L4 system tasks plus 3 L5 stress tests). A developer agent receives a natural-language task brief, returns a single RTL draft, and that artifact is evaluated through objective execution plus RTL-level and artifact-level review incorporating waveform and circuit evidence. Across 26 public models plus two 32B calibration baselines, the best systems reach about 84/100 combined score on the full benchmark but drop to the high 70s on L3-L4+. The 60/40 combined leaderboard largely tracks functional execution (Spearman 0.998 with a functional-only ranking), while artifact scores are most useful as a post-simulation screening signal: 29.6% of L3-L4+ simulation-passing submissions receive artifact score below 6 and therefore need additional verification evidence. A 100-sample manual taxonomy of such disagreements finds 70% testbench coverage gaps, 12% real RTL defects, and 18% judge hallucinations (Wilson 95% intervals reported in the analysis), showing that artifact review surfaces both under-tested passes and model defects, but should not be treated as a standalone leaderboard refinement.",
+   "authors": [
+    "Wei Zhang",
+    "Jian Yang",
+    "Jiajun Wu",
+    "Junhang Cheng",
+    "Chufan He",
+    "Yihang Lou",
+    "Xianglong Liu"
+   ],
+   "published": "2026-12-01",
+   "url": "https://arxiv.org/abs/2612.01356",
+   "pdf": "https://arxiv.org/pdf/2612.01356v1",
+   "venue": "arXiv cs.SE, cs.AI",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "doi:10.5281/zenodo.24692220",
+   "title": "BenchFuzz: Sound Differential Fuzzing, Certified Repair and LLM-Guided Generation for RISC-V Cores — A Controlled Study on PicoRV32 and a Head-to-Head Comparison on Encarsia's Rocket and BOOM Bugs",
+   "abstract": "Processor verification needs stimulus, a trustworthy verdict, and a way from a long failing test to a fix. Recent LLM-guided fuzzers report large gains in coverage and bug counts, but evaluate detection alone, on different designs, metrics and budgets. We present BenchFuzz, a role-separated differential verification loop for RISC-V cores in which every LLM output is a proposal checked by a validator or a formal proof, and evaluate it in two settings. On PicoRV32, a lockstep oracle over the RISC-V Formal Interface raises no false alarm on upstream RTL (150/150 control runs), reproduces Cascade's bug P6 on the commit Cascade evaluated, and exposes a residual fence deviation on current master. Random and mutational generators saturate all reachable RTL within a few hundred programs and detect 14 of 15 injected bugs; delta debugging shrinks failures by a median 93.1%. A template repair baseline produces gate-passing patches for 9 of 14 bugs, of which whole-core formal equivalence certifies only 7; a free-tier LLM (gemini-3.5-flash-lite) repairs 12 of 14 with certified pass@1 0.74 and no gate-passing but wrong patch, and a blind control shows that on plain operator faults it uses the observed failure (0.82 against 0.33). On the 60 Rocket and BOOM bugs of the Encarsia benchmark, where DifuzzRTL, ProcessorFuzz and Cascade have per-bug results, BenchFuzz with a random generator matches DifuzzRTL and ProcessorFuzz on Rocket (one bug short of Cascade) and exceeds all three on BOOM; LLM-written generator templates, derived only from measured ISA gaps and validated on the bug-free cores, raise detection to 16 and 19 of 30 and find 6 bugs none of the three detects, with a few free-tier requests and minutes per bug. ChipFuzzer reports more (20 per core) with commercial models and 24h per bug. Every detection is replayed on its bug-free core; these checks exposed five Rocket and BOOM floating-point and CSR behaviours that differ from Spike and would otherwise have been reported as bugs, and applied to each program instead of filtering those behaviours they add a BOOM bug none of the three detects (20 of 30 BOOM bugs). A dual-hart PicoRV32 whose arbiter log is replayed lets delta debugging shrink timing-sensitive concurrency failures to 2–13 lines, and an 11M–85M-parameter generator trained from scratch on mutant kills matches, but does not yet beat, the generators it learned from on held-out Rocket and BOOM mutants. We close with the capabilities BenchFuzz lacks and a roadmap to FPGA acceleration.",
+   "authors": [
+    "Subodh Satish Dalvi"
+   ],
+   "published": "2026-12-01",
+   "url": "https://doi.org/10.5281/zenodo.24692220",
+   "pdf": "https://zenodo.org/records/24692605/files/Dalvi_BenchFuzz_preprint_v0.5.pdf",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "arxiv:2612.00173",
+   "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+   "abstract": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research. One might assume that terminal interaction is simply a textual sequence-to-sequence problem, naturally suited to a language model issuing shell commands and reading character streams. Yet we argue that the terminal is inherently a visually rich environment: modern Terminal User Interface (TUI) applications render complex two-dimensional displays and animations, supporting tasks across 3D modeling (e.g., CAD design, mesh segmentation), scientific research (e.g., protein structure analysis, gene sequence alignment), and real-time control (e.g., strategy gaming, cluster monitoring). In this work, we introduce TerminalWorld Multimodal, a benchmark of 365 tasks across 60 TUI applications in 12 categories, in which an agent must accomplish a terminal goal by observing the rendered screen and acting through keystrokes and mouse input. Comprehensive experiments across 12 frontier multimodal models on the hard subset of 200 tasks show that current agents still struggle: the strongest proprietary model, GPT-6 Astra, solves only 45.5% overall, and open-weight models reach at most 12.0%. Although most models already handle routine software and system tasks well (up to 70.0%), even the best model solves fewer than half of the scientific tasks (47.8%), and its success rate drops further when tasks span multiple applications (31.8%) or require real-time control (23.3%). Project page: https://terminalworld.ai/multimodal. Code and benchmark data are available at https://github.com/terminalworld/TerminalWorld-Multimodal.",
+   "authors": [
+    "Zhaoyang Chu",
+    "Tianyi Zhao",
+    "Shuaiting Li",
+    "Peter O'Hearn",
+    "Mark Harman",
+    "Earl T. Barr",
+    "Federica Sarro",
+    "He Ye"
+   ],
+   "published": "2026-11-30",
+   "url": "https://arxiv.org/abs/2612.00173",
+   "pdf": "https://arxiv.org/pdf/2612.00173v1",
+   "venue": "arXiv cs.CV, cs.AI, cs.SE",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2611.39308",
+   "title": "EvoPath: An LLM-Agent Flow for False-Path Identification in Transistor-Level SRAM Timing Sign-Off",
+   "abstract": "Static random-access memory (SRAM) is critical to artificial intelligence accelerators, making efficient timing sign-off increasingly important. SRAM relies on transistor-level static timing analysis, which can report paths that are topologically feasible but functionally unsensitizable. Identifying these false paths requires design-specific functional knowledge and remains manual- and expert-intensive. We present EvoPath, an agentic workflow that combines domain-specific agentic skills, graph-based circuit analysis, and agentic memory to automate transistor-level false-path identification. The agent explores multiple graph views of the netlist to recover its topology and functionality, from which it constructs a functional plan with the tests and analog-node sensitization conditions required for path analysis. The agent recovers SRAM intent, while every timing exception is established by deterministic SAT or SPICE evidence. Paths are screened for sensitizability through differential simulation, event-sound satisfiability (SAT) proofs, and SAT-guided SPICE validation. Verified path knowledge is distilled into agentic memory, enabling the agent to reuse experience while exploring design-specific behaviors on previously unseen SRAMs. Across 12 SRAM designs, EvoPath agrees with the switch-level symbolic reference in false-path identification and verification on digital paths, while complementing it on paths through analog nodes whose behavior is not represented by the switch-level abstraction.",
+   "authors": [
+    "Xuanyi Tan",
+    "Sanmitra Banerjee",
+    "Huiping Huang",
+    "Mayukh Bhattacharya",
+    "Krishnendu Chakrabarty"
+   ],
+   "published": "2026-11-29",
+   "url": "https://doi.org/10.48550/arxiv.2611.39308",
+   "pdf": "https://arxiv.org/pdf/2611.39308",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "doi:10.5281/zenodo.24548235",
+   "title": "Can Language Models Follow a Hardware Specification Revision? Evidence from RISC-V, Verilog and VHDL",
+   "abstract": "An assistant reviewing a design across revisions must identify both changed rules and rules that remain valid. We measure whether it gets both editions right for each case. Across 16 new RISC-V and Verilog families, filtering to the requested edition and pooling over two answer positions solved 5/16 changes at 1.5B, tying the mixed-evidence baseline. Four executable RISC-V rules agreed with Spike and QEMU on 1,044 edition-specific outputs. We then screened 3,142 externally authored VHDL-93 files with GHDL and NVC under the 1993 and 2008 standards. Of 3,030 files on which both tools agreed and the original 1993 label matched, 46 changed acceptance. On a separately fixed 27-file challenge from two projects, reversing the printed edition order with answer letters fixed reversed the predicted change direction on 27/27 files at 1.5B and 24/27 at 7B. The older-first 7B format correctly directed 7/11 changes but raised false alarms on 15/16 stable files. The archive includes every scored response, both compiler judgments, three tested portability repairs and an Inspect AI task for evaluating other assistants.",
+   "authors": [
+    "Feilian Huang",
+    "Yujia Liu"
+   ],
+   "published": "2026-11-26",
+   "url": "https://doi.org/10.5281/zenodo.24548235",
+   "pdf": "https://zenodo.org/records/24548236/files/main.pdf",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "tags": [
+    "EDA/芯片"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "doi:10.5281/zenodo.24537622",
+   "title": "Is the Score Real? Certified Contamination Audits for LLM Hardware-Design Benchmarks with Formally Equivalent Problem Twins, Paired Significance Tests and Sealed Commit–Reveal Hold-Outs",
+   "abstract": "Benchmarks for large language models (LLMs) that write Verilog are public, small and built from problems that circulate on the open web, so a model may score well because it has seen the problems rather than because it can design hardware. Recent work refreshes RTL benchmarks with new designs or maintains them with agents that detect overfitting cases, and natural-language research has produced statistical tests for contamination. What is still missing is a way to attach to a reported hardware-generation score a certificate saying how much of it survives when memorisation cannot help. This paper proposes such an audit. Each benchmark problem is turned into problem twins: variants produced by hardware-specific mutations of the specification and reference—port and signal renaming, interface reordering, state re-encoding, parameter shifts that change the correct answer—whose correctness is certified by formal equivalence checking against a structured golden model, so that original and twin are guaranteed to be equally valid tasks. A model is run on original and twin in pairs; an exact McNemar test on discordant pairs gives a p-value for the hypothesis that the model does no better on the originals, a difference-in-differences correction with control models removes any intrinsic difficulty shift introduced by the mutation, and an exact binomial interval gives a contamination-robust score. Sealed twins, committed by hash before release and revealed later, keep the audit valid for models trained after the benchmark appears. The audit uses open tools only and can be applied to any existing RTL benchmark without changing it. Concept/architecture paper analysed with symbolic models; no simulation was run and no measured results are claimed. Any numerical values quoted come from the cited sources. Simulation-based validation is planned for a follow-up paper. Self-drawn figures (scripts/make_figs.py). AI-assisted drafting; the author is responsible for the content.",
+   "authors": [
+    "I-Wei Tseng"
+   ],
+   "published": "2026-11-25",
+   "url": "https://doi.org/10.5281/zenodo.24537622",
+   "pdf": "https://zenodo.org/records/24537623/files/paper.pdf",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-02"
+  },
   {
    "id": "arxiv:2611.41490",
    "title": "RTLuminate: Illuminating RTL Code Generation with Assertion Feedback",
@@ -282,7 +441,7 @@
    ],
    "published": "2026-11-27",
    "url": "https://arxiv.org/abs/2611.37262",
-   "pdf": "https://arxiv.org/pdf/2611.37262v1",
+   "pdf": "https://arxiv.org/pdf/2611.37262v2",
    "venue": "arXiv cs.AI, cs.DB",
    "source": "arXiv",
    "tags": [
