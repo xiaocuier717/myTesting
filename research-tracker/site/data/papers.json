@@ -1,8 +1,256 @@
 {
- "updated": "2026-12-02T21:38:23+00:00",
- "new_today": 7,
+ "updated": "2026-12-04T01:05:30+00:00",
+ "new_today": 11,
  "errors": [],
  "papers": [
+  {
+   "id": "arxiv:2612.03410",
+   "title": "Gradus: Reaching Hard-to-Hit Functional Coverage Targets via Contract-Guided Waypoints",
+   "abstract": "Functional coverage closure in register-transfer-level (RTL) verification is often bottlenecked by a long tail of hard-to-hit cross-coverage targets. Reaching these targets requires coupled configuration states, sequential prerequisites, and cycle-accurate events to line up at one sampling event. Simulation and fuzzing rarely align such tightly constrained combinations, whereas bounded model checking (BMC) suffers from state-space explosion at deep sequential bounds. We present Gradus, a semi-formal large language model (LLM) agent framework that closes hard-to-hit functional coverage targets via contract-guided waypoints. From statically sliced RTL context, Gradus formulates lightweight agentic contracts to detect and resolve waypoint orderings that conflict with RTL guards, realizing segments via simulation while solving tight transitions with localized BMC. By extracting verified transitions into a persistent Kernel Memory with counterexample-guided refinement, Gradus reuses valid stimulus fragments across coupled targets and amortizes verification effort. Gradus closes an average of 94.4% of RISC-V processor targets and 92.1% of IP targets while reducing token usage and runtime by up to 48.5% and 40.9% relative to state-of-the-art agentic baselines.",
+   "authors": [
+    "Nanbing Li",
+    "Yansong Xu",
+    "Yun Liang"
+   ],
+   "published": "2026-12-02",
+   "url": "https://arxiv.org/abs/2612.03410",
+   "pdf": "https://arxiv.org/pdf/2612.03410v1",
+   "venue": "arXiv cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "doi:10.1038/s41597-026-08663-5",
+   "title": "A multimodal 3D dataset of an oil and gas non-operational replica",
+   "abstract": "High-quality reality-capture datasets of industrial environments are scarce, and open-access availability is limited due to confidentiality constraints, particularly in the Oil and Gas (O&G) sector. We present the Non-Operational ReplicA (NORA) dataset, an open-access multimodal dataset of a single full-scale, non-operational (O&G)-like industrial replica. It comprises approximately 11 GB of data, including a terrestrial laser-scanned point cloud with approximately 152 million semantically and instance-annotated points. It also includes a 3D CAD model, Piping and Instrumentation Diagram (P&ID), and panoramic imagery. These modalities describe the same asset with explicit links between them, but do not directly form a fully cross-registered benchmark at the object level. NORA contains over 250 object instances, including valves, piping systems, tanks, pumps, and structural elements, reflecting characteristics of industrial scenes such as occlusion and complex geometries. As part of its validation, benchmarking results using segmentation models are provided as reference baselines for comparison. The dataset provides a static multimodal reference intended to support research in 3D segmentation, digital twin development and validation, asset monitoring, and robotics. To support these uses, it is released with standardized annotations, rich metadata, and persistent versioning in accordance with FAIR principles to facilitate reuse and interoperability.",
+   "authors": [
+    "Eduardo Farinati Leite",
+    "Pedro Sidra de Freitas",
+    "Alexandre Ribeiro Frasson",
+    "Ezequiel Eric Olejaz Freire",
+    "Cláudio Rosito Jung",
+    "João Francisco Valiati",
+    "Alessandra da Silva Harrison"
+   ],
+   "published": "2026-12-02",
+   "url": "https://doi.org/10.1038/s41597-026-08663-5",
+   "pdf": "https://www.nature.com/articles/s41597-026-08663-5_reference.pdf",
+   "venue": "Scientific Data",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "doi:10.21203/rs.3.rs-11935565/v1",
+   "title": "Asking instead of answering: A two-class quasi-experiment on prompt-constrained Socratic questioning with general-purpose LLMs in undergraduate business education",
+   "abstract": "Unconstrained use of general-purpose large language models (LLMs) can take over the reasoning that instruction is meant to develop. We describe CADS, a lesson design in which a teacher-written prompt template restricts commercial LLM chat tools to asking one tier-tagged Socratic question per turn, and we report a 13-week quasi-experiment that compared one CADS class with one lecture-based class taught by the same instructor (N = 80). After adjustment for pre-tests and covariates, the CADS class scored higher on an objective achievement test (6.33 points, 95% CI [2.78, 9.87], d = 0.74) and reported higher critical thinking disposition (d = 0.86) and a deeper approach to learning (d = 0.87). All three survived Holm correction. Estimates were similar within a single major (only 10 control students). In an exploratory path model, germane load was associated with the critical-thinking difference and perceived collaboration with the deep-learning difference; neither was associated with achievement. Because condition coincides with one instructor-chosen class, and the instructor also wrote and scored the test, the results estimate the effect of the CADS package as delivered here, not of the AI component alone.",
+   "authors": [
+    "zhimin deng",
+    "Yaming Yu"
+   ],
+   "published": "2026-12-02",
+   "url": "https://doi.org/10.21203/rs.3.rs-11935565/v1",
+   "pdf": "https://www.researchsquare.com/article/rs-11935565/latest.pdf",
+   "venue": "Research Square",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "LLM/智能体"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "arxiv:2612.03899",
+   "title": "BRepFacetGen: Reverse Engineering B-Reps By Generative Face Segmentation",
+   "abstract": "Boundary representations (B-Reps) are fundamental to computer-aided design (CAD), as they encode editable parametric surfaces together with the precise topological structure required by downstream engineering workflows. In contrast, modern 3D generative models produce meshes or implicit fields, leaving a gap between high-quality geometry synthesis and CAD-native representations. Existing reconstruction pipelines treat B-Rep recovery as deterministic segmentation and fitting on discrete samples, despite the inherent ambiguity of CAD-style face decompositions, often resulting in unstable topology recovery. We introduce BRepFacetGen, a generative framework that formulates CAD structure inference as a latent variable problem conditioned on geometry representing continuous surfaces. Our representation couples a pretrained geometry latent set with a geometry-conditioned label latent space that models multiple plausible dense surface segmentations, naturally handling permutation ambiguity and structural non-uniqueness. Joint decoding yields a faceted mesh where each segment maps to a B-Rep face that can be recovered by surface fitting and topology reconstruction. Experiments show improved segmentation and more reliable downstream B-Rep recovery, as well as strong performance in image-conditioned and point-conditioned B-Rep generation.",
+   "authors": [
+    "Ka-Hei Hui",
+    "Vikas Thamizharasan",
+    "Pradeep Kumar Jayaraman",
+    "Xiang Xu"
+   ],
+   "published": "2026-12-02",
+   "url": "https://arxiv.org/abs/2612.03899",
+   "pdf": "https://arxiv.org/pdf/2612.03899v1",
+   "venue": "arXiv cs.CV, cs.AI",
+   "source": "arXiv",
+   "tags": [
+    "CAD 生成",
+    "B-rep/几何"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "doi:10.1093/ijpemst/afjag002",
+   "title": "CAD Shape Detailization of Conceptual-Design-Level Shapes",
+   "abstract": "The importance of design automation in modern manufacturing continues to grow. However, transforming conceptual-design-level shapes into detailed-design-level shapes still relies heavily on expert knowledge and repetitive manual modeling. Although recent advances in generative artificial intelligence (AI) have enabled the automatic generation of conceptual-design-level 3D shapes, the generated shapes generally lack the engineering shape features required for practical manufacturing applications. This paper introduces CAD shape detailization, which is defined as the process of transforming a conceptual-design-level shape into a detailed-design-level shape by generating engineering shape features required for design and manufacturing. To address this problem, a mesh generative model adapted from MeshAnything V2 is proposed. The proposed method takes a point cloud sampled from a conceptual-design-level shape as a condition and trains a Transformer-based generative model to produce a detailed-design-level mesh. To train the proposed model, a paired dataset containing 12,500 conceptual-design-level and detailed-design-level CAD model pairs was constructed for five mechanical parts: Bracket, Bush, Shaft, Supporter, and Washer. Experimental results demonstrate that the proposed method successfully preserves the overall shape while generating engineering shape features such as slots, holes, and chamfers, thereby transforming conceptual-design-level shapes into detailed-design-level shapes. Furthermore, the model effectively learns the shape characteristics represented in the training dataset and generates detailed-design-level shapes for various mechanical parts. The proposed approach bridges the gap between AI-based conceptual design and CAD-based detailed design and provides a new direction for CAD design automation.",
+   "authors": [
+    "Gyeong Hun Lee",
+    "Byung Chul Kim"
+   ],
+   "published": "2026-12-02",
+   "url": "https://doi.org/10.1093/ijpemst/afjag002",
+   "pdf": "https://academic.oup.com/ijpem-st/advance-article-pdf/doi/10.1093/ijpemst/afjag002/74302833/afjag002.pdf",
+   "venue": "International Journal of Precision Engineering and Manufacturing-Smart Technology",
+   "source": "OpenAlex",
+   "tags": [
+    "B-rep/几何"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "arxiv:2612.02631",
+   "title": "VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic Verification",
+   "abstract": "Large language models (LLMs) can generate parametric CAD programs from text and images, but the generated programs often contain geometric errors. These errors can be made worse by self-correction loops, in which a vision-language model (VLM) inspects a render of the generated part and revises the program. We therefore present VISTA-CAD, a system in which a VLM proposes edits to a CAD program but does not evaluate them. VISTA-CAD first generates an initial program by identifying the components of the reference part, describing the part in an intermediate representation with symbolic dimensions, and compiling it into an editable CAD program. The initial program is then refined in an iterative loop, in which a VLM proposes edits after comparing renders of the generated and reference parts from fixed camera views. The edits are evaluated by a deterministic judge, which computes a per-view score of the agreement in silhouette, edges, and appearance between the edited part and the reference. An edit is accepted only if the average score over the views improves and no view's score decreases by more than a user-defined tolerance. Programs from other generators can also be refined in this loop if their output can be rendered. We test VISTA-CAD on the NopSCADlib and ABC benchmarks in OpenSCAD and on the BenchCAD Vision2Code benchmark in CadQuery. On these benchmarks, VISTA-CAD reaches a higher voxel intersection over union (IoU) with the reference part than one-shot LLM generation, although on ABC the initial programs already reach this higher IoU. Refinement reaches the highest IoU with the average score as the acceptance criterion and the lowest with a VLM verdict, to which the per-view tolerance cannot be applied. On BenchCAD, where programs are generated from four views of a part, the IoU of VISTA-CAD from a single view is not significantly lower than from all four.",
+   "authors": [
+    "Mohammed Musthafa Rafi",
+    "Aditya Balu",
+    "Adarsh Krishnamurthy"
+   ],
+   "published": "2026-12-01",
+   "url": "https://arxiv.org/abs/2612.02631",
+   "pdf": "https://arxiv.org/pdf/2612.02631v1",
+   "venue": "arXiv cs.CV, cs.AI, cs.GR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "CAD 生成",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "doi:10.5281/zenodo.24711410",
+   "title": "Autonomous Electronic Design Automation Using Large Language Models for RTL Optimization: A Comparative Analysis",
+   "abstract": "Register-Transfer Level (RTL) design is a crucial stage of digital IC development, however, writing, debugging and optimizing RTL for Power, Performance and Area (PPA) remains an engineer-intensive task. There is a growing stream of research putting Large Language Models (LLMs) in this pipeline, starting with code generation based on prompts all the way through agents engaging in feedback loops with EDA tools. In this paper, we perform a literature review on these developments, focusing on open-source toolchains based on Yosys, Icarus Verilog and OpenROAD. We classify existing work according to the proposed taxonomy (prompt-only, fine-tuned, feedback-driven, agentic, search-based and evolutionary), analyze a six-step workflow (RTL analysis, task decomposition, transformation with the help of LLM, scripting, synthesis and verification, feedback), and analyze the weighted cost function for selecting transformations in the context of RTL optimization. The results of previous papers on the topic are summarized, and their comparability is discussed. The analysis reveals that tool feedback, not model size, is the main driving force behind most improvements reported; that correctness of optimizations is verified with simulation, not formal methods; and that results in different papers are hard to compare due to the lack of standardized benchmarks and metrics. We conclude with open questions and a minimal protocol for future work in the area.",
+   "authors": [
+    "SOUMYA GUGULOTH",
+    "Swapna Sanjeevini Burugula",
+    "V. Siva Nagaraju",
+    "Prashant Bachanna"
+   ],
+   "published": "2026-12-01",
+   "url": "https://doi.org/10.5281/zenodo.24711410",
+   "pdf": "https://www.jsrtjournal.com/index.php/JSRT/article/view/602",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2612.01084",
+   "title": "VeriPower: A Spiral Approach to Agentic Chip Design and Verification",
+   "abstract": "We introduce VeriPower, a chip front-end development method for coding agents, implemented as a plugin for general-purpose agent harnesses. Based on a formal model and analysis of chip front-end development, VeriPower takes a spiral approach in which design and checking evolve together across iterations under shared requirements. Domain-specific skills guide technical work in design, verification, and PPA (power, performance, and area) evaluation. They support design refinement through early checking feedback grounded in the original requirements and guide revisions through diagnosis and change-impact assessment. The workflow engine coordinates affected work through artifact dependencies and maintains the correspondence between checking conclusions and current artifacts, supporting subsequent iterations and completion assessment for the current delivery. We evaluate VeriPower on three tasks: the Transformer inference core gateGPT, the FlashAttention core FSA, and the Coral-NPU processor subsystem. The coding agent passes full acceptance on two tasks with VeriPower, compared with none when running alone. On Coral-NPU, neither configuration passes full acceptance, but the agent passes 12 of 19 independent functional checks with VeriPower, compared with 6 alone. Code is available at https://github.com/chipweaver/veripower.",
+   "authors": [
+    "Haocheng MA",
+    "Guanyuan Chen",
+    "Yier Jin"
+   ],
+   "published": "2026-12-01",
+   "url": "https://doi.org/10.48550/arxiv.2612.01084",
+   "pdf": "https://arxiv.org/pdf/2612.01084",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "arxiv:2612.02496",
+   "title": "Large Language Models for RTL Design: A Review of Generation, Verification, Evaluation, and Implementation",
+   "abstract": "Large language models (LLMs) have been explored for register-transfer-level (RTL) generation, debugging, verification, and optimization. However, the rapid growth of this field has led to considerable variation in evaluation and reporting practices. Existing reviews mainly focus on LLM applications in electronic design automation, model architectures, and RTL-generation techniques. However, they offer limited discussion of how to validate, evaluate, and interpret generated code. This paper fills this gap by providing a comprehensive review of LLM-assisted RTL design. It examines generation methods together with verification, evaluation, implementation, benchmarking, and reproducibility considerations. We introduce a staged evaluation framework that checks whether generated RTL can be processed by design tools, behaves as specified, and meets hardware constraints such as area, timing, and power. This review connects generation methodologies with the verification and implementation evidence needed to interpret reported results. The analysis shows that RTL quality cannot be characterized by functional correctness, implementation quality, or hardware cost alone. Moreover, designs that pass functional checks can still exhibit significantly different implementation outcomes. The review subsequently examines reported results for 24 representative designs across nine LLM generators, together with FPGA and 65 nm ASIC synthesis results. We also report how an LLM-generated PID controller moves from RTL to GDS; the generated design used fewer FPGA lookup tables but more flip-flops and digital signal processing blocks, and its mapped ASIC area was about 5.7 times that of the reference design. The review identifies what studies should report to support fair comparisons and outlines priorities for hierarchical generation, verification-guided repair, and optimization under explicit hardware constraints.",
+   "authors": [
+    "Hepziba Susan",
+    "Shivaranjani G. R.",
+    "Malik Imran",
+    "Sumathi Gokulanathan",
+    "Muhammad Rashid",
+    "Zain Ul Abideen"
+   ],
+   "published": "2026-11-29",
+   "url": "https://arxiv.org/abs/2612.02496",
+   "pdf": "https://arxiv.org/pdf/2612.02496v1",
+   "venue": "arXiv cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2611.38637",
+   "title": "OriGent: Post-Training Hardware Engineering Agents through Scalable Environment Synthesis",
+   "abstract": "Post-training coding agents relies on large-scale executable environments, yet building such environments for hardware engineering remains difficult. A single fix often spans register-transfer-level (RTL) circuits, build configurations, and verification code, all checked through repository-specific simulation and electronic design automation (EDA) toolchains; as a result, repository-level interaction data stays scarce. We introduce OriGent, an environment-synthesis and post-training framework that turns merged pull requests from public hardware repositories into executable training tasks. For each candidate change, OriGent restores the pre-fix repository state, builds and validates tests against the reference repair, and drafts a problem statement grounded in those verified checks. Separating reusable toolchain profiles from per-PR task setup produces 18,257 executable tasks across 90 repositories covering RTL design, verification, EDA tools, hardware DSLs, and firmware. Using these environments, we post-train Qwen3.6-35B-A3B with long-context supervised fine-tuning on verified DeepSeek-V4.1 Flash trajectories, followed by synchronous online GRPO on 2,163 difficulty-screened tasks from disjoint repositories. On HWE-Bench v1.1 (417 tasks), the resolve rate rises from 40.8% for the base model to 66.8% after SFT and 74.2% after RL (3-run mean), a gain of 33.4 percentage points. Code, sanitized tasks and trajectories, deduplicated RL container images, and model weights are released at https://github.com/Henry-Jessie/origent and https://huggingface.co/henryen (project page: https://henry-jessie.github.io/origent).",
+   "authors": [
+    "Fan Cui",
+    "Kexing Zhou",
+    "Youwei Zhuo"
+   ],
+   "published": "2026-11-28",
+   "url": "https://doi.org/10.48550/arxiv.2611.38637",
+   "pdf": "https://arxiv.org/pdf/2611.38637",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "arxiv:2612.02483",
+   "title": "When LLMs Meet SBFL: Combining Semantics and Spectra for RTL Bug Localization",
+   "abstract": "Accurately localizing the statements responsible for functional bugs is essential for efficient debugging of register-transfer-level (RTL) designs. Spectrum-based fault localization (SBFL) ranks suspicious statements using execution evidence, but its effectiveness depends strongly on test-vector quality, and its statistical scores often cannot distinguish the root cause from structurally related statements. Large language models (LLMs) provide complementary semantic evidence: they can precisely identify the buggy statement when their reasoning is correct, but may produce severe long-tail ranking errors when it fails. These contrasting characteristics suggest that LLM reasoning and SBFL should be integrated rather than treated as competing alternatives. Based on this observation, we propose LASER, a bidirectional framework in which LLM semantics improve spectrum construction while spectrum evidence stabilizes LLM reasoning. LASER introduces LLM-guided spectrum augmentation, which uses semantic guidance from the LLM to configure heuristic mutations of the bug-revealing test. The resulting tests are used to construct informative passing and failing execution spectra. LASER further introduces constraint-aware buggy-statement reasoning, which uses SBFL suspiciousness as an execution-grounded prior to constrain LLM-based semantic reranking and suppress unstable predictions.",
+   "authors": [
+    "Jianan Mu",
+    "Yuxuan Zou",
+    "Jiaping Tang",
+    "Jing Ye",
+    "Jiaxi Zhang",
+    "Huawei Li"
+   ],
+   "published": "2026-11-25",
+   "url": "https://arxiv.org/abs/2612.02483",
+   "pdf": "https://arxiv.org/pdf/2612.02483v1",
+   "venue": "arXiv cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-04"
+  },
   {
    "id": "arxiv:2612.01783",
    "title": "Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents",
@@ -223,6 +471,7 @@
     "Hugo Hadfield",
     "Prashanth Krishnamurthy",
     "Ramesh Karri",
+    "Jenai Xuning Yang",
     "Stan Birchfield",
     "Valts Blukis",
     "Farshad Khorrami",
@@ -230,7 +479,7 @@
    ],
    "published": "2026-11-30",
    "url": "https://arxiv.org/abs/2611.41336",
-   "pdf": "https://arxiv.org/pdf/2611.41336v1",
+   "pdf": "https://arxiv.org/pdf/2611.41336v2",
    "venue": "arXiv cs.RO",
    "source": "arXiv",
    "tags": [
