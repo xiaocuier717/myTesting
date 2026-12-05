@@ -1,8 +1,171 @@
 {
- "updated": "2026-12-04T01:05:30+00:00",
- "new_today": 11,
+ "updated": "2026-12-05T07:47:52+00:00",
+ "new_today": 7,
  "errors": [],
  "papers": [
+  {
+   "id": "arxiv:2612.06015",
+   "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
+   "abstract": "Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulation. However, existing benchmarks remain fragmented, mostly testing single-turn shape generation without structural physics or relying on model-based judges. We introduce CADAgentBench, an agentic benchmark for end-to-end mechanical engineering workflows across closed-ended reconstruction and open-ended structural design optimization. Each task provides an interactive sandbox with 3D rendering and an in-loop solver, while an isolated rule-based verifier grades true-scale geometry and unseen load checks. We ground 200 public tasks in real industrial parts and published standards, perturbing dimensions to limit reliance on prior knowledge and verifying task solvability. We benchmark 11 frontier LLM agents, finding that the strongest achieves 75.0% overall and different model families lead two different tracks. Trajectory analysis further reveals that dense drawings remain hard despite 3D rendering, whereas design agents overfit in-loop checks and fail the final judge. These findings provide practical guidance for the broader research community.",
+   "authors": [
+    "Jiale Liu",
+    "Guanguan Ke",
+    "Shaokun Zhang",
+    "Xinchen Zhang",
+    "Huazheng Wang",
+    "Qingyun Wu"
+   ],
+   "published": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.06015",
+   "pdf": "https://arxiv.org/pdf/2612.06015v1",
+   "venue": "arXiv cs.AI",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "arxiv:2612.05355",
+   "title": "LeanHardware: Bringing Formal Assurance to Vibe Hardware Development from Intent to RTL via Lean 4",
+   "abstract": "As LLMs become increasingly capable of generating RTL, ensuring that AI-generated hardware faithfully implements designer intent remains a fundamental challenge. This requires addressing two correctness gaps: natural-language specifications may not accurately capture intended behavior, and generated RTL may not satisfy the resulting specifications. To address these challenges, we present LeanHardware, a formal-methods-based framework that brings end-to-end assurance to vibe hardware development from designer intent to RTL in two stages. In Stage 1, LeanHardware uses executable LeanSpec models to identify specification uncertainties through concrete execution and clarify intended behavior through designer feedback. In Stage 2, LeanHardware directly generates Verilog, translates it into LeanRTL using a deterministic parser, and constructs Lean-checked refinement proofs against the clarified LeanSpec reference models. Across 329 designs from four benchmarks, LeanHardware achieves 98%, 98%, 94%, and 91% functional correctness on VerilogEval, RTLLM, CVDP, and ChipBench, respectively. With the same backbone LLM, Stage 1 improves RTL correctness from 81.5% to 96.0% on corrected benchmarks, while Stage 2 establishes unbounded refinement proofs for 79.0% and 92.1% of designs against cycle-level and transaction-level specifications, respectively. Our results show that proof-guided correction further improves weaker LLMs, while for stronger LLMs, specification clarification drives most correctness gains and formal proving primarily provides certification.",
+   "authors": [
+    "Wenji Fang",
+    "Ziyi Yang",
+    "Peichen Xie",
+    "Xian Zhang",
+    "Ruize Tang",
+    "Tianyu Chen",
+    "Fan Yang",
+    "Jing Wang",
+    "Yao Lu",
+    "Mengming Li",
+    "Wenkai Li",
+    "Zhiyuan Yan",
+    "Hongce Zhang",
+    "Zhiyao Xie"
+   ],
+   "published": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.05355",
+   "pdf": "https://arxiv.org/pdf/2612.05355v1",
+   "venue": "arXiv cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "arxiv:2612.05143",
+   "title": "COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design",
+   "abstract": "We study the problem of collaborative design creation on 2D computer-aided design (CAD). A human designer starts with a target design in mind. The designer then communicates to an AI agent over multiple iteration rounds on how to edit the design, using both freehand drawings and text, until it matches the target design. Analyzing 2,415 rounds of human-human collaborative design iteration from an existing corpus, mrCAD, reveals that humans often (88.2% of the time) only explicitly communicate how to change part of the design, while implicitly assuming that the changes will not break existing geometric relationships between parts. Building on this observation, we develop COMICA, a collaborative agent for 2D CAD capable of grounding multi-modal (drawing and text) edits while maintaining consistent geometric relationships across iterations. COMICA represents a design in two parts: a hierarchical tree consisting of low-level primitives (e.g., circles, arcs, lines) and high-level structures (e.g., repetitions, mirroring), and a constraint set over the nodes of the tree (e.g., alignment, concentricity). In each round, COMICA grounds the editing instruction by first using a VLM to generate a set of patches that alter the tree and the constraint set, then runs a differential constraint solver to align the geometries of the updated tree to match the constraints. In two user studies (n=80), COMICA reduced the time humans spent per successful design creation by about 20% against a baseline that uses a VLM to directly edit the design. In an offline evaluation, COMICA reduces rounds with structural, constraint, or unintended-edit failures from 31.7% to 19.3% with GPT-6 Astra and from 23.7% to 12.2% with Claude Opus 5.5.",
+   "authors": [
+    "Tao Wu",
+    "Yan Li",
+    "William P McCarthy",
+    "Guangyu Zhao",
+    "Runhao Li",
+    "Yewen Pu"
+   ],
+   "published": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.05143",
+   "pdf": "https://arxiv.org/pdf/2612.05143v1",
+   "venue": "arXiv cs.AI, cs.CV, cs.HC",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "LLM/智能体"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "doi:10.21203/rs.3.rs-11695938/v1",
+   "title": "Generative Reconstruction of Heritage Textiles via Hierarchical Semantic Regulation of Geometric Topology",
+   "abstract": "The digital preservation and generative reconstruction of Intangible Cultural Heritage (ICH) textiles involve distinct topological complexities for computer-aided design. When applied to highly geometric woven motifs, generic latent diffusion models frequently exhibit limitations in disentangling intrinsic structural patterns from stochastic photographic artifacts in the training data, leading to geometric inconsistencies and semantic drift. To mitigate this without modifying the underlying network architecture, this study introduces a hierarchical semantic regulation strategy for low-rank adaptation (LoRA) fine-tuning. Using a Zhuang Brocade dataset, we structured progressive conditioning groups to systematically evaluate the influence of prompt engineering on generative fidelity. Empirical results indicate that integrating explicit structural and topological descriptors regularizers the cross-attention mechanism, aligning the latent representations more closely with the physical grid constraints of traditional weaving. Compared to baseline object-level tagging, this joint semantic-structural approach yields quantifiable improvements in preserving mathematical symmetry and edge acuity. Furthermore, Kernel Density Estimation (KDE) of CLIP visual feature similarity (S NN = 0.887 ± 0.040) indicates that the generated motifs primarily represent latent space interpolations, thereby minimizing the probability of pixel-level overfitting. A cross-case validation utilizing a Miao Embroidery dataset further confirms the adaptability of this computationally lightweight workflow. Ultimately, this framework provides a robust digital reconstruction pipeline for structured heritage textiles, streamlining the integration of generative synthesis with standard CAD/CAM fabrication protocols.",
+   "authors": [
+    "Lehan Wang",
+    "Yaxin Li",
+    "Wendong Li"
+   ],
+   "published": "2026-12-03",
+   "url": "https://doi.org/10.21203/rs.3.rs-11695938/v1",
+   "pdf": "https://www.researchsquare.com/article/rs-11695938/latest.pdf",
+   "venue": "Research Square",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "arxiv:2612.06233",
+   "title": "CADRoom3D: One Image, Shared Geometry, Structured Rooms",
+   "abstract": "CADRoom3D recovers CAD objects and room structure from a single image in a feed-forward manner. The result is a compact 3D representation of the scene in the image. Using shared scene-wide geometric features, CADRoom3D performs object-normalized pose regression and produces CAD retrieval embeddings and plane sets. Lightweight heads sit on top of a feed-forward geometry transformer that serves as the image-level backbone. To exploit retrieved shape information while accommodating imperfect matches, we combine CAD-free and CAD-conditioned pose hypotheses at little additional cost. On ScanNet, CADRoom3D improves the state of the art from 21.0% to 35.4% in retrieval-aware alignment accuracy and from 50.5% to 69.6% in camera-frustum plane AP. Our CAD alignment generalizes zero-shot, and our pose regression heads outperform state-of-the-art CAD-free and CAD-conditioned pose estimators. CADRoom3D is fast, running in 63 ms (excluding segmentation) for an image containing 8 objects.",
+   "authors": [
+    "Can Gümeli",
+    "Weihang Li",
+    "Luca Collorone",
+    "Benjamin Busam"
+   ],
+   "published": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.06233",
+   "pdf": "https://arxiv.org/pdf/2612.06233v1",
+   "venue": "arXiv cs.CV, cs.GR, cs.LG",
+   "source": "arXiv",
+   "tags": [
+    "B-rep/几何"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "doi:10.1016/j.jeap.2026.101820",
+   "title": "Construing fairness: EAP certification, digital testing, and the discursive representation of AI-integrated assessment",
+   "abstract": "The English for Academic Purposes (EAP) certificate industry has undergone rapid transformation with the rise of digital testing and artificial intelligence. While traditional EAP certificates remain crucial for higher education access and immigration, test design and administration are increasingly mediated by digital platforms, adaptive algorithms, and automated scoring tools. This article examines how two EAP test providers — the Duolingo English Test (DET) and LanguageCert — discursively construe and represent notions of fairness, accessibility, and AI integration across their institutional web presence. The study focuses on the linguistic construal of the two tests under scrutiny: specifically, how providers represent themselves, their technologies, and their assessment philosophies in relation to fairness, access, and the human-AI interface. Employing corpus-assisted discourse analysis (CADS) — conducted in Sketch Engine on a 231,939-token (198,454-word) corpus — the study identifies lexical patterns associated with technology and human oversight and examines the discursive construals through which fairness and accessibility are represented. The article concludes by shortly discussing implications for academics, policymakers, and test developers at a time when AI-assisted assessment is likely to reshape language education.",
+   "authors": [
+    "Anna Anselmo"
+   ],
+   "published": "2026-12-02",
+   "url": "https://doi.org/10.1016/j.jeap.2026.101820",
+   "pdf": "https://www.sciencedirect.com/science/article/pii/S147515852600192X/pdf",
+   "venue": "Journal of English for Academic Purposes",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "doi:10.5281/zenodo.24752161",
+   "title": "Computational Models for pumped storage hydropower (FEM, CFD, 1D-3D).",
+   "abstract": "This deliverable presents the first iteration of computational models developed within WP3 of STOR-HY, aimed at supporting advanced condition monitoring and predictive maintenance of pumped-storage plants. The modelling activities address hydraulic, structural, and multiphysics aspects at different scales, providing the digital backbone for the CADS platform. The main achievements of this first iteration can be summarised as follows:o 1D simulation models. Using the SIMSEN platform, the first 1D representations of the demonstrator plants have been established. These models capture the global hydraulic and electromechanical response of the units under transient operation, including start-up, shutdown, and mode transitions. These models are being currently deployed in the demo sites of Alqueva (assessment of flexibility and grid services), Vilarinho (impact of load rejections on hydraulic short circuit operations), Le Cheylas (CADS modelling) and Pozu Figaredo (influence of the dense fluid in the dynamic response of the plant). CFD models. High-fidelity CFD simulations have been initiated for Cheylas, VSMC, Alqueva, and Vilarinho. The models reproduce steady-state and transient hydraulic behaviour, focusing on phenomena such as rotor–stator interaction, pressure pulsations, and cavitation risk. In Vilarinho, advanced LES simulations are being applied to study the flow through the Main Inlet Valve (MIV) under partial openings. FEM models. Structural finite element analyses have been set up for key components including runners, guide vanes, and spiral casings. These FEM models will later be coupled with CFD-derived pressures for transient stress predictions and fatigue assessments. Sediment transport models. Work has started on erosion modelling based on empirical correlations (IEC 62364:2019) and CFD–particle tracking approaches. These models are particularly relevant for La Rance and Cheylas, where sediment-laden flows are of concern, and will provide predictive input for erosion risk and maintenance planning. Virtual sensors and data fusion. It has been adapted the neural-network methodology previously validated in prototype turbines to the STOR-HY demonstrators. The framework for integrating stationary sensor signals (pressures, vibrations) with CFD/FEM reference datasets has been defined, allowing the future implementation of real-time virtual stress sensors within CADS.",
+   "authors": [
+    "David Valentín",
+    "Magdalena Neuhauser",
+    "Eliott Alloin",
+    "Guillaume Balarac",
+    "Bhushan R. Rode"
+   ],
+   "published": "2026-12-02",
+   "url": "https://doi.org/10.5281/zenodo.24752161",
+   "pdf": "https://zenodo.org/records/24752162/files/D3.2%20Computational%20Models%20for%20PSP%20(FEM,%20CFD,%201D-3D).%20First%20Iteration_vdef.pdf",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "tags": [
+    "EDA/芯片"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-05"
+  },
   {
    "id": "arxiv:2612.03410",
    "title": "Gradus: Reaching Hard-to-Hit Functional Coverage Targets via Contract-Guided Waypoints",
@@ -664,7 +827,7 @@
    ],
    "published": "2026-11-27",
    "url": "https://arxiv.org/abs/2611.37679",
-   "pdf": "https://arxiv.org/pdf/2611.37679v1",
+   "pdf": "https://arxiv.org/pdf/2611.37679v2",
    "venue": "arXiv cs.AR, cs.AI, cs.MA",
    "source": "arXiv",
    "tags": [
