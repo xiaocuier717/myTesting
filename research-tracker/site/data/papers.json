@@ -1,8 +1,52 @@
 {
- "updated": "2026-12-05T07:47:52+00:00",
- "new_today": 7,
+ "updated": "2026-12-06T07:35:18+00:00",
+ "new_today": 2,
  "errors": [],
  "papers": [
+  {
+   "id": "doi:10.21203/rs.3.rs-11892574/v1",
+   "title": "SpectraGate-3D: A Fuzzy Confidence-Guided Gated Convolution and Fast Fourier Generative Adversarial Network for High-Fidelity 3D Image Inpainting under Severe Data Loss",
+   "abstract": "Three dimensional (3D) images are often incomplete: magnetic resonance imaging (MRI) omits slices, computed tomography (CT) abounds with clipped planes at the edge of the field of view and depth scans omit occluded surfaces. We introduce SpectraGate-3D, a hybrid CNN-GAN for 3D image inpainting, consisting of three computational-intelligence parts: a zero-order Takagi-Sugeno fuzzy module, which transforms each voxel's distance to the observed data into a learnable confidence map, fuzzy-gated 3D convolutions, based on this confidence map, and a 3D fast Fourier convolution bottleneck, which assigns each voxel a receptive field encompassing the entire volume. The generator is trained against a spectrally normalised 3D PatchGAN with a tri-planar perceptual loss. The model is tested on brain MRI (BraTS 2020), chest CT and computer-aided design (CAD) shapes (ModelNet10) across five degradation families and 10–60% missing data with paired wilcoxon tests, three training seeds, distribution-shift studies and three applications. In comparison with partial convolutions, SpectraGate-3D achieves 0.75–0.76 dB higher hole peak signal-to-noise ratio (PSNR) and is within 0.41 ± 0.07 dB of a capacity-matched 3D U-Net while consuming less GPU memory and generating less oversmoothed fills. It achieves much better 3D hole completion than the 3D U-Net on MRI (+ 0.29 dB) and CAD shapes (+ 0.040 hole intersection-over-union), and the best shape completion under occlusion. We find from the ablations that, the Fourier bottleneck and perceptual loss improve the accuracy, the adversarial loss trades off around 0.4 dB of the PSNR for sharpness, and the fuzzy module provides interpretability but not accuracy.",
+   "authors": [
+    "Pujari Suresh Kumar",
+    "Sushama Rani Dutta"
+   ],
+   "published": "2026-12-04",
+   "url": "https://doi.org/10.21203/rs.3.rs-11892574/v1",
+   "pdf": "https://www.researchsquare.com/article/rs-11892574/v1.pdf?c=1796397189000",
+   "venue": "Research Square",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "doi:10.1145/3871844",
+   "title": "Beyond Surrogate Accuracy: Credibility-Aware LLM-Guided Design Space Exploration for High-Level Synthesis",
+   "abstract": "High-level synthesis (HLS) automates the translation of C/C++ programs into register-transfer level (RTL) implementations, yet achieving high-quality designs still requires navigating a vast pragma configuration space. Model-free design space exploration (DSE) incurs prohibitive synthesis costs, whereas model-based DSE relies on surrogate predictors that often generalize poorly in sparse, highly nonlinear configuration spaces—degrading Bayesian optimization (BO) when uncertainty estimates become unreliable for out-of-distribution inputs. We propose LENS-HLS, a two-stage DSE framework that integrates large language models (LLMs), BO, and neural surrogates by explicitly decoupling fast exploration from ground-truth verification. In Stage 1, an LLM–BO hybrid generator produces diverse candidate configurations guided by program semantics and HLS domain knowledge; a neural surrogate then rapidly screens these candidates without invoking synthesis. In Stage 2, a credibility-aware filtering mechanism leverages historical surrogate accuracy statistics and domain constraints to reject high-risk candidates and preserve diversity before committing the synthesis budget. On a benchmark suite of 37 kernels, LENS-HLS achieves a 2.20× arithmetic-mean speedup over AutoDSE. On a commonly used 10-kernel subset under an identical 5-hour online DSE budget, LENS-HLS attains a 2.15× speedup within 1 hour, exceeding HOLMES-HLS’s 5-hour result of 2.13×. LENS-HLS reaches a final speedup of 2.83× after 5 hours. These results demonstrate substantial improvements in time-to-quality and robust optimization under limited synthesis budgets.",
+   "authors": [
+    "Yujie Yan",
+    "Guanhua Chen",
+    "Yukang Chen",
+    "Jiaxin Huang",
+    "Jianyi Cheng",
+    "Keren Zhu"
+   ],
+   "published": "2026-12-03",
+   "url": "https://doi.org/10.1145/3871844",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3871844?download=true",
+   "venue": "ACM Transactions on Reconfigurable Technology and Systems",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-06"
+  },
   {
    "id": "arxiv:2612.06015",
    "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
@@ -1119,7 +1163,7 @@
    "authors": [
     "Saeid Rajabi",
     "Chengmo Yang",
-    "Satwik Patnaik"
+    "Satwik A. Patnaik"
    ],
    "published": "2026-11-21",
    "url": "https://doi.org/10.48550/arxiv.2611.28617",
