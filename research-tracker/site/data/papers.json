@@ -1,8 +1,91 @@
 {
- "updated": "2026-12-06T07:35:18+00:00",
- "new_today": 2,
+ "updated": "2026-12-07T08:14:16+00:00",
+ "new_today": 3,
  "errors": [],
  "papers": [
+  {
+   "id": "arxiv:2612.07261",
+   "title": "The Model Draws, the Tools Decide: A Fully Open-Source, AI-Driven Extension of the 130nm IHP SG13G2 PDK",
+   "abstract": "Large language model (LLM) agents now write code for many steps of the chip design flow, but anything that reaches silicon must be correct, whatever the model reports about its own work. We study this tension on a task that has so far required expert layout designers: drawing new standard cells. We present AION (AI-Optimized Netlist-to-Layout), a fully open-source RTL-to-GDS flow in which an LLM agent extends the standard-cell library of the open IHP SG13G2 130nm PDK with cells derived from the target design. AION keeps deterministic every step that existing tools already solve well and uses the model only where the search is open-ended: drawing the layout. Layout is posed as a coding task: the agent writes a Python generator on top of correct-by-construction primitives instead of raw GDS. The agent is never trusted: it may edit a single file, only host-run DRC, LVS and routability checks accept a layout, and a cell enters the library only if it beats the PDK cells it replaces. With Claude Opus 5.5, every cell in our logged runs passed verification in the first loop turn, in a median of 5.7 minutes and 32k output tokens (about US$1.31) per cell, whereas the open-weight models we tried produced no clean cell. On a dual-precision posit ALU taped out in a Tiny Tapeout tile in September 2026, the extended library reduces standard-cell area by 8.37% and routed wirelength by 11.50% versus a PDK-only baseline, with clean signoff; on a RISC-V core and a SHA-256 core, it reduces area by 4.64% and 4.68% and wirelength by 5.25% and 9.93%. We distill the lessons into takeaways for applying LLM agents to physical design.",
+   "authors": [
+    "Filippo Quadri",
+    "Davide Schiavone",
+    "David Mallasén",
+    "David Atienza"
+   ],
+   "published": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.07261",
+   "pdf": "https://arxiv.org/pdf/2612.07261v1",
+   "venue": "arXiv cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "arxiv:2612.07765",
+   "title": "Physics-Informed Neural Operator Surrogate for FeNAND Retention Prediction",
+   "abstract": "Retention analysis of ferroelectric field-effect transistors (FeFETs) requires repeated, computationally expensive technology computer-aided design (TCAD) simulations. We develop a physics-informed neural operator (PINO) surrogate for ferroelectric NAND (FeNAND) with a gate stack of hafnium zirconium oxide (HZO)/Al$_2$O$_3$/HZO. PINO predicts trap occupancies and polarization fields after retention, using TCAD-derived trap capture-emission and polarization equations as training constraints. These constraints, applied up to $10^5$ s, improve threshold-voltage prediction at retention times beyond the $10^3$-s TCAD training range. A separately trained current-voltage (I-V) model converts the predicted state into transfer curves. In blind tests where TCAD retention results were excluded from training, the combined model gives mean absolute threshold-voltage errors of 7.1 mV for erased (ERS) and 6.8 mV for programmed (PGM) states. Data-only Fourier neural operator (FNO) predictions lead to large threshold errors or thresholds outside the read range. GPU prediction provides a speedup of $>10^6$ over TCAD retention-and-read simulations. A Verilog-A implementation reproduces the I-V model predictions in a SPICE simulator. This framework provides a faster route to retention analysis in early-stage FeNAND studies.",
+   "authors": [
+    "Gyujun Jeong",
+    "Sungwon Cho",
+    "Minji Shon",
+    "Namhoon Kim",
+    "Prasanna Venkatesan",
+    "Woohyun Hwang",
+    "Kwangyou Seo",
+    "Suhwan Lim",
+    "Wanki Kim",
+    "Daewon Ha",
+    "Rishikesh Ranade",
+    "Kihang Youn",
+    "Ram Cherukuri",
+    "Yiyi Wang",
+    "Suman Datta",
+    "Asif Khan",
+    "Shimeng Yu"
+   ],
+   "published": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.07765",
+   "pdf": "https://arxiv.org/pdf/2612.07765v1",
+   "venue": "arXiv physics.comp-ph, cs.AI, cs.ET",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "arxiv:2611.31082",
+   "title": "ChiProgramBench: Can LLM Agents Rebuild Black-Box Circuits from Pin-Level Experiments?",
+   "abstract": "Understanding and rebuilding a system that can be run but not fully inspected is a core engineering skill. One designs experiments, forms hypotheses about how the system works, tests and revises them, and finally builds a replacement. To evaluate this capability in LLM agents, we present ChiProgramBench, a benchmark of 18 tasks derived from open-source processors, accelerators, codecs, transforms, interconnects, and control circuits. Agents are given black-box access to a reference circuit, allowing them to drive its inputs and observe its outputs without seeing its internal implementation. They are also provided with open-source EDA tools and must submit a gate-level netlist for the replacement core mapped to a public standard-cell library. We evaluate each task under two settings that differ in what the instructions reveal about the circuit and its pins. Both settings identify clocks and resets and document any fixed SRAM interfaces. In Anonymous Pins, agents see only generic names, widths, and directions for the remaining pins. Annotated Pins additionally describes the circuit's purpose and each pin's role. Hidden test cases compare the submitted netlist's outputs with the reference cycle by cycle. Power, delay, and area earn credit relative to the reference only when every case passes. Across 648 trials of six LLM agent configurations, successful agents recover algorithms and numerical conventions. The mean functional score, the cycle-weighted share of passed cases, is 28.3% with Anonymous Pins and 31.8% with Annotated Pins. Yet in each setting, exactly 51 of 324 trials (15.7%) pass every hidden case. Of these 102 fully passing designs, only 11 achieve a lower power-area-delay product than their respective references, demonstrating that reproducing a circuit's behavior and implementing it efficiently remain distinct challenges.",
+   "authors": [
+    "Tianrun Gou",
+    "Qingyao Yang",
+    "Wendong Xu",
+    "Liang Chen",
+    "Kuan Li",
+    "Ngai Wong"
+   ],
+   "published": "2026-11-23",
+   "url": "https://arxiv.org/abs/2611.31082",
+   "pdf": "https://arxiv.org/pdf/2611.31082v3",
+   "venue": "arXiv cs.AI, cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-07"
+  },
   {
    "id": "doi:10.21203/rs.3.rs-11892574/v1",
    "title": "SpectraGate-3D: A Fuzzy Confidence-Guided Gated Convolution and Fast Fourier Generative Adversarial Network for High-Fidelity 3D Image Inpainting under Severe Data Loss",
@@ -94,7 +177,7 @@
    ],
    "published": "2026-12-03",
    "url": "https://arxiv.org/abs/2612.05355",
-   "pdf": "https://arxiv.org/pdf/2612.05355v1",
+   "pdf": "https://arxiv.org/pdf/2612.05355v2",
    "venue": "arXiv cs.AR",
    "source": "arXiv",
    "tags": [
@@ -579,17 +662,17 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "doi:10.5281/zenodo.24548235",
+   "id": "doi:10.2139/ssrn.7755821",
    "title": "Can Language Models Follow a Hardware Specification Revision? Evidence from RISC-V, Verilog and VHDL",
-   "abstract": "An assistant reviewing a design across revisions must identify both changed rules and rules that remain valid. We measure whether it gets both editions right for each case. Across 16 new RISC-V and Verilog families, filtering to the requested edition and pooling over two answer positions solved 5/16 changes at 1.5B, tying the mixed-evidence baseline. Four executable RISC-V rules agreed with Spike and QEMU on 1,044 edition-specific outputs. We then screened 3,142 externally authored VHDL-93 files with GHDL and NVC under the 1993 and 2008 standards. Of 3,030 files on which both tools agreed and the original 1993 label matched, 46 changed acceptance. On a separately fixed 27-file challenge from two projects, reversing the printed edition order with answer letters fixed reversed the predicted change direction on 27/27 files at 1.5B and 24/27 at 7B. The older-first 7B format correctly directed 7/11 changes but raised false alarms on 15/16 stable files. The archive includes every scored response, both compiler judgments, three tested portability repairs and an Inspect AI task for evaluating other assistants.",
+   "abstract": "",
    "authors": [
     "Feilian Huang",
     "Yujia Liu"
    ],
    "published": "2026-11-26",
-   "url": "https://doi.org/10.5281/zenodo.24548235",
-   "pdf": "https://zenodo.org/records/24548236/files/main.pdf",
-   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.2139/ssrn.7755821",
+   "pdf": "https://doi.org/10.2139/ssrn.7755821",
+   "venue": "SSRN Electronic Journal",
    "source": "OpenAlex",
    "tags": [
     "EDA/芯片"
