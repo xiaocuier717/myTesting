@@ -1,8 +1,291 @@
 {
- "updated": "2026-12-07T08:14:16+00:00",
- "new_today": 3,
+ "updated": "2026-12-08T10:56:40+00:00",
+ "new_today": 12,
  "errors": [],
  "papers": [
+  {
+   "id": "arxiv:2612.11712",
+   "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+   "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks.",
+   "authors": [
+    "Zehan Zheng",
+    "Wei Cao",
+    "Chenlong Wang",
+    "Xingrui Wang",
+    "Esther Xu Fei",
+    "Jianwen Xie",
+    "Yaoyao Liu",
+    "Jieneng Chen",
+    "Alan Yuille"
+   ],
+   "published": "2026-12-07",
+   "url": "https://arxiv.org/abs/2612.11712",
+   "pdf": "https://arxiv.org/pdf/2612.11712v1",
+   "venue": "arXiv cs.CV",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "CAD 生成",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "arxiv:2612.10754",
+   "title": "CADeau: Multimodal Generation of CAD Models from Text and Images",
+   "abstract": "Computer-aided design (CAD) models provide editable geometry for inspection, modification, manufacturing and simulation, yet generating them from design intent remains time-consuming. We present CADeau, a multimodal method that generates executable CadQuery programs from natural-language descriptions and multiview RGB images. We extend existing text-and-code resources into a rendered dataset of 136,132 mechanical components with RGB views, depth maps, object masks and rendering metadata. The model requires only text and RGB images at inference, while depth prediction provides auxiliary geometric supervision during training. Across realistic renderings, CAD-style screenshots and photographs of 45 physical objects, CADeau achieves the strongest overall geometric fidelity. On realistic renderings, it reduces median Chamfer distance by $8.8\\times$, increases median F-score@0.05 from 0.2026 to 0.8164, and raises median DINO similarity from 0.7763 to 0.9227 relative to the best external result for each metric. In human evaluation against five competing methods, CADeau was selected as the best reconstruction in 53.6% of cases.",
+   "authors": [
+    "Husam Jubran",
+    "Jürg Alexander Schiffmann"
+   ],
+   "published": "2026-12-07",
+   "url": "https://arxiv.org/abs/2612.10754",
+   "pdf": "https://arxiv.org/pdf/2612.10754v1",
+   "venue": "arXiv cs.CV, cs.AI, cs.GR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "CAD 生成",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "arxiv:2612.10971",
+   "title": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories",
+   "abstract": "Assertion-based verification (ABV) is widely used to verify the intended behavior of hardware designs. However, writing high-quality SystemVerilog Assertions (SVAs) remains labor-intensive and requires expertise in RTL semantics, temporal reasoning, and formal verification. Existing LLM-based methods typically rely on one-shot generation or local repair, often producing assertions that are syntactically valid and formally provable but remain vacuous, exhibit weak connections to the design, or contribute little to coverage improvement. We present EvoSVA, a skill-learning multi-agent framework for evolutionary SVA generation. EvoSVA decomposes RTL specifications into verification obligations, generates diverse candidate assertion sets, evaluates them using syntax checking, formal verification, and coverage feedback, and promotes the most effective candidate across evolutionary rounds. It further distills promoted, failed, and non-promoted trajectories into reusable skills that guide subsequent generation. Experiments on multiple real-world designs demonstrate that EvoSVA achieves high syntactic validity and proof success rates while attaining extensive verification coverage. Code is available at https://github.com/WBChe/EvoSVA.",
+   "authors": [
+    "Wenbin Che",
+    "Hongce Zhang"
+   ],
+   "published": "2026-12-07",
+   "url": "https://arxiv.org/abs/2612.10971",
+   "pdf": "https://arxiv.org/pdf/2612.10971v1",
+   "venue": "arXiv cs.AI, cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "arxiv:2612.11070",
+   "title": "ReFuzzRTL: Fuzzing RISC-V RTL with Reinforcement Learning and Mined Assertions",
+   "abstract": "Modern hardware verification faces escalating challenges as processor designs grow increasingly complex, with traditional verification approaches struggling to provide adequate design behavior coverage while maintaining efficiency. Random testing fails to systematically explore critical corner cases, whereas formal verification suffers from scalability limitations and requires significant manual effort. Furthermore, emerging machine learning-guided verification techniques are limited by the lack of high-quality assertion datasets and intelligent stimulus generation strategies. This paper presents ReFuzzRTL, a reinforcement learning-based RTL fuzzing framework that combines intelligent mutation selection with adaptive assertion processing and validation. Our framework introduces two key innovations: (i) a Multi-Armed Bandit mutation engine (UCB1, $\\varepsilon$-greedy) that dynamically optimizes stimulus generation, and (ii) a systematic assertion fault-tagging and filtering procedure that identifies potentially unreliable mined assertions. Together, these components enable adaptive mutation selection and provide complementary property-level validation during fuzzing. Evaluation on three RISC-V processor architectures (Boom, Rocket, and CVA6) demonstrates improvements in coverage and differential-mismatch detection efficiency, together with successful detection of all nine injected Hardware Trojans. In addition to immediate verification gains, ReFuzzRTL establishes an open research platform with automated reporting and standardized datasets to support future ML-assisted verification. ReFuzzRTL thus advances RTL verification by delivering both practical improvements in fuzzing effectiveness and a long-term foundation for intelligent, data-driven hardware verification.",
+   "authors": [
+    "Mohammad Reza Heidari Iman",
+    "Oscar Francisco Lopez Carrasco",
+    "Giorgio Di Natale"
+   ],
+   "published": "2026-12-07",
+   "url": "https://arxiv.org/abs/2612.11070",
+   "pdf": "https://arxiv.org/pdf/2612.11070v1",
+   "venue": "arXiv cs.CR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "arxiv:2612.09384",
+   "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
+   "abstract": "Large language models (LLMs) are adept at generating general-purpose code but struggle in semiconductor engineering, where programs must follow the interfaces and conventions of specific industrial software, and such code is scarce in general training data. We present SiliconCoder, a 27B code LLM for semiconductor engineering that improves domain coding ability through a knowledge-tree-driven data flywheel and two-stage training. The flywheel maps industrial workflow stages to software packages and organizes each package's functions into a knowledge tree. Model performance on held-out tree-anchored tasks identifies evolving knowledge and capability gaps, guiding multiple rounds of targeted data collection and synthesis of automatically verifiable coding tasks with ground-truth answers. We first distill verified teacher responses, then train on the model's own verified responses once distillation gains plateau. When all samples for a task fail verification, its ground-truth answer guides error diagnosis and repair, yielding verified repair trajectories for training. Across 10 coding benchmarks spanning register-transfer-level (RTL) design, VHDL, Python hardware description languages (HDLs), SPICE netlists, and design-rule scripting, SiliconCoder scores higher than its base model on every benchmark, averaging 70.93% versus 52.47% while generating 37.2% fewer output tokens on average. With about 100$\\times$ fewer parameters, it performs on par with its 2.8T-parameter distillation teacher Kimi K3 and beats it on five benchmarks, and outperforms Gemini 3.0 Flash and Claude Sonnet 5.0.",
+   "authors": [
+    "Hongcheng Gao",
+    "Yipeng Wei",
+    "Hongda Li",
+    "Xinyi Zhou",
+    "Jianwei Wen",
+    "Yi Li",
+    "Shuo Sun",
+    "Yu Lei",
+    "Weiheng Li",
+    "Yajiao Wang"
+   ],
+   "published": "2026-12-06",
+   "url": "https://arxiv.org/abs/2612.09384",
+   "pdf": "https://arxiv.org/pdf/2612.09384v1",
+   "venue": "arXiv cs.CL, cs.AR, cs.SE",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "arxiv:2612.09474",
+   "title": "SAMCAD: Text-guided understanding of CAD Drawings across raster and vector modalities",
+   "abstract": "CAD drawing interpretation supports design automation and robotic construction. Dataset-specific categories limit existing models' recognition coverage and flexibility across engineering tasks. Text prompts support multi-source learning and task-specific queries from users or large language models (LLMs). Engineering tasks call for image-level recognition for visual review and vector-level outputs that preserve geometry for computation and drawing modification. The paper introduces SAMCAD for text-guided instance segmentation of architectural CAD drawings across raster and vector modalities. A multi-source training scheme is developed to adapt SAM 3 to engineering symbols using low-rank updates and text prompts from heterogeneous datasets. A vector recognition transfer method is designed for primitive grouping through feature alignment and instance queries shared with the image-level decoder. Across five open source datasets, SAMCAD outperforms Mask2Former in raster panoptic quality, with gains of up to 15.4%, and retains comparable recognition after vector transfer. An application with an LLM agent illustrates SAMCAD's support in drawing question answering and editing.",
+   "authors": [
+    "Zhengjie Liu",
+    "Jianing Zhang",
+    "Li Wang",
+    "Jie Wang",
+    "Tianxiao Cheng",
+    "Ruifeng Luo",
+    "Xianzhong Zhao"
+   ],
+   "published": "2026-12-06",
+   "url": "https://arxiv.org/abs/2612.09474",
+   "pdf": "https://arxiv.org/pdf/2612.09474v1",
+   "venue": "arXiv cs.CV",
+   "source": "arXiv",
+   "tags": [
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "doi:10.5281/zenodo.24858014",
+   "title": "Next-Generation Conceptual Idea for NVIDIA GPU Architecture for AI Factories: An Independent Conceptual Proposal for Protected Computational Admission, Selective Execution and Energy-Efficient AI Inference Across CUDA, Tensor Cores and NVLink",
+   "abstract": "Key Concept : Stop Computing What Is No Longer Needed Companion Publication : https://zenodo.org/records/24857584 Next-Generation AI Chips for AI Factories: Semiconductor Architecture for GPUs, TPUs, NPUs and Chiplets with Protected Computational Admission, Selective Execution and Hardware-Rooted Computational Authority Problem Space AI factories now run reasoning models, autonomous agents, multi-agent systems and distributed inference across large GPU clusters. These workloads branch, retry, backtrack and self-verify, so part of the work that is launched can become unnecessary while it is queued or running: an answer is accepted on another branch, a dependency changes, or a branch is abandoned. That work still uses GPU time, HBM bandwidth, NVLink traffic and energy. GPU software already reduces repeated work through CUDA Graphs, KV-cache management, prompt and prefix caching, speculative decoding, compiler optimisation and request scheduling and cancellation. This publication does not claim the general idea of avoiding unnecessary computation. It asks a narrower architectural question: Should a GPU execute an operation merely because it has been scheduled, or should physical execution also depend on unresolved computational necessity and currently valid execution authority, checked at the moment GPU resources would be activated? Proposed Architecture The architecture adds a protected admission layer in front of existing GPU arithmetic engines without redesigning them. Its core elements are: Computational Admission Unit (CAU): a protected admission controller that commits one reasoning operation per governed sequence. Reasoning Obligation Register (ROR): protected state recording which reasoning obligations are already accepted and which remain unresolved. Hardware-rooted computational authority: one-use execution grants bound to the exact qualified executable, the current dependency generation and a bounded resource reservation, consumed atomically at the point of physical issue. Protected memory ownership: versioned HBM objects, generation-bound DMA and KV-cache validation. Selective recomputation: only failed or unresolved obligations are recomputed; validated work is kept. Dual finality: completing a computation, accepting its result and releasing the output are three separate decisions. Implementation Alternatives Examined The 45-page publication examines eight prospective implementation alternatives. For each mechanism, it states where the check sits, what is checked and what is refused: Compiler-bound executable qualification: a CUDA kernel or CUDA Graph variant is bound to its exact image, launch geometry and buffers; a substituted or changed variant is refused. Dependency-generation validation: every grant carries the dependency generation under which the work was admitted; if an input, model state or upstream result changes, older grants are refused before launch. One-use grants and prospective command-processor interlocks: a launch is enabled only when its grant is unused and current, so duplicate, replayed or stale launches cannot start. Selective execution of unresolved obligations: work is admitted in bounded segments (for example decode segments), and a segment whose obligation is already resolved is not issued. Protected KV-cache reuse, HBM ownership and DMA admission: KV state is reused only when model, prefix, precision and generation match; DMA to reused or remapped memory is refused. Distributed admission across NVLink-connected GPUs: a multi-GPU step starts only when every required GPU is ready at a matching generation, and each GPU spends only its own exclusive credit; partial starts are fenced and reconciled. Selective recovery and dual finality: after a fault, accepted work is kept and only failed obligations are recomputed; output is released only with a separate authorisation. Prospective FPGA, RTL and on-die implementation: a staged path from inference-runtime adapters (for example around TensorRT-LLM or Dynamo serving workers), through FPGA and RTL prototypes, to prospective on-die interlocks. How It Could Fit NVIDIA Ecosystems The publication explores complementary mapping to CUDA, CUDA Graphs, TensorRT-LLM, NVIDIA Dynamo, Tensor Cores, GPU command processors, HBM memory systems and NVLink-connected infrastructure, with prospective relevance to Blackwell, Vera Rubin and later GPU generations. The objective is to test whether only currently necessary and authorised work can be admitted without redesigning GPU arithmetic engines or abandoning established software ecosystems. Potential Benefits Subject to implementation and measurement, the architecture seeks to support: Less redundant GPU computation and lower energy per accepted task. Higher useful inference throughput (goodput) and GPU utilisation. Less unnecessary HBM access and inter-GPU communication. Selective recomputation instead of repeating whole reasoning chains. Hardware-enforced refusal of stale, duplicate or unauthorised execution, and stronger memory protection. The publication addresses admission latency, silicon area, controller overhead, CUDA Graph variant growth, collective synchronisation, memory compatibility and limitations. It provides hypothetical break-even calculations, architectural diagrams, engineering FAQs and benchmark methods. Energy is saved only if avoided work exceeds the added admission, verification and coordination cost, measured against tuned baselines that already use caching, CUDA Graphs and scheduling. No measured savings, fabricated chip or commercial implementation is claimed. Independent Status and Company References This is an independent conceptual engineering proposal. It is not affiliated with, commissioned by, endorsed by or developed with NVIDIA, and it does not describe NVIDIA's internal designs or confirmed roadmap. NVIDIA product names are used only for prospective technical mapping. The industry-alignment material is AI-generated and must be cross-checked against the original filings and NVIDIA's own public documentation. No endorsement, validation, partnership, adoption, infringement or licensing need is stated or implied. PATENT PENDING CONCEPT (INDIA) Indian Patent Application No. 202631146150, filed 4 December 2026, continuing the technical work of Indian Patent Application No. 202631141999, filed 27 November 2026. Both are pending applications only. Nothing here states or implies that a patent has been granted; check status only on official registers (WIPO PATENTSCOPE and national patent offices). Foundational filings: Mothership PCT/IB2026/055615 (WO 2026/150382 A2), filed 4 June 2026, publicly disclosed 16 July 2026. ALF PCT/IB2026/053385 (WO 2026/115520), filed 7 April 2026, disclosed 4 June 2026. Read the full PCT filing by searching \"Sangam Das\" or PCT/IB2026/055615 on WIPO PATENTSCOPE, or at https://www.tdcommons.org/dpubs_series/12542/ Cross-reference disclosures:https://zenodo.org/records/24857584https://zenodo.org/records/24741756https://zenodo.org/records/24622479IETF Internet-Draft: https://datatracker.ietf.org/doc/draft-das-incremental-ai-inference-admission/ Declaration The underlying invention is human-originated. This document was prepared with AI assistance, may contain errors, and must be cross-checked against the original filed specifications and public technical sources. Not every concept described here is necessarily claimed. Author: Sangam Kumar Das, Independent Inventor, Balasore, Odisha, IndiaContact: sangamkumardas@protonmail.comLicence: CC BY-NC 4.0 International. No patent licence is granted by this publication. Keywords AI Accelerator Architecture, GPU Architecture, NVIDIA, CUDA, CUDA Graphs, TensorRT-LLM, NVIDIA Dynamo, Tensor Cores, GPU Command Processor, NVLink, HBM, Blackwell, Vera Rubin, Distributed Inference, LLM Inference, Collective Communication, AI Factories, Data Centre Efficiency, AI Energy Efficiency, Energy per Accepted Task, Inference Goodput, Selective Recomputation, Computational Redundancy Reduction, KV Cache, Speculative Decoding, Hardware Execution Interlocks, Execution Authorization, Admission Control, Memory Ownership, DMA Protection, FPGA Prototyping, RTL, AI Safety, Hardware Security Related Zenodo Records Computation Is Not Authority: https://zenodo.org/records/24767451A Skill Is Not a Capability: Hardware-Measured Robotic Capability Envelopes, Independent Safety Evaluation, and Capability Downgrade During Actuation: https://zenodo.org/records/23793254ALF PCT public record: https://zenodo.org/records/24438881 Keywords : NVIDIA GPU Architecture, NVIDIA CUDA, NVIDIA Blackwell, NVIDIA Vera Rubin, NVIDIA Tensor Cores, NVIDIA NVLink, NVIDIA NVSwitch, NVIDIA Dynamo, NVIDIA TensorRT-LLM, CUDA Graphs, Next-Generation GPU Architecture, Next-Generation AI Chips, AI Factories, AI Semiconductor Design, AI Accelerator Architecture, GPU Command Processor, GPU Inference Optimization, Energy-Efficient AI, Semiconductor Microarchitecture, Computational Admission Unit, CAU Architecture, Reasoning Obligation Register, ROR, Protected Computational Admission, Hardware-Rooted Computational Authority, Hardware-Enforced Execution, Compiler-Bound Execution, Selective GPU Execution, Computational Redundancy Suppression, Protected Sequential AI Inference, Verification-Bound Computational Authority, Hardware Interlocks, One-Use Execution Grants, Selective Recomputation, Residual Computational Graphs, KV-Cache Optimization, Distributed GPU Computing, Multi-GPU Architecture, High Bandwidth Memory, HBM, SRAM, DMA Controllers, Memory Ownership, GPU Memory Optimization, GPU Scheduling, Speculative Decoding, Mixture-of-Experts, MoE, Multi-Agent AI, Agentic AI Infrastructure, Reasoning Models, Large Language Models, LLM Inference Optimization, AI Data Centers, Data Center Energy Efficiency, AI Power Consumption, GPU Energy Efficiency, AI Inference Goodput, Accelerator Utilization, High-Performanc",
+   "authors": [
+    "Sangam Das"
+   ],
+   "published": "2026-12-05",
+   "url": "https://doi.org/10.5281/zenodo.24858014",
+   "pdf": "https://zenodo.org/records/24858015/files/NVIDIA_GPU_Protected_Computational_Admission_Conceptual_RTL_and_Engineering_Validation_51_Pages.pdf",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "arxiv:2612.08845",
+   "title": "HierAssert: Bridging Specifications and RTL Implementations through Hierarchical Constraint Construction for RTL Assertion Generation",
+   "abstract": "Assertion generation is essential for register-transfer level (RTL) functional verification. Despite the promise of large language models (LLMs), generating reliable, sufficiently restrictive, and complete assertions for error detection remains challenging. Existing methods combine specification-driven property extraction with RTL-aware constraint construction, yet face difficulties translating high-level specifications into precise RTL behaviors, while excessive reliance on implementation details may introduce behaviors insufficiently grounded in the specifications. To address these challenges, we propose HierAssert, a hierarchical constraint construction framework for LLM-assisted RTL assertion generation. It decomposes architectural requirements into functional responsibilities and fine-grained behavioral constraints through specification-grounded decomposition and implementation-aware construction. Moreover, SAT-based contract composition and counterexample-guided refinement identify constraint gaps and guide targeted refinement, ensuring collective consistency with architectural requirements. Experiments on six module- and CPU-level RTL benchmarks show that HierAssert achieves average syntax pass, proven, COI coverage, proof-core coverage, and mutation-based error detection rates of 99.99\\%, 94.46\\%, 89.75\\%, 84.01\\%, and 34.71\\%, respectively. It substantially outperforms three existing methods across all five metrics, demonstrating its effectiveness in generating reliable, sufficiently restrictive assertions for detecting subtle RTL defects.",
+   "authors": [
+    "Yonghao Wang",
+    "Sing Sen Ye",
+    "Long Fung Lok",
+    "Hongqin Lyu",
+    "Evangeline F. Y. Young"
+   ],
+   "published": "2026-12-05",
+   "url": "https://arxiv.org/abs/2612.08845",
+   "pdf": "https://arxiv.org/pdf/2612.08845v1",
+   "venue": "arXiv cs.AR, cs.SE",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "doi:10.5281/zenodo.24858087",
+   "title": "Next-Generation Conceptual Idea for AMD Instinct and Chiplet Architecture for AI Factories: An Independent Conceptual Proposal for Protected Computational Admission, Selective Execution and Energy-Efficient AI Inference Across ROCm, CDNA and Helios",
+   "abstract": "Stop Computing What Is No Longer Needed: How Protected Computational Admission Could Fit AMD Instinct, ROCm, CDNA and Chiplet-Based AI Factory Architectures Companion publication: https://zenodo.org/records/24857584 Problem Space AI factories now run reasoning models, autonomous agents and distributed inference across large chiplet-based accelerator systems. These workloads branch, retry, backtrack and self-verify, so part of the work that is launched can become unnecessary while it is queued or running: an answer is accepted on another branch, a dependency changes, or a branch is abandoned. That work still uses compute, HBM bandwidth, Infinity Fabric traffic and energy. Existing accelerator software already reduces repeated work through KV caching, prompt and prefix caching, speculative decoding, compiler optimisation, graph execution and request cancellation. This publication does not claim the general idea of avoiding unnecessary computation. It asks a narrower architectural question: Should an accelerator start physical work only after a protected, hardware-enforced check confirms that the work is still needed, still current and still authorised, at the moment its resources would be activated? Proposed Architecture The architecture adds a protected admission layer in front of existing arithmetic engines without redesigning them. Its core elements are: Computational Admission Unit (CAU): a protected admission controller that commits one reasoning operation per governed sequence. Reasoning Obligation Register (ROR): protected state recording which reasoning obligations are already accepted and which remain unresolved. Hardware-rooted computational authority: one-use execution grants bound to the exact qualified executable, the current dependency generation and a bounded resource reservation, consumed atomically at the point of physical issue. Protected memory ownership: versioned memory objects, generation-bound DMA and KV-cache validation. Selective recomputation: only failed or unresolved obligations are recomputed; validated work is kept. Dual finality: completing a computation, accepting its result and releasing the output are three separate decisions. Ten AMD-Oriented Design Alternatives Examined The 56-page publication examines ten prospective placements. For each, it states where the check sits, what is checked and what is refused: ROCm executable and graph-family selection: only a qualified executable variant for unresolved work is selected; variants for already-satisfied work are not launched. Protected AQL queue publication: a dispatch packet becomes visible to the queue only after admission; packets with a stale dependency generation or a consumed grant are not published. XCD-local credit and generation interlocks: each compute die debits only its own exclusive credit partition, and refuses grants carved for another die or bound to an old generation. IOD-side memory and HBM transfer admission: allocations and HBM transfers are checked against object version and destination generation; transfers to reused or remapped memory are refused. Hardware scheduler and ACE launch interlocks (prospective): a launch is enabled only when its one-use grant is unused and current, so duplicate or stale launches cannot start. Infinity Fabric transfer authorisation: inter-die transfers carry their admission identity; transfers outside the reserved fabric credit or route are refused. FPGA-based protected descriptor interlock: a prototype path to evaluate the contracts on existing systems, enforcing only the paths it physically controls. Helios collective-group admission: a multi-GPU collective starts only when every required participant is ready at a matching generation; partial starts are fenced and reconciled. CDNA 5 workgroup-processor-bound segments (prospective): work is admitted in bounded segments, so a segment whose obligation has been resolved is not issued. Dedicated control chiplet or shared CAU: centralised, distributed and I/O-side placements of the admission controller are compared. The publication describes a staged path: ROCm and AQL queue mediation in software, then RTL simulation and FPGA prototyping, then prospective chiplet-local or on-die control logic. It also discusses a neutral, prospective arrangement with India's SHAKTI and VEGA RISC-V processors as host control processors. Potential Benefits Subject to implementation and measurement, the architecture seeks to support: Less redundant accelerator computation and lower energy per accepted task. Higher useful inference throughput (goodput) and chiplet utilisation. Less unnecessary HBM and Infinity Fabric traffic. Selective recovery instead of repeating whole computations. Hardware-enforced refusal of stale, duplicate or unauthorised execution. The publication evaluates admission latency, silicon area, reservation cost, collective synchronisation, executable-variant growth, chiplet enforcement boundaries and limitations. It provides hypothetical break-even calculations, benchmark methods, diagrams, implementation protocols and 36 engineering FAQs. Energy is saved only if avoided work exceeds the added admission, verification and coordination cost, measured against tuned baselines that already use caching and scheduling. No measured savings, fabricated chip, deployment or guaranteed compatibility is claimed. Independent Status and Company References This is an independent conceptual engineering proposal. It is not affiliated with, commissioned by, endorsed by or developed with AMD, and it does not describe AMD's internal designs or confirmed roadmap. AMD product names are used only for prospective technical mapping. The industry-alignment material is AI-generated and must be cross-checked against the original filings and AMD's own public documentation. No endorsement, validation, partnership, adoption, infringement or licensing need is stated or implied. PATENT PENDING CONCEPT (INDIA) Indian Patent Application No. 202631146150, filed 4 December 2026, continuing the technical work of Indian Patent Application No. 202631141999, filed 27 November 2026. Both are pending applications only. Nothing here states or implies that a patent has been granted; check status only on official registers (WIPO PATENTSCOPE and national patent offices). Foundational filings: Mothership PCT/IB2026/055615 (WO 2026/150382 A2), filed 4 June 2026, publicly disclosed 16 July 2026. ALF PCT/IB2026/053385 (WO 2026/115520), filed 7 April 2026, disclosed 4 June 2026. Read the full PCT filing by searching \"Sangam Das\" or PCT/IB2026/055615 on WIPO PATENTSCOPE, or at https://www.tdcommons.org/dpubs_series/12542/ Cross-reference disclosures:https://zenodo.org/records/24857584https://zenodo.org/records/24741756https://zenodo.org/records/24622479IETF Internet-Draft: https://datatracker.ietf.org/doc/draft-das-incremental-ai-inference-admission/ Declaration The underlying invention is human-originated. This document was prepared with AI assistance, may contain errors, and must be cross-checked against the original filed specifications and public technical sources. Not every concept described here is necessarily claimed. Author: Sangam Kumar Das, Independent Inventor, Balasore, Odisha, IndiaContact: sangamkumardas@protonmail.comLicence: CC BY-NC 4.0 International. No patent licence is granted by this publication. Keywords AI Accelerator Architecture, AMD Instinct, MI350, MI355X, MI400, ROCm, HIP, CDNA, AQL Queues, Asynchronous Compute Engine, Infinity Fabric, Chiplet Architecture, XCD, I/O Die, HBM, Helios, EPYC, Collective Communication, Distributed Inference, AI Factories, Data Centre Efficiency, AI Energy Efficiency, Energy per Accepted Task, Inference Goodput, Selective Recomputation, Computational Redundancy Reduction, KV Cache, Speculative Decoding, Hardware Execution Interlocks, Execution Authorization, Admission Control, Memory Ownership, DMA Protection, FPGA Prototyping, RTL, RISC-V, AI Safety, Hardware Security Related Zenodo Records Computation Is Not Authority: https://zenodo.org/records/24767451A Skill Is Not a Capability: Hardware-Measured Robotic Capability Envelopes, Independent Safety Evaluation, and Capability Downgrade During Actuation: https://zenodo.org/records/23793254ALF PCT public record: https://zenodo.org/records/24438881 Keywords: AMD Instinct, AMD MI350, AMD MI355X, AMD MI400, AMD Helios, AMD ROCm, AMD HIP, AMD EPYC, AMD Pensando, AMD CDNA 4, AMD CDNA 5, AMD Infinity Fabric, AMD GPU Architecture, AMD Chiplet Architecture, Next-Generation Semiconductor Architecture, Next-Generation AI Chips, AI Factories, AI Semiconductor Design, AI Accelerator Architecture, Advanced Semiconductor Packaging, Accelerator Compute Die, XCD, I/O Die, IOD, Architected Queuing Language, AQL Queue, Asynchronous Compute Engine, ACE, Hardware Scheduler, Workgroup Processor, WGP, Computational Admission Unit, CAU Architecture, Reasoning Obligation Register, ROR, Protected Computational Admission, Hardware-Rooted Computational Authority, Hardware-Enforced Execution, Chiplet-Level Execution Admission, Compiler-Bound Execution, Selective Execution, Computational Redundancy Suppression, Protected Sequential AI Inference, Verification-Bound Computational Authority, One-Use Execution Grants, Hardware Interlocks, Selective Recomputation, Residual Computational Graphs, High Bandwidth Memory, HBM, SRAM, DMA Controllers, Memory Ownership, Die-to-Die Interconnect, Distributed GPU Computing, Multi-GPU Architecture, Heterogeneous Computing, GPU Scheduling, Energy-Efficient AI Inference, AI Compute Optimization, GPU Energy Efficiency, LLM Inference Optimization, KV-Cache Optimization, Speculative Decoding, Mixture-of-Experts, MoE, Multi-Agent AI, Agentic AI Infrastructure, Reasoning Models, AI Data Centers, Data Center Energy Efficiency, AI Power Consumption, Accelerator Utilization, AI Inference Goodput, High-Performance Computing, HPC, FPGA",
+   "authors": [
+    "Sangam Das"
+   ],
+   "published": "2026-12-05",
+   "url": "https://doi.org/10.5281/zenodo.24858087",
+   "pdf": "https://zenodo.org/records/24858088/files/AMD_Instinct_Chiplet_Protected_Computational_Admission_Conceptual_RTL_and_Engineering_Validation_62_Pages.pdf",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "arxiv:2612.08818",
+   "title": "Interpretable Multi-Modal 3D CAD Retrieval with Symmetric Chamfer Contour Reranking",
+   "abstract": "Boundary representations (B-Reps) are the standard data structure in industrial CAD systems, yet retrieving similar STEP (.stp/.step) parts in manufacturing workflows remains difficult when black-box neural embeddings obscure geometric reasoning or rely on proprietary geometry kernels. We present a two-stage, open-source retrieval system built on Open CASCADE and FAISS. In Stage 1 (V0.1), each CAD solid is decomposed into three interpretable modalities: a 72-dimensional rotation- and scale-invariant shape distribution vector (D2, D1, A3, and PCA eigenvalues), a 32-dimensional B-Rep machining and topology vector (analytic face counts/areas, fillet tori, and inner cylindrical holes), and a dual-mode oriented bounding box (OBB) size comparator supporting both scale-invariant proportion matching and strict physical tolerances. In Stage 2 (V0.2), a contour reranker samples 128 surface points from the STL mesh of the top-N candidates, aligns pose via right-handed PCA, and refines scores using symmetric Chamfer distance. Across 50 benchmark queries under coarse category-proxy labels, expanding the library from 300 to 2,000 parts raises V0.1 Top-1 proxy accuracy from 0.82 to 0.98 and Top-5 from 0.98 to 1.00 with 9.11 ms mean latency. On the 561-part reproducibility artifact, balanced modality weighting raises Top-1 proxy accuracy to 0.86 (MRR@10 = 0.9045), strict +/-20% OBB filtering preserves 94% query coverage while cutting V0.2 latency by 40%, and B-Rep machining consistency reranking raises Top-5 proxy accuracy to 0.98 while cutting Top-5 inner-hole MAE by 62% without GPU inference. We further document an 8-query blind-annotation calibration protocol (L3-L0) for future human-judged nDCG@10 evaluation, providing a reproducible, commercial-friendly baseline for industrial CAD reuse.",
+   "authors": [
+    "Yongfeng Li",
+    "Haotian Zhu",
+    "Nuoqi Zhou",
+    "Yi Zhang"
+   ],
+   "published": "2026-12-05",
+   "url": "https://arxiv.org/abs/2612.08818",
+   "pdf": "https://arxiv.org/pdf/2612.08818v1",
+   "venue": "arXiv cs.CV",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "arxiv:2612.08622",
+   "title": "DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference",
+   "abstract": "Long-context inference with large language models (LLMs) incurs substantial latency and memory costs. Attention-based prompt compression offers a training-free solution by retaining tokens with high attention scores. However, it implicitly assumes that attention scores faithfully reflect token importance. Through controlled experiments, we identify two failure modes that violate this assumption. First, attention scores are strongly biased toward tokens favored by position or local structure. Second, tokens in the same phrase are not treated equally, which causes phrase fragmentation. Further analysis reveals substantial query-agnostic attention variation associated with position and intrinsic token properties. Based on these observations, we propose \\textbf{D}ebiased \\textbf{A}ttention-based \\textbf{P}rompt \\textbf{C}ompression (\\textbf{DAPC}), a training-free framework that addresses both failure modes. The first component, Contrast-based Attention Debiasing (CAD), constructs a task-agnostic negative query to suppress shared background attention and emphasize task-relevant signal. The second component, Anchor2Span (A2S), treats high-scoring tokens as approximate phrase boundaries and expands them into candidate spans, lifting the extraction granularity from individual tokens to coherent phrases. Together, CAD and A2S mitigate attention bias and the associated phrase fragmentation. Experiments on LongBench, InfiniteBench, and DenseNeedle demonstrate consistent improvements over attention-based compression. Further analyses and ablations validate our bias diagnosis and both design choices. Our code and appendix are available at https://github.com/xiaoloongmeng/DAPC",
+   "authors": [
+    "Xiaolong Meng",
+    "Junping Du",
+    "Zhe Xue",
+    "Yingxia Shao",
+    "Zeli Guan",
+    "Tong Zhao",
+    "Di Wang",
+    "Ming Weng"
+   ],
+   "published": "2026-12-05",
+   "url": "https://arxiv.org/abs/2612.08622",
+   "pdf": "https://arxiv.org/pdf/2612.08622v1",
+   "venue": "arXiv cs.CL, cs.AI",
+   "source": "arXiv",
+   "tags": [
+    "LLM/智能体"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "arxiv:2612.10499",
+   "title": "MechCraft: Towards Physics-Aware CAD Generation for Functional Mechanical Assemblies",
+   "abstract": "Computer-Aided Design (CAD) is fundamental to mechanical engineering. Recent advances enable language models to generate CAD from drawings and design briefs, yet satisfying mechanical requirements during iterative generation presents two challenges: maintaining the correspondence between feedback and evolving designs, and identifying the coupled effects of local revisions. To address these challenges, we propose MechCraft, a physics-aware CAD generation framework with two complementary components. First, the Version-Bound Evidence Harness (VEH) binds executed geometry, measurements, kinematic checks, simulation results, and views to the design version that produced them. Second, Receipt-Grounded Revision (RGR) compares corresponding parts and interfaces across versions under matched conditions, exposing how local edits affect related requirements. Both components guide revision and candidate selection at inference time. Furthermore, we introduce the MechCraft Evaluation Suite, covering 15 drawing-guided tasks and seven requirement-driven families with deterministic geometric and kinematic checks. MechCraft improves requirement satisfaction for all four frontier models, raising the mean pass rate on drawings from 35.63% to 50.80%. Controlled studies identify geometric measurement as the main source of improvement in revision. On briefs, explicit specification content improves completion by 23.36 percentage points at matched prompt length, whereas standards text without numerical values lowers it.",
+   "authors": [
+    "Enze Ma",
+    "Jian Liu",
+    "Dazhao Du",
+    "Zeyu Liu",
+    "Song Guo"
+   ],
+   "published": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.10499",
+   "pdf": "https://arxiv.org/pdf/2612.10499v1",
+   "venue": "arXiv cs.GR, cs.AI, cs.SE",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "CAD 生成",
+    "B-rep/几何"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-08"
+  },
   {
    "id": "arxiv:2612.07261",
    "title": "The Model Draws, the Tools Decide: A Fully Open-Source, AI-Driven Extension of the 130nm IHP SG13G2 PDK",
@@ -244,7 +527,7 @@
    ],
    "published": "2026-12-03",
    "url": "https://arxiv.org/abs/2612.06233",
-   "pdf": "https://arxiv.org/pdf/2612.06233v1",
+   "pdf": "https://arxiv.org/pdf/2612.06233v2",
    "venue": "arXiv cs.CV, cs.GR, cs.LG",
    "source": "arXiv",
    "tags": [
