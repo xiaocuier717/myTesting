@@ -1,8 +1,54 @@
 {
- "updated": "2026-12-09T11:24:42+00:00",
- "new_today": 5,
+ "updated": "2026-12-10T14:29:35+00:00",
+ "new_today": 2,
  "errors": [],
  "papers": [
+  {
+   "id": "arxiv:2612.15051",
+   "title": "GENIE: Letting Coding Agents Out of the Bottle for Hardware Design",
+   "abstract": "FPGAs are used in datacenters, scale-up machines, as Smart-NICs and accelerators, and to prototype hardware designs. Yet, in spite of their widespread use, programming them requires deep hardware expertise and remains a difficult task. While LLM-based coding agents are increasingly automating the development of system software, hardware presents a far larger design space governed by strict multi-objective constraints requiring throughput, timing closure, resource fit, and host compatibility simultaneously. We hypothesize that shells and agents are complementary: the shell confines the design space to a small set of predefined interfaces, and the agent builds the application logic against them. To test this idea, we present GENIE, an agentic system that raises the level of abstraction from standardized hardware interfaces to plain-English application intent, turning behavioral descriptions into deployable accelerators. Built on the open-source Coyote v2 shell, GENIE pairs interactive specification disambiguation with a sandboxed design loop that uses shell-accurate simulation and data-rich performance feedback to iterate toward designs that are correct, fast, and compatible out of the box with existing software stacks. We evaluate GENIE on four typical datacenter tasks with open- and closed-weight models, vendor-native and open-source agent harnesses, and both RTL and HLS as implementation languages. Across 75 design sessions with Claude models, 91% delivered an accelerator that works correctly on the FPGA and 72% came within 10% of the throughput target, for at most a few tens of dollars per session. GENIE thus makes hardware specialization a routine design decision rather than a multi-year engineering effort.",
+   "authors": [
+    "Maximilian Jakob Heer",
+    "Andrei Girjoaba",
+    "Yongjun He",
+    "Luhao Liu",
+    "Benjamin Ramhorst",
+    "Gustavo Alonso",
+    "Jonas Dann"
+   ],
+   "published": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15051",
+   "pdf": "https://arxiv.org/pdf/2612.15051v1",
+   "venue": "arXiv cs.AR, cs.AI",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "arxiv:2612.14358",
+   "title": "What Does 100% Functional Coverage Guarantee? Measuring and Achieving Closure Soundness in RTL Verification",
+   "abstract": "Coverage closure is the signoff gate of RTL verification and, increasingly, the reward that LLM-driven stimulus generators optimize. Yet 100% coverage says only that every bin was hit, not which bugs it guarantees to expose. We define closure soundness: the fraction of faults for which a covergroup has a revealing bin, where every legal test exposes the fault. We derive bins from the map that determines hardware behavior: the compiler pullback of register-level regimes when firmware lowers user descriptors, and kill-region partitioning (KRP) of 2QBF robust-kill cubes when parameters reach RTL directly. On 45 deduplicated non-trivial mutants of three open-source modules, 1D covergroups guarantee none of the held-out axi_addr faults; KRP guarantees 92.3-100.0% and 85.7-100.0% on two modules (54.5-63.6% on the third) while partitioning the legal space; pinned covering arrays guarantee every fault but cover only 1.6-11.1%. On StridedTile-6L, a synthetic tiling compiler with 1.35M configurations and 750 random defects, a mechanical pullback guarantees 62.8% of mixed register defects in 11.8K bins, versus at most 44.8% for user-space crosses up to 30.6K bins. On an industrial block, both real bugs are mode-level and pullback bins grow only 1.008-1.21x under 4.8x scale-out. We release all code and data.",
+   "authors": [
+    "Veni Mohan"
+   ],
+   "published": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.14358",
+   "pdf": "https://arxiv.org/pdf/2612.14358v1",
+   "venue": "arXiv cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-10"
+  },
   {
    "id": "arxiv:2612.12850",
    "title": "XR and AI for Sustainable Building Renovation: An Integrated Measure-Model-Make Approach",
