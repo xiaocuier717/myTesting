@@ -1,8 +1,265 @@
 {
- "updated": "2026-12-10T14:29:35+00:00",
- "new_today": 2,
+ "updated": "2026-12-11T15:08:17+00:00",
+ "new_today": 10,
  "errors": [],
  "papers": [
+  {
+   "id": "arxiv:2612.17181",
+   "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+   "abstract": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
+   "authors": [
+    "Junwei He",
+    "Hongbo Ma",
+    "Qinfeng Xiao",
+    "Jiakui Hu",
+    "Heyuan Li",
+    "Xiangchen Yin",
+    "Meng Luo",
+    "Runyi Yang",
+    "Liaoyuan Fan",
+    "Yapeng Mi",
+    "Song Wang",
+    "Yanjun Zhao",
+    "Yuanhao Su",
+    "Xiao Cui",
+    "Jie Huang",
+    "Zhe Cao",
+    "Dubing Chen",
+    "Sibo Wang",
+    "Shuangkang Fang",
+    "Guanting Dong",
+    "Guanyu Jiang",
+    "Rui Huang",
+    "Yiwu Zhong",
+    "Xiaoguang Han",
+    "Chenfanfu Jiang",
+    "Houqiang Li",
+    "Ping Luo",
+    "Marc Pollefeys",
+    "Luc Van Gool"
+   ],
+   "published": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17181",
+   "pdf": "https://arxiv.org/pdf/2612.17181v1",
+   "venue": "arXiv cs.GR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "CAD 生成",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "arxiv:2612.17179",
+   "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking",
+   "abstract": "Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challenges. Existing post-training methods for LLM-based design verification pose testbench generation primarily as a stimulus-generation task optimizing for coverage, leaving functional checking largely unexplored. While stimulus generation can be supervised using a golden design and coverage, functional checking also requires a diverse population of faulty design variants to distinguish correct from incorrect behavior. This creates a scaling challenge, as each testbench must be evaluated against multiple variants for rich supervision. To address this, we programmatically generate hidden populations of netlist-level mutations. Building on this, we introduce CheckmateRTL, an end-to-end post-training recipe for SystemVerilog testbench stimulus-generation and functional checking. Our approach combines teacher distillation with reinforcement learning from verifiable rewards (RLVR) across syntax, stimulus, and checking objectives via six verifiable rewards. Applied to 9B and 27B models on CVDP non-agentic tasks, our 27B model surpasses frontier models GLM-5.2-FP8 (753B) and Kimi-K2.5 (1T). Despite non-agentic training, it also transfers to CVDP Heavy Agentic. The largest gain is in functional checking, where our 27B model reaches 36.2% pass@1 on non-agentic CVDP cid013, 12.8% points ahead of frontier and RTL-specialized baselines. Our pipeline uses exclusively open-source tooling. We also port existing design verification benchmarks from commercial EDA tools to open-source alternatives and openly release the benchmark ports, datasets, and trained models.",
+   "authors": [
+    "Cristian Gutierrez-Gomez",
+    "Arnau Ayguade",
+    "Bernat Homs",
+    "Emanuele Parisi",
+    "Razine Moundir Ghorab",
+    "Gokcen Kestor",
+    "Miquel Moreto",
+    "Dario Garcia-Gasulla"
+   ],
+   "published": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17179",
+   "pdf": "https://arxiv.org/pdf/2612.17179v1",
+   "venue": "arXiv cs.AR, cs.AI, cs.LG",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "arxiv:2612.17157",
+   "title": "Do LLMs 'Speak' RTL? A Report on RTL Interpretation and Logic Synthesis Reasoning",
+   "abstract": "Large language models (LLMs) now produce impressive register-transfer level (RTL) designs, and they are being adopted as assistants for nearly every task in chip design, from RTL/testbench generation at the front-end to DRC cleanup at the back-end. Writing RTL, however, is not the same as understanding what that RTL represents and what it becomes after logic synthesis. This report addresses the lack of understanding of how LLMs reason about RTL constructs. We ask four frontier models with different capabilities to reason about four synthesis-relevant properties of common RTL idioms (flip-flop inference, clock gating, toggle propagation, and reset style) on ten targeted counterexamples and eight curated cryptographic cores. We then compare every answer with ground truth results from Cadence Genus. Our central finding is that LLMs do not speak RTL natively: On straightforward code, the models agree closely with Genus; on code whose meaning depends on synthesis semantics, most of them do not. GPT-5.6 Sol matches Genus exactly on six of the ten counterexamples, while the other three models match only the baseline, and on a 2048-bit RSA core three of the four models overestimate the flip-flop count by more than 11x. All prompts, counterexamples, curated designs, and results are open sourced.",
+   "authors": [
+    "Samuel Pagliarini",
+    "Mayler Martins"
+   ],
+   "published": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.17157",
+   "pdf": "https://arxiv.org/pdf/2612.17157v1",
+   "venue": "arXiv cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "arxiv:2612.16564",
+   "title": "VeriReconFormer: Primitive-Feature Decoupling with Explicit Topology and Length for B-Rep to CAD Sequence Reconstruction on the VeriBRep Dataset",
+   "abstract": "Recovering a parametric CAD model from its boundary representation means inferring the sequence of modelling operations behind a shape that stores only its final geometry, and that sequence is what makes a model editable rather than merely viewable. Recent sequence generators produce such operations, yet three properties of the problem are left for the network to learn on its own: the topological structure that ought to constrain which faces attend to which, the separation of scales between macroscopic primitives and microscopic features, and the length of the sequence. This paper presents VeriReconFormer, which makes these three properties explicit rather than learned. BRepFormer injects four geometric biases into the attention scores of a graph-guided transformer: topological distance, Euclidean distance, normal-vector angle and edge convexity. It pairs them with a mesh-space modality that is independent of the topological graph, aligned to the B-Rep features through gated early fusion and cross-attentive late fusion. An asymmetric projection head trained with a margin-relaxed decorrelation loss then turns the separation of scales into an architectural constraint rather than an emergent property. SeqDecoder decodes every position in parallel from learnable queries, so no step depends on its predecessor, and selects the parameter space of each step through a soft-gated bias on the predicted command. A dedicated length head supplies the terminal position as a supervised target; over-generation falls from 24.10% to 0.18% on the 300K subset and to 0.04% at one million, with command accuracy and geometric quality unchanged. On the one million pairs of VeriBRep, VeriReconFormer outperforms Brep2Seq and UV-Net on all seven metrics, raising Feature parameter accuracy from 69.52% to 80.81% and reaching an exact command-sequence match of 93.61% and a volumetric IoU of 0.8158.",
+   "authors": [
+    "Xiangxiang Wang",
+    "Jun Liu",
+    "Xun Cheng",
+    "Yongbin Yu",
+    "Kaiyi Xue",
+    "Jingye Cai"
+   ],
+   "published": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16564",
+   "pdf": "https://arxiv.org/pdf/2612.16564v1",
+   "venue": "arXiv cs.GR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "CAD 生成",
+    "B-rep/几何"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "arxiv:2612.16515",
+   "title": "OptiLean: Trusted and Scalable Agentic Hardware Optimization under Formal Specifications",
+   "abstract": "LLM agents can optimize digital hardware rapidly, but their designs may exploit gaps in validation and violate specifications. We present OptiLean, an optimization loop with a trusted verification gate. An agent proposes an implementation and a Lean proof, the gate translates the design to Lean, checks the proof against a fixed specification, and admits only verified candidates. To scale verification, we extend a Python-based RTL language with functional combinators for structured proofs and introduce hierarchical contract composition. In a compute-array case study, a blueprint for contract-based optimization across core and network levels, we improve area and completion time while formally verifying functionality and a bound on the worst-case completion time. Code: https://github.com/huawei-csl/optilean",
+   "authors": [
+    "Felix Arnold",
+    "Giulio Girelli",
+    "Ryan Amaudruz",
+    "Renzo Andri",
+    "Lukas Cavigelli"
+   ],
+   "published": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16515",
+   "pdf": "https://arxiv.org/pdf/2612.16515v1",
+   "venue": "arXiv cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "arxiv:2612.16240",
+   "title": "BRepAssemblyLLM: Reasoning over BReps for Executable CAD Assembly",
+   "abstract": "CAD assembly requires identifying which faces or edges mate and determining how to position one part relative to the other. We introduce BRepAssemblyLLM, to our knowledge the first geometry-conditioned large language model (LLM) framework to predict both the mating-entity indices and the rigid transform from two native boundary representations (BReps). Our Topology-Aware BRep Encoder aggregates features from incident faces and edges, allowing the LLM to distinguish similar mating candidates by their surrounding geometry. The LLM selects one entity from each part, and their local frames provide the reference for predicting the relative pose. Our three-stage training strategy combines BRep--text alignment, supervised mating-entity selection, and CAD-guided group relative policy optimization (GRPO) over complete assembly actions, rewarding surface contact and penalizing interpenetration for valid placements of correctly matched entities. On the Fusion360 Gallery benchmark, BRepAssemblyLLM achieves state-of-the-art performance in pairwise CAD assembly, with 89.61% top-1 connectivity accuracy and a mean pose Chamfer distance of 0.0321. The code will be released.",
+   "authors": [
+    "Haopeng Sun",
+    "Sheng Jin",
+    "Wentao Liu",
+    "Chen Qian"
+   ],
+   "published": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16240",
+   "pdf": "https://arxiv.org/pdf/2612.16240v1",
+   "venue": "arXiv cs.CV",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "arxiv:2612.16181",
+   "title": "Vigil: Scalable Deductive Liveness Verification for RTL",
+   "abstract": "Verifying unbounded liveness of register-transfer-level (RTL) hardware is essential for ruling out deadlocks, livelocks, and starvation that can hang a system even when all safety invariants hold, yet remains intractable on realistic multi-module designs. Symbolic liveness checkers either blow up in BDD size on wide datapaths or stall during IC3/PDR reachability search once cross-module handshakes couple with wide counters. Deductive verification diagrams avoid multi-frame unrolling via predicate graphs and ranking functions, but embed temporal acceptance directly into the graph structure and rely on manual node splitting and rank construction. We present Vigil, a deductive RTL liveness verifier built on a sound certificate calculus for full Linear Temporal Logic (LTL). Vigil encodes past temporal obligations in deterministic Boolean history variables to rewrite specifications and fairness assumptions into memoryless reactivity normal form, turning arbitrary LTL verification into fair bad-cycle elimination on a property-free predicate graph. To discharge candidate strongly connected components (SCCs) without splitting graph nodes, activated bit-vector ranking functions trigger descent on hardware progress events and reduce proof checking to independent single-step word-level SMT queries, complemented by symbolic lasso and recurrent-set refutation witnesses. An LLM-driven counterexample-guided loop automates search by generating and refining candidate certificates from obligation-local checker diagnostics. Across 340 SystemVerilog liveness benchmarks, including designs from OpenTitan, CVA6, and PULP, Vigil resolves 338 (99.4%), proving 322 and refuting 16, versus 241 (70.9%) for nuXmv, and 99 of 101 (98.0%) multi-module designs, including all 28 (100%) supported by baseline frontends versus 8 (28.6%) for SymbiYosys and 7 (25.0%) for nuXmv.",
+   "authors": [
+    "Jingyu Ke",
+    "Boxuan Liang",
+    "Jingyang Li",
+    "Guoqiang Li"
+   ],
+   "published": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16181",
+   "pdf": "https://arxiv.org/pdf/2612.16181v1",
+   "venue": "arXiv cs.LO, cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "arxiv:2612.16639",
+   "title": "Does Finer Supervision Help? Global, Face-Wise and Multi-Task Graph Learning for CAD-Based Drawability Prediction",
+   "abstract": "Graph neural network (GNN) surrogates can be trained with a single graph-level target, node-level targets, or both. Whether finer supervision improves graph-level prediction is difficult to isolate, because the two target types usually come from different sources. We study this question for drawability prediction of sheet-metal components from boundary-representation computer-aided design (CAD) models, where repeated finite-element simulations are costly. We use 2,570 parametric geometries from four structurally distinct U-Channel part classes and drawability targets derived from low-fidelity inverse-forming simulations. Because the global target is an exact element-weighted aggregation of the face-wise targets, direct global, face-wise, global-from-face-wise, and joint multi-task supervision can be compared without changing the predicted quantity. We evaluate UV-Net alongside Drawability-GNN, a lightweight, task-adapted architecture combining face-adjacency graph embeddings with global geometric descriptors. In mixed-class cross-validation, Drawability-GNN achieves R2 = 0.871 for direct global regression at the part level and R2 = 0.900 for face-wise regression at the face level, evaluated on their respective prediction domains. Aggregating face-wise predictions does not improve part-level accuracy over direct global regression. The best observed multi-task weighting reduces the mixed-class global validation root mean squared error (RMSE) of Drawability-GNN by approximately 5% relative to direct global single-task training. Leave-one-class-out evaluations reveal limited generalization to unseen CAD part classes. Thus, finer supervision helps part-level prediction only as an auxiliary objective, not as a replacement for direct global regression; face-wise regression remains valuable for CAD-aligned spatial feedback.",
+   "authors": [
+    "Philipp Stocker",
+    "Tobias Lehrer",
+    "Fabian Duddeck",
+    "Marcus Wagner"
+   ],
+   "published": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16639",
+   "pdf": "https://arxiv.org/pdf/2612.16639v1",
+   "venue": "arXiv cs.CE",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "CAD 生成"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "doi:10.21203/rs.3.rs-11770969/v1",
+   "title": "Mechanical Drawing Feature Extraction for Automating Quality Report Generation within an Industry 4.0 Framework",
+   "abstract": "In the era of Industry 4.0, quality assurance in high-precision manufacturing demands automated, verifiable data extraction from engineering drawings. Manual transcription of dimensional, tolerance, and Geometric Dimensioning and Tolerancing (GD&T) data from 2D drawings to inspection reports represents a critical bottleneck — labour-intensive, error-prone, and incompatible with the digital thread of a Model-Based Enterprise (MBE). This paper presents a hybrid intelligence desktop application that automates quality report generation by correlating dimensional data extracted from paired Initial Graphics Exchange Specification (IGES) Computer-Aided Design (CAD) files and vector Portable Document Format (PDF) drawings. The multi-stage pipeline combines deterministic IGES parsing, heuristic PDF vector-text matching, targeted computer vision via OpenCV template matching, and Large Language Model (LLM)-based GD&T classification through engineered prompting — all governed by a mandatory Human-in-Command selection workflow that structurally prevents unverified data from entering the final output. The system was validated through an industrial case study at Ansaldo Energia using ten diverse technical drawings, achieving approximately 98% correct detection of dimensions with tolerances and approximately 80% correct single-pass LLM classification of GD&T symbols. The architecture offers a transparent, cost-effective alternative to opaque commercial Application Programming Interfaces (APIs), redefining human–AI collaboration for reliable, scalable quality assurance.",
+   "authors": [
+    "Amine Messai",
+    "Luca Mantelli",
+    "Alessandro Sorce",
+    "Fulvio Giannoni"
+   ],
+   "published": "2026-12-10",
+   "url": "https://doi.org/10.21203/rs.3.rs-11770969/v1",
+   "pdf": "https://doi.org/10.21203/rs.3.rs-11770969/v1",
+   "venue": "Research Square",
+   "source": "OpenAlex",
+   "tags": [
+    "LLM/智能体"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "arxiv:2612.15841",
+   "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+   "abstract": "Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration. VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures. It further incorporates cross-model knowledge transfer to broaden this supervision beyond a single model's experience using other open-source models. We demonstrate the generalizability of VeriTune by applying it to three open-source LLMs: Qwen-2.5-7B, Qwen-2.5-Coder-7B, and Llama-3.1-8B. Experimental results show that VeriTune achieves up to 96.0% synthesis pass rate on a large-scale benchmark and 98.7% on VerilogEval, substantially outperforming existing methods.",
+   "authors": [
+    "Saeid Rajabi",
+    "Chengmo Yang",
+    "Satwik Patnaik"
+   ],
+   "published": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15841",
+   "pdf": "https://arxiv.org/pdf/2612.15841v1",
+   "venue": "arXiv cs.AI, cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-11"
+  },
   {
    "id": "arxiv:2612.15051",
    "title": "GENIE: Letting Coding Agents Out of the Bottle for Hardware Design",
@@ -362,7 +619,7 @@
   },
   {
    "id": "doi:10.5281/zenodo.24858087",
-   "title": "Next-Generation Conceptual Idea for AMD Instinct and Chiplet Architecture for AI Factories: An Independent Conceptual Proposal for Protected Computational Admission, Selective Execution and Energy-Efficient AI Inference Across ROCm, CDNA and Helios",
+   "title": "Next-Generation Conceptual Architecture for AMD Instinct and Chiplet Architecture for AI Factories: An Independent Conceptual Proposal for Protected Computational Admission, Selective Execution and Energy-Efficient AI Inference Across ROCm, CDNA and Helios",
    "abstract": "Stop Computing What Is No Longer Needed: How Protected Computational Admission Could Fit AMD Instinct, ROCm, CDNA and Chiplet-Based AI Factory Architectures Companion publication: https://zenodo.org/records/24857584 Problem Space AI factories now run reasoning models, autonomous agents and distributed inference across large chiplet-based accelerator systems. These workloads branch, retry, backtrack and self-verify, so part of the work that is launched can become unnecessary while it is queued or running: an answer is accepted on another branch, a dependency changes, or a branch is abandoned. That work still uses compute, HBM bandwidth, Infinity Fabric traffic and energy. Existing accelerator software already reduces repeated work through KV caching, prompt and prefix caching, speculative decoding, compiler optimisation, graph execution and request cancellation. This publication does not claim the general idea of avoiding unnecessary computation. It asks a narrower architectural question: Should an accelerator start physical work only after a protected, hardware-enforced check confirms that the work is still needed, still current and still authorised, at the moment its resources would be activated? Proposed Architecture The architecture adds a protected admission layer in front of existing arithmetic engines without redesigning them. Its core elements are: Computational Admission Unit (CAU): a protected admission controller that commits one reasoning operation per governed sequence. Reasoning Obligation Register (ROR): protected state recording which reasoning obligations are already accepted and which remain unresolved. Hardware-rooted computational authority: one-use execution grants bound to the exact qualified executable, the current dependency generation and a bounded resource reservation, consumed atomically at the point of physical issue. Protected memory ownership: versioned memory objects, generation-bound DMA and KV-cache validation. Selective recomputation: only failed or unresolved obligations are recomputed; validated work is kept. Dual finality: completing a computation, accepting its result and releasing the output are three separate decisions. Ten AMD-Oriented Design Alternatives Examined The 56-page publication examines ten prospective placements. For each, it states where the check sits, what is checked and what is refused: ROCm executable and graph-family selection: only a qualified executable variant for unresolved work is selected; variants for already-satisfied work are not launched. Protected AQL queue publication: a dispatch packet becomes visible to the queue only after admission; packets with a stale dependency generation or a consumed grant are not published. XCD-local credit and generation interlocks: each compute die debits only its own exclusive credit partition, and refuses grants carved for another die or bound to an old generation. IOD-side memory and HBM transfer admission: allocations and HBM transfers are checked against object version and destination generation; transfers to reused or remapped memory are refused. Hardware scheduler and ACE launch interlocks (prospective): a launch is enabled only when its one-use grant is unused and current, so duplicate or stale launches cannot start. Infinity Fabric transfer authorisation: inter-die transfers carry their admission identity; transfers outside the reserved fabric credit or route are refused. FPGA-based protected descriptor interlock: a prototype path to evaluate the contracts on existing systems, enforcing only the paths it physically controls. Helios collective-group admission: a multi-GPU collective starts only when every required participant is ready at a matching generation; partial starts are fenced and reconciled. CDNA 5 workgroup-processor-bound segments (prospective): work is admitted in bounded segments, so a segment whose obligation has been resolved is not issued. Dedicated control chiplet or shared CAU: centralised, distributed and I/O-side placements of the admission controller are compared. The publication describes a staged path: ROCm and AQL queue mediation in software, then RTL simulation and FPGA prototyping, then prospective chiplet-local or on-die control logic. It also discusses a neutral, prospective arrangement with India's SHAKTI and VEGA RISC-V processors as host control processors. Potential Benefits Subject to implementation and measurement, the architecture seeks to support: Less redundant accelerator computation and lower energy per accepted task. Higher useful inference throughput (goodput) and chiplet utilisation. Less unnecessary HBM and Infinity Fabric traffic. Selective recovery instead of repeating whole computations. Hardware-enforced refusal of stale, duplicate or unauthorised execution. The publication evaluates admission latency, silicon area, reservation cost, collective synchronisation, executable-variant growth, chiplet enforcement boundaries and limitations. It provides hypothetical break-even calculations, benchmark methods, diagrams, implementation protocols and 36 engineering FAQs. Energy is saved only if avoided work exceeds the added admission, verification and coordination cost, measured against tuned baselines that already use caching and scheduling. No measured savings, fabricated chip, deployment or guaranteed compatibility is claimed. Independent Status and Company References This is an independent conceptual engineering proposal. It is not affiliated with, commissioned by, endorsed by or developed with AMD, and it does not describe AMD's internal designs or confirmed roadmap. AMD product names are used only for prospective technical mapping. The industry-alignment material is AI-generated and must be cross-checked against the original filings and AMD's own public documentation. No endorsement, validation, partnership, adoption, infringement or licensing need is stated or implied. PATENT PENDING CONCEPT (INDIA) Indian Patent Application No. 202631146150, filed 4 December 2026, continuing the technical work of Indian Patent Application No. 202631141999, filed 27 November 2026. Both are pending applications only. Nothing here states or implies that a patent has been granted; check status only on official registers (WIPO PATENTSCOPE and national patent offices). Foundational filings: Mothership PCT/IB2026/055615 (WO 2026/150382 A2), filed 4 June 2026, publicly disclosed 16 July 2026. ALF PCT/IB2026/053385 (WO 2026/115520), filed 7 April 2026, disclosed 4 June 2026. Read the full PCT filing by searching \"Sangam Das\" or PCT/IB2026/055615 on WIPO PATENTSCOPE, or at https://www.tdcommons.org/dpubs_series/12542/ Cross-reference disclosures:https://zenodo.org/records/24857584https://zenodo.org/records/24741756https://zenodo.org/records/24622479IETF Internet-Draft: https://datatracker.ietf.org/doc/draft-das-incremental-ai-inference-admission/ Declaration The underlying invention is human-originated. This document was prepared with AI assistance, may contain errors, and must be cross-checked against the original filed specifications and public technical sources. Not every concept described here is necessarily claimed. Author: Sangam Kumar Das, Independent Inventor, Balasore, Odisha, IndiaContact: sangamkumardas@protonmail.comLicence: CC BY-NC 4.0 International. No patent licence is granted by this publication. Keywords AI Accelerator Architecture, AMD Instinct, MI350, MI355X, MI400, ROCm, HIP, CDNA, AQL Queues, Asynchronous Compute Engine, Infinity Fabric, Chiplet Architecture, XCD, I/O Die, HBM, Helios, EPYC, Collective Communication, Distributed Inference, AI Factories, Data Centre Efficiency, AI Energy Efficiency, Energy per Accepted Task, Inference Goodput, Selective Recomputation, Computational Redundancy Reduction, KV Cache, Speculative Decoding, Hardware Execution Interlocks, Execution Authorization, Admission Control, Memory Ownership, DMA Protection, FPGA Prototyping, RTL, RISC-V, AI Safety, Hardware Security Related Zenodo Records Computation Is Not Authority: https://zenodo.org/records/24767451A Skill Is Not a Capability: Hardware-Measured Robotic Capability Envelopes, Independent Safety Evaluation, and Capability Downgrade During Actuation: https://zenodo.org/records/23793254ALF PCT public record: https://zenodo.org/records/24438881 Keywords: AMD Instinct, AMD MI350, AMD MI355X, AMD MI400, AMD Helios, AMD ROCm, AMD HIP, AMD EPYC, AMD Pensando, AMD CDNA 4, AMD CDNA 5, AMD Infinity Fabric, AMD GPU Architecture, AMD Chiplet Architecture, Next-Generation Semiconductor Architecture, Next-Generation AI Chips, AI Factories, AI Semiconductor Design, AI Accelerator Architecture, Advanced Semiconductor Packaging, Accelerator Compute Die, XCD, I/O Die, IOD, Architected Queuing Language, AQL Queue, Asynchronous Compute Engine, ACE, Hardware Scheduler, Workgroup Processor, WGP, Computational Admission Unit, CAU Architecture, Reasoning Obligation Register, ROR, Protected Computational Admission, Hardware-Rooted Computational Authority, Hardware-Enforced Execution, Chiplet-Level Execution Admission, Compiler-Bound Execution, Selective Execution, Computational Redundancy Suppression, Protected Sequential AI Inference, Verification-Bound Computational Authority, One-Use Execution Grants, Hardware Interlocks, Selective Recomputation, Residual Computational Graphs, High Bandwidth Memory, HBM, SRAM, DMA Controllers, Memory Ownership, Die-to-Die Interconnect, Distributed GPU Computing, Multi-GPU Architecture, Heterogeneous Computing, GPU Scheduling, Energy-Efficient AI Inference, AI Compute Optimization, GPU Energy Efficiency, LLM Inference Optimization, KV-Cache Optimization, Speculative Decoding, Mixture-of-Experts, MoE, Multi-Agent AI, Agentic AI Infrastructure, Reasoning Models, AI Data Centers, Data Center Energy Efficiency, AI Power Consumption, Accelerator Utilization, AI Inference Goodput, High-Performance Computing, HPC, FPGA",
    "authors": [
     "Sangam Das"
