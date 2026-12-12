@@ -1,8 +1,28 @@
 {
- "updated": "2026-12-11T15:08:17+00:00",
- "new_today": 10,
+ "updated": "2026-12-12T14:49:07+00:00",
+ "new_today": 1,
  "errors": [],
  "papers": [
+  {
+   "id": "doi:10.5281/zenodo.25045056",
+   "title": "STUDY ON THE INTEGRATED USE OF ARTIFICIAL INTELLIGENCE IN COMPUTER-AIDED DESIGN: THE DESIGN OF PLANE CURVES.",
+   "abstract": "The integration of artificial intelligence (AI) into Computer-Aided Design (CAD) workflows presents opportunities for automating complex geometric reconstructions, particularly in the realm of reverse engineering. This paper introduces an AI-driven methodology for the parametric reconstruction of arbitrary geometries by transforming visual and dimensional data into precise mathematical formulations. In this study, the AI model was supplied with specific boundary dimensions and reference images of a randomized test profile, with the objective of synthesizing the analytical equations necessary to recreate the shape. These AI-generated formulas were subsequently executed using the Curve from Equation command within the Generative Shape Design module of CATIA V5-6R2020, successfully translating the algorithmic output into high-fidelity digital geometry. The proposed method demonstrates significant practical utility in reverse engineering applications by addressing the inherent limitations of traditional sketch reconstruction. By replacing a fragmented profile, traditionally constructed from distinct, segmented lines and curves, with a unified mathematical function, this AI-assisted workflow guarantees superior geometric continuity. The results indicate that this approach not only accelerates the digital reconstruction of physical parts but also yields inherently smoother, mathematically robust CAD models optimized for advanced downstream manufacturing and analysis.",
+   "authors": [
+    "Academic Journal of Manufacturing Engineering"
+   ],
+   "published": "2026-12-15",
+   "url": "https://doi.org/10.5281/zenodo.25045056",
+   "pdf": "https://zenodo.org/records/25045057/files/AJME_COFARU2_2026.pdf",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "CAD 生成",
+    "B-rep/几何"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-12"
+  },
   {
    "id": "arxiv:2612.17181",
    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
