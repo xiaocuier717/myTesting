@@ -1,8 +1,72 @@
 {
- "updated": "2026-12-12T14:49:07+00:00",
- "new_today": 1,
+ "updated": "2026-12-13T13:29:15+00:00",
+ "new_today": 3,
  "errors": [],
  "papers": [
+  {
+   "id": "doi:10.1080/00396265.2026.2775677",
+   "title": "Survey Management System: an open-source QGIS plugin for digital archiving and spatial management of Nigerian cadastral survey records",
+   "abstract": "Nigerian cadastral firms keep survey records on paper or as unconnected CAD files, and re-typing plans is the main barrier to digital archiving. This paper presents the Survey Management System, an open-source QGIS plugin that imports beacons, traverse legs and title-block metadata from DXF and DWG plans into a spatial database, using a language model for title blocks and requiring user confirmation before saving. Across 12 plans from three sources, an assumed Boundary-layer drafting convention held for only one, yet all imported; 85% of metadata values were exact, and both errors were caught at confirmation. Case-study closure reached 1:15,200.",
+   "authors": [
+    "Chukwuma Ugwu",
+    "Joe Odeh"
+   ],
+   "published": "2026-12-12",
+   "url": "https://doi.org/10.1080/00396265.2026.2775677",
+   "pdf": "https://eartharxiv.org/repository/object/12897/download/22867/",
+   "venue": "Survey Review",
+   "source": "OpenAlex",
+   "tags": [],
+   "score": 0,
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "doi:10.26434/chemrxiv.15013802/v1",
+   "title": "SHAPE: An Agentic Framework for Intent-Guided Hardware Design with Simulation-Based Evaluation and Refinement for Self-Driving Laboratories",
+   "abstract": "Building self-driving laboratories (SDLs) requires broad engineering expertise to translate experimental requirements into specially designed hardware modules that work together. Even then, it is hard to know before fabrication whether a design will meet those requirements. Here we present SHAPE (Self-driving laboratory Hardware design through an Agentic Planning and Evaluation framework), which guides agents through Pahl and Beitz’s systematic design method and uses physics-based simulation to evaluate the resulting hardware designs against experimental requirements and guide revisions before fabrication. Large language model agents translate experimenters’ requests, including existing equipment and preferences, into requirements, compare concepts and generate three-dimensional computer-aided design (CAD) models. Using CADTwin, a Model Context Protocol server, they convert CAD assemblies into simulation assets. Kinematic replay and physics-based simulation assess module operation and interactions against requirements. Design decisions are linked to requirement identifiers, enabling failures to be traced to stages requiring revision. Once designs have been evaluated in simulation, their CAD models can be added to a shared CAD library for reference or reuse in subsequent SDL designs assessed against new requirements. SHAPE developed and refined hardware designs for SolPrep, a proposed benchtop SDL for solution preparation. It also refined CAD models of ALBATROSS, an existing SDL for automated battery electrolyte screening, and converted them into simulation assets. Researchers can use SHAPE to develop simulation-tested hardware designs for new SDLs tailored to their needs, and to convert existing SDL hardware models into simulation assets for applications such as evaluating future modifications.",
+   "authors": [
+    "박성민",
+    "Hyun-Gi Lee",
+    "Yegyeong Oh",
+    "Jaekyeong Han",
+    "Dong-Hwa Seo"
+   ],
+   "published": "2026-12-11",
+   "url": "https://doi.org/10.26434/chemrxiv.15013802/v1",
+   "pdf": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15013802/v1",
+   "venue": "ChemRxiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "doi:10.3390/electronics15245821",
+   "title": "Reduced-Precision Lockstep for Fault-Resilient Nonlinear Function Units in Deep Neural Network Accelerators",
+   "abstract": "We propose reduced-precision lockstep (RPL) for nonlinear function units (NFUs) used in AI computations to limit output-error propagation at low hardware cost. NFUs compute nonlinear functions for activation, gating, and attention; output errors can propagate across layers and alter predictions. Given the cost of replicating large multiply–accumulate arrays, we selectively protect the NFU, a block with a narrower functional scope. The smaller impact of low-order-bit faults in several evaluated models motivates pairing a fixed-point Main NFU with a reduced-precision Checker NFU. RPL retries a request once when absolute output differences exceed thresholds derived from fault-free Main–Checker deviations. The Checker is used only for comparison; accepted Main outputs retain their original precision. We evaluate RPL using register-transfer-level (RTL) NFU outputs in six models under matched transient faults at representative Main datapath signals. For INT16 YOLOS-Ti, detection F1 relative to fault-free RTL predictions increased from 73.411% without protection to 99.953% with RPL-Q1.8. In 28 nm standard-cell synthesis, complete activation function unit area overhead relative to the unprotected design was 11.31–21.86% for RPL and 57.79% for full-precision dual modular redundancy.",
+   "authors": [
+    "Eugene Kim",
+    "Aron Jo",
+    "Jiwoong Choi",
+    "Jongsoo Choi",
+    "Seongsoo Lee"
+   ],
+   "published": "2026-12-11",
+   "url": "https://doi.org/10.3390/electronics15245821",
+   "pdf": "https://www.mdpi.com/2079-9292/15/24/5821/pdf",
+   "venue": "Electronics",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-13"
+  },
   {
    "id": "doi:10.5281/zenodo.25045056",
    "title": "STUDY ON THE INTEGRATED USE OF ARTIFICIAL INTELLIGENCE IN COMPUTER-AIDED DESIGN: THE DESIGN OF PLANE CURVES.",
@@ -1318,7 +1382,7 @@
   {
    "id": "doi:10.5281/zenodo.24692220",
    "title": "BenchFuzz: Sound Differential Fuzzing, Certified Repair and LLM-Guided Generation for RISC-V Cores — A Controlled Study on PicoRV32 and a Head-to-Head Comparison on Encarsia's Rocket and BOOM Bugs",
-   "abstract": "Processor verification needs stimulus, a trustworthy verdict, and a way from a long failing test to a fix. Recent LLM-guided fuzzers report large gains in coverage and bug counts, but evaluate detection alone, on different designs, metrics and budgets. We present BenchFuzz, a role-separated differential verification loop for RISC-V cores in which every LLM output is a proposal checked by a validator or a formal proof, and evaluate it in two settings. On PicoRV32, a lockstep oracle over the RISC-V Formal Interface raises no false alarm on upstream RTL (150/150 control runs), reproduces Cascade's bug P6 on the commit Cascade evaluated, and exposes a residual fence deviation on current master. Random and mutational generators saturate all reachable RTL within a few hundred programs and detect 14 of 15 injected bugs; delta debugging shrinks failures by a median 93.1%. A template repair baseline produces gate-passing patches for 9 of 14 bugs, of which whole-core formal equivalence certifies only 7; a free-tier LLM (gemini-3.5-flash-lite) repairs 12 of 14 with certified pass@1 0.74 and no gate-passing but wrong patch, and a blind control shows that on plain operator faults it uses the observed failure (0.82 against 0.33). On the 60 Rocket and BOOM bugs of the Encarsia benchmark, where DifuzzRTL, ProcessorFuzz and Cascade have per-bug results, BenchFuzz with a random generator matches DifuzzRTL and ProcessorFuzz on Rocket (one bug short of Cascade) and exceeds all three on BOOM; LLM-written generator templates, derived only from measured ISA gaps and validated on the bug-free cores, raise detection to 16 and 19 of 30 and find 6 bugs none of the three detects, with a few free-tier requests and minutes per bug. ChipFuzzer reports more (20 per core) with commercial models and 24h per bug. Every detection is replayed on its bug-free core; these checks exposed five Rocket and BOOM floating-point and CSR behaviours that differ from Spike and would otherwise have been reported as bugs, and applied to each program instead of filtering those behaviours they add a BOOM bug none of the three detects (20 of 30 BOOM bugs). A dual-hart PicoRV32 whose arbiter log is replayed lets delta debugging shrink timing-sensitive concurrency failures to 2–13 lines, and an 11M–85M-parameter generator trained from scratch on mutant kills matches, but does not yet beat, the generators it learned from on held-out Rocket and BOOM mutants. We close with the capabilities BenchFuzz lacks and a roadmap to FPGA acceleration.",
+   "abstract": "Processor verification needs stimulus, a trustworthy verdict, and a way from a long failing test to a fix. Recent LLM-guided fuzzers report large gains in coverage and bug counts, but evaluate detection alone, on different designs, metrics and budgets. We present BenchFuzz, a role-separated differential verification loop for RISC-V cores in which every LLM output is a proposal checked by a validator or a formal proof, and evaluate it in two settings. On PicoRV32, a lockstep oracle over the RISC-V Formal Interface raises no false alarm on upstream RTL (150/150 control runs), reproduces Cascade's bug P6 on the commit Cascade evaluated, and exposes a residual fence deviation on current master. Random and mutational generators saturate all reachable RTL within a few hundred programs and detect 14 of 15 injected bugs; delta debugging shrinks failures by a median 93.1%. A template repair baseline produces gate-passing patches for 9 of 14 bugs, of which whole-core formal equivalence certifies only 7; a free-tier LLM (gemini-3.5-flash-lite) repairs 12 of 14 with certified pass@1 0.74 and no gate-passing but wrong patch, and a blind control shows that on plain operator faults it uses the observed failure (0.82 against 0.33). On the 60 Rocket and BOOM bugs of the Encarsia benchmark, where DifuzzRTL, ProcessorFuzz and Cascade have per-bug results, BenchFuzz with a random generator matches DifuzzRTL and ProcessorFuzz on Rocket (one bug short of Cascade) and exceeds all three on BOOM; LLM-written generator templates, derived only from measured ISA gaps and validated on the bug-free cores, raise detection to 16 and 19 of 30 and find 6 bugs none of the three detects, with a few free-tier requests and minutes per bug; setup sequences derived from model checking of never-activated bugs find a Rocket and a BOOM bug no fuzzer had found. ChipFuzzer reports more (20 per core) with commercial models and 24h per bug. Every detection is replayed on its bug-free core; these checks exposed five Rocket and BOOM floating-point and CSR behaviours that differ from Spike and would otherwise have been reported as bugs, and applied to each program instead of filtering those behaviours they add a BOOM bug none of the three detects (20 of 30 BOOM bugs). A dual-hart PicoRV32 whose arbiter log is replayed lets delta debugging shrink timing-sensitive concurrency failures to 2–13 lines, and an 11M–85M-parameter generator trained from scratch on mutant kills matches, but does not yet beat, the generators it learned from on held-out Rocket and BOOM mutants. We close with the capabilities BenchFuzz lacks and a roadmap to FPGA acceleration.",
    "authors": [
     "Subodh Satish Dalvi"
    ],
