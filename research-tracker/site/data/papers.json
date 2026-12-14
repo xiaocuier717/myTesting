@@ -1,8 +1,31 @@
 {
- "updated": "2026-12-13T13:29:15+00:00",
- "new_today": 3,
- "errors": [],
+ "updated": "2026-12-14T14:07:53+00:00",
+ "new_today": 1,
+ "errors": [
+  "arXiv: HTTP Error 503: Service Unavailable"
+ ],
  "papers": [
+  {
+   "id": "doi:10.5281/zenodo.25161932",
+   "title": "Replication package for: Technological instruments and generative AI for DST embroidery file generation: a systematic literature review",
+   "abstract": "This replication package accompanies the systematic literature review \"Technological instruments and generative AI for DST embroidery file generation: a systematic literature review\" (Díaz Uceda and Cueva Chávez), submitted to Visual Computing for Industry, Biomedicine, and Art. The review examines how software, stitch-path algorithms, embroidery hardware and generative AI models, including large language models for text-to-CAD and G-code synthesis, affect the generation of Tajima DST embroidery files, stitch quality and production efficiency compared with traditional digitization. It follows PRISMA 2020. The searches covered Scopus, Web of Science, ScienceDirect and the IEEE Computer Society Digital Library with 26 queries, which identified 1436 records. After deduplication, 791 unique records remained. Of these, 193 were sought in full text, 125 were assessed, and 111 studies were included. The package is a single ZIP file containing: the review protocol (in Spanish) and the log of all 26 searches (query strings, dates, filters and result counts); the review database with screening, eligibility and extraction fields for the 791 unique records, with abstracts removed; the audit trails for deduplication, title screening and full-text retrieval; the unedited outputs of the LLM agents that performed title screening, data extraction and metadata coding; Additional files 1–4 of the article (PRISMA 2020 checklist, search strategies, screening and selection log, and data extraction, in English); the figures, the BibTeX records of the 111 included studies (all with a DOI) and the Python scripts of the review pipeline; a self-contained script, reproduce/reproduce_prisma_counts.py, which recomputes the PRISMA flow counts from the package using only the Python standard library. Use of AI tools. LLM agents running Gemini 4 (Hydrogen and Neon variants) in Google Antigravity performed title screening, full-text extraction and metadata coding. Claude Opus 5.5 (Anthropic) checked that their outputs followed the required formats. The authors spot-checked a set of randomly chosen articles, but did not record which ones or how many. Section 3.4 of the article describes these procedures in full. Not included. The package does not include abstracts or raw database exports (because of the databases' terms of use), the full texts of the primary studies (copyright) or any credentials. License. Data and documentation are released under CC BY 4.0; the scripts are released under the MIT License.",
+   "authors": [
+    "Carlos Alonso Díaz Uceda",
+    "Walter Manuel Cueva Chavez"
+   ],
+   "published": "2026-12-13",
+   "url": "https://doi.org/10.5281/zenodo.25161932",
+   "pdf": "https://doi.org/10.5281/zenodo.25161932",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "tags": [
+    "CAD 生成",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-14"
+  },
   {
    "id": "doi:10.1080/00396265.2026.2775677",
    "title": "Survey Management System: an open-source QGIS plugin for digital archiving and spatial management of Nigerian cadastral survey records",
