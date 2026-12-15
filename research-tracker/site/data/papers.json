@@ -1,10 +1,129 @@
 {
- "updated": "2026-12-14T14:07:53+00:00",
- "new_today": 1,
- "errors": [
-  "arXiv: HTTP Error 503: Service Unavailable"
- ],
+ "updated": "2026-12-15T19:33:01+00:00",
+ "new_today": 5,
+ "errors": [],
  "papers": [
+  {
+   "id": "doi:10.47852/bonviewaaes62029869",
+   "title": "Neural Network Decision Support System for Modernization Project Management of Machine-Building Production",
+   "abstract": "The transition to Industry 4.0 and Industry 5.0 demands unprecedented automation, digitalization, and adaptability from machine-building enterprises. Modernization projects—technological retooling, new product introduction, or digital transformation— are critical for competitiveness yet inherently complex, multicriteria, and performed under uncertainty. Existing CAD, PLM, and conventional project management tools fail to capture nonlinear dynamics, semantic knowledge, or generative design synthesis and treat planning, design, and optimization as sequential tasks, yielding suboptimal solutions. This paper presents a neural network-based decision support system (NN DSS) integrating six original models and methods: a network model of production dynamics combining entropy degradation and technology learning; a dynamic Mixture of Experts with reinforcement learning for semantic analysis and knowledge transfer; a hybrid generative design system using parametric generators, graph neural networks, and conditional diffusion for constraint-aware 3D part generation; a cascade hierarchical optimization method for process planning using ensemble learning and NSGA II; a structural entropy-based model for facility layout synthesis; and a unified NN DSS architecture grounded in Ashby’s law of requisite variety. Key contributions include the first unified framework for entropy, learning, and stability; adaptive expert lifecycle management; constraint-aware generative design; a cascade optimizer reducing complexity by ~60% while improving quality; structural entropy as a novel layout objective; and a holistic system operationalizing Ashby’s law in manufacturing. Validated on real industrial cases, the system reduced production cycle time by 35%, improved overall equipment effectiveness by 12%, and cut technology search time from weeks to hours—offering a robust foundation for intelligent modernization management. Received: 1 April 2026 | Revised: 18 August 2026 | Accepted: 17 September 2026 Conflicts of Interest The author declares that she has no conflicts of interest to this work. Data Availability Statement Data are available from the corresponding author upon reasonable request. Author Contribution Statement Aygul F. Shaykhulova: Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Resources, Data curation, Writing − original draft, Writing – review & editing, Visualization, Supervision, Project administration.",
+   "authors": [
+    "Aygul Fazirovna Shaykhulova"
+   ],
+   "published": "2026-12-14",
+   "url": "https://doi.org/10.47852/bonviewaaes62029869",
+   "pdf": "https://ojs.bonviewpress.com/index.php/AAES/article/download/9869/2398",
+   "venue": "Archives of Advanced Engineering Science",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "CAD 生成"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "arxiv:2612.21012",
+   "title": "Agentic Real-to-Sim Mapping for Robot Localisation",
+   "abstract": "Mobile robots rely on accurate and descriptive maps of their environment to localise. However, storing and processing such maps can be costly, especially on robots with limited onboard computational resources. This calls for compact and interpretable maps that preserve localisation-relevant details. We present an agentic real-to-sim mapping pipeline that uses localisation feedback to guide agents with complementary roles in constructing a compact computer-aided design (CAD) map from a single mapping sequence. The pipeline assigns agents the roles of planner, drafter, or checker, and tasks the agents to model the site as a 3D scene composed of named building elements. It also provides map evaluation tools that focus on assessing the fidelity and geometric constraints of the agent-built map, to guide the agents to iteratively refine the geometry of the map. Across different tasks such as pose tracking, localisation with a narrow lidar, and global start-up, the agent-built maps reduce storage by a factor of 630-820 relative to the lidar maps used for localisation while achieving comparable accuracy and robustness. Compared to other compression baselines, the pipeline reduces storage by an additional factor of 10 without compromising performance. Results also demonstrate that agent-built maps provide accurate semantic labels that allow easy interpretability by operators.",
+   "authors": [
+    "Shaohong Zhong",
+    "Junghyun Kim",
+    "Ngseo Kim",
+    "Wenjin Fu",
+    "Boyuan Chen",
+    "Yifu Tao",
+    "Jan Liphardt"
+   ],
+   "published": "2026-12-13",
+   "url": "https://arxiv.org/abs/2612.21012",
+   "pdf": "https://arxiv.org/pdf/2612.21012v1",
+   "venue": "arXiv cs.RO",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "doi:10.5281/zenodo.25151367",
+   "title": "Vocabulary Screening and Ternary Weight Reuse for Greedy Transformer Inference",
+   "abstract": "How much work can a decoder remove while retaining its greedy decisions? On T5-small, vocabulary screening and zero skipping reduced median generation time from 2.318 to 1.759 seconds. A fixed shortlist changed four of twelve Qwen2.5-1.5B continuations. A score-bound test with fallback matched all 576 reference decisions across BitNet and Qwen, including 49 incorrect answers on labeled items. Our largest measured gain for independent prompts came from keeping BitNet b1.58 2B4T weights packed during decoding. Across twelve 16-token CPU runs on six reused prompts, the FP32-expanded PyTorch reference took 86.048 s, a two-bit body with the original head took 34.257 s, and adding progressive vocabulary refinement reduced this to 27.979 s (3.075× overall). A separate 32-token comparison gave 2.949×. With deliberate shared-document reuse, caching gave 3.611× against uncached execution of the same method. These ratios describe specific implementations on a shared CPU. We also measure an integrated GPU kernel and estimate FPGA projection costs. Neither establishes a full-model accelerator advantage. A corrected speculative decoder retained the tested outputs but lost time on ordinary continuations. The archive contains manuscript sources, diagrams, RTL, selected implementations, experimental records, a study index and an offline audit. Version 2 extends the T5-small study in version 1 (10.5281/zenodo.25151368). It includes no model checkpoints or benchmark question text.",
+   "authors": [
+    "The Pioneer"
+   ],
+   "published": "2026-12-13",
+   "url": "https://doi.org/10.5281/zenodo.25151367",
+   "pdf": "https://zenodo.org/records/25183874/files/selective-inference-v2_20261214.pdf",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "arxiv:2612.18509",
+   "title": "Quality-Aware Formal Verification of LLM-Generated RTL Assertions",
+   "abstract": "Large language models (LLMs) now draft assertions for register-transfer-level (RTL) designs in seconds, but a passing formal check does not establish whether an assertion adequately captures the intended design behavior. This article presents a three-component framework for building trust in LLM-generated assertions. Mutation testing exposes gaps in assertion coverage and guides refinement. RTL structure provides an early solver recommendation. When a check fails, an LLM drafts an explanation of the failing trace, and the engineer checks its claims against the evidence. In a Serial Peripheral Interface (SPI) controller, two harness revisions increased the effective mutation kill rate from 66.7% to 88.9%, and additional mutations exposed a design--specification mismatch. Across thirteen designs, nine achieved the 85% target under their respective mutation campaigns. Survivor diagnosis distinguished harness deficiencies from limitations of the mutant sets and verification conditions. Solver choice affected runtime by more than a factor of 50.",
+   "authors": [
+    "Ramesh Krishnamurthy",
+    "Danial Chitnis",
+    "Themis Prodromakis"
+   ],
+   "published": "2026-12-11",
+   "url": "https://arxiv.org/abs/2612.18509",
+   "pdf": "https://arxiv.org/pdf/2612.18509v1",
+   "venue": "arXiv cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "arxiv:2611.36857",
+   "title": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+   "abstract": "As LLMs speed up automated Register-Transfer Level (RTL) code generation, verifying that generated designs meet their specifications has become a key bottleneck. We present TheoremV, an agentic framework that uses Lean 4 theorem proving to automatically build complete proofs of end-to-end functional equivalence between large-scale RTL designs and high-level reference models. TheoremV bridges two gaps: the abstraction gap between cycle-accurate RTL and high-level reference models, and the representation gap between RTL and proof languages. For the abstraction gap, TheoremV introduces Speculated IRs: an LLM agent proposes candidate intermediate models, quickly filters out bad ones via differential simulation, and revises them using proof feedback, breaking an end-to-end proof across abstraction levels into a chain of equivalence lemmas. For the representation gap, a Yosys-based RTL-to-Lean compiler keeps industrial frontend coverage while preserving word-level signals and module hierarchy, and port-level dependency analysis removes false combinational loops at module interfaces. Furthermore, when verification uncovers real RTL bugs, TheoremV leverages proof feedback and agentic diagnosis to guide automated bug repair and then formally proves equivalence of the patched design. On tasks where commercial high-level equivalence checkers time out and existing automated provers fail, TheoremV proves end-to-end functional equivalence for silicon-proven floating-point and matrix units (XiangShan Fudian and NVDLA CMAC) against high-level reference models, and verifies both the multi-cycle PicoRV32 core and the repaired dual-issue out-of-order RIDECORE processor against the official RISC-V Sail specification. In doing so, TheoremV uncovers a specification-violating FENCE bug in PicoRV32 as well as ten hardware bugs in RIDECORE.",
+   "authors": [
+    "Chenrui Cao",
+    "Chongxiao Li",
+    "Yutong Wu",
+    "Hongqin Lyu",
+    "Di Huang",
+    "Chuanhao Wang",
+    "Lei Zhang",
+    "Chao Wang",
+    "Tian Zhi",
+    "Rui Zhang",
+    "Yiwei Ci",
+    "Qiusong Yang",
+    "Zidong Du",
+    "Qi Guo",
+    "Xing Hu",
+    "Yunji Chen"
+   ],
+   "published": "2026-11-27",
+   "url": "https://arxiv.org/abs/2611.36857",
+   "pdf": "https://arxiv.org/pdf/2611.36857v3",
+   "venue": "arXiv cs.AR, cs.AI, cs.LO",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-15"
+  },
   {
    "id": "doi:10.5281/zenodo.25161932",
    "title": "Replication package for: Technological instruments and generative AI for DST embroidery file generation: a systematic literature review",
@@ -113,7 +232,7 @@
   {
    "id": "arxiv:2612.17181",
    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-   "abstract": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
+   "abstract": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, yet many such outputs do not directly expose construction history or parameter dependencies for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 curated corpora and datasets and 71 benchmarks, identify four confounders that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
    "authors": [
     "Junwei He",
     "Hongbo Ma",
@@ -138,8 +257,12 @@
     "Guanyu Jiang",
     "Rui Huang",
     "Yiwu Zhong",
+    "Yanye Lu",
     "Xiaoguang Han",
     "Chenfanfu Jiang",
+    "Hao Zhang",
+    "Peter Wonka",
+    "Yizhou Yu",
     "Houqiang Li",
     "Ping Luo",
     "Marc Pollefeys",
@@ -147,7 +270,7 @@
    ],
    "published": "2026-12-10",
    "url": "https://arxiv.org/abs/2612.17181",
-   "pdf": "https://arxiv.org/pdf/2612.17181v1",
+   "pdf": "https://arxiv.org/pdf/2612.17181v2",
    "venue": "arXiv cs.GR",
    "source": "arXiv",
    "tags": [
@@ -989,7 +1112,7 @@
    ],
    "published": "2026-12-03",
    "url": "https://arxiv.org/abs/2612.05355",
-   "pdf": "https://arxiv.org/pdf/2612.05355v2",
+   "pdf": "https://arxiv.org/pdf/2612.05355v3",
    "venue": "arXiv cs.AR",
    "source": "arXiv",
    "tags": [
@@ -1495,7 +1618,7 @@
   {
    "id": "doi:10.5281/zenodo.24537622",
    "title": "Is the Score Real? Certified Contamination Audits for LLM Hardware-Design Benchmarks with Formally Equivalent Problem Twins, Paired Significance Tests and Sealed Commit–Reveal Hold-Outs",
-   "abstract": "Benchmarks for large language models (LLMs) that write Verilog are public, small and built from problems that circulate on the open web, so a model may score well because it has seen the problems rather than because it can design hardware. Recent work refreshes RTL benchmarks with new designs or maintains them with agents that detect overfitting cases, and natural-language research has produced statistical tests for contamination. What is still missing is a way to attach to a reported hardware-generation score a certificate saying how much of it survives when memorisation cannot help. This paper proposes such an audit. Each benchmark problem is turned into problem twins: variants produced by hardware-specific mutations of the specification and reference—port and signal renaming, interface reordering, state re-encoding, parameter shifts that change the correct answer—whose correctness is certified by formal equivalence checking against a structured golden model, so that original and twin are guaranteed to be equally valid tasks. A model is run on original and twin in pairs; an exact McNemar test on discordant pairs gives a p-value for the hypothesis that the model does no better on the originals, a difference-in-differences correction with control models removes any intrinsic difficulty shift introduced by the mutation, and an exact binomial interval gives a contamination-robust score. Sealed twins, committed by hash before release and revealed later, keep the audit valid for models trained after the benchmark appears. The audit uses open tools only and can be applied to any existing RTL benchmark without changing it. Concept/architecture paper analysed with symbolic models; no simulation was run and no measured results are claimed. Any numerical values quoted come from the cited sources. Simulation-based validation is planned for a follow-up paper. Self-drawn figures (scripts/make_figs.py). AI-assisted drafting; the author is responsible for the content.",
+   "abstract": "Benchmarks for large language models (LLMs) that write Verilog are public, small and built from problems that circulate on the open web, so a model may score well because it has seen the problems rather than because it can design hardware. Recent work refreshes RTL benchmarks with new designs or maintains them with agents that detect overfitting cases, and natural-language research has produced statistical tests for contamination. What is still missing is a way to attach to a reported hardware-generation score a certificate saying how much of it survives when memorisation cannot help. This paper proposes such an audit. Each benchmark problem is turned into problem twins: variants produced by hardware-specific mutations of the specification and reference—port and signal renaming, interface reordering, state re-encoding, parameter shifts that change the correct answer—whose correctness is certified by formal equivalence checking against a structured golden model, so that original and twin are guaranteed to be equally valid tasks. A model is run on original and twin in pairs; an exact McNemar test on discordant pairs gives a p-value for the hypothesis that the model does no better on the originals, a difference-in-differences correction with control models removes any intrinsic difficulty shift introduced by the mutation, and an exact binomial interval gives a contamination-robust score. Sealed twins, committed by hash before release and revealed later, keep the audit valid for models trained after the benchmark appears. The audit uses open tools only and can be applied to any existing RTL benchmark without changing it. Version 2 note: this version cites VeriContaminated (Wang et al., Assessing LLM-Driven Verilog Coding for Data Contamination, ICLAD 2025, pp. 117-123, doi 10.1109/iclad65226.2025.00017; IEEE Xplore 11106053), Yamashita (Detecting Data Contamination in Code Generation Benchmarks via DiffMIA, APSEC 2025, pp. 1045-1046, doi 10.1109/apsec66846.2025.00128; IEEE Xplore 11396512) and Dong et al. (Generalization or Memorization: Data Contamination for Large Language Models in Code Generation, IEEE TSE 52(11), 3291-3302, 2026, doi 10.1109/tse.2026.3713834; IEEE Xplore 11611921); the abstracts of all three were read. Studying contamination of Verilog benchmarks is stated as published; the claim narrows to the twin-mutation audit with equivalence-checked twins, paired McNemar testing, difference-in-differences correction and sealed twins, which needs only sampled outputs and certifies that the comparison tasks are equivalent. The creator is listed without affiliation. Results are unchanged. Concept/architecture paper analysed with symbolic models; no simulation was run and no measured results are claimed. Any numerical values quoted come from the cited sources. Simulation-based validation is planned for a follow-up paper. Self-drawn figures (scripts/make_figs.py). AI-assisted drafting; the author is responsible for the content.",
    "authors": [
     "I-Wei Tseng"
    ],
