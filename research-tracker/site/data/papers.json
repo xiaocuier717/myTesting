@@ -1,8 +1,191 @@
 {
- "updated": "2026-12-15T19:33:01+00:00",
- "new_today": 5,
- "errors": [],
+ "updated": "2026-12-16T11:44:44+00:00",
+ "new_today": 8,
+ "errors": [
+  "arXiv: HTTP Error 429: Unknown Error"
+ ],
  "papers": [
+  {
+   "id": "doi:10.21872/annual2026_17278",
+   "title": "CPD-LLM: A Design Syntax-Aware Large Language Model (LLM) for User-Driven Customized Product Design (CPD)",
+   "abstract": "Rapid advances in manufacturing have greatly enabled flexible production, yet affordable customized product design remains constrained by high labor costs and reliance on expert knowledge. While deep learning methods have assisted professionals in generating Computer-Aided Design (CAD) programs, they primarily function as translators of explicit step-by-step commands and struggle to interpret high-level, intuitive design intent. Recent developments in large language models (LLMs) present a promising direction for democratizing product design. However, existing closed-source systems such as ChatGPT remain limited in reasoning capability, local deployability, and data privacy, restricting their applicability in industrial contexts. To address these challenges, we propose Customized Product Design via a Fine-tuned Large Language Model (CPD-LLM)-a fully design syntax-aware, locally deployable model capable of generating parametric designs directly from non-experts’ verbal demand. The proposed framework introduces: (1) a fine-tuned and design syntax-aware LLM tailored for design generation; (2) a prompt-paired dataset that links simple prompts with user-driven parametric design code; (3) a hybrid objective combining Cross-Entropy and differentiable Tree Edit Distance losses to enhance syntactic and geometric design accuracy; and (4) a comprehensive cross-model evaluation identifying effective baselines for practical, accessible, and user-driven design generation. CPD-LLM demonstrates strong potential to bridge the gap between non-expert users’ verbally described demands and expert-level parametric design generation. It has great potential to fulfill broader user needs across diverse product categories while significantly reducing design effort.",
+   "authors": [
+    "Linhan Xia",
+    "Rui Zhu",
+    "Shivakumar Raman",
+    "Yifu Li",
+    "Simple Modern",
+    "Lee Graves"
+   ],
+   "published": "2026-12-15",
+   "url": "https://doi.org/10.21872/annual2026_17278",
+   "pdf": null,
+   "venue": "IISE Annual Conference & Expo",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "CAD 生成",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "https://openalex.org/W7252495881",
+   "title": "AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents",
+   "abstract": "Natural-language analog-circuit generation must choose both a valid topology and continuous device values, yet simulator-based functional checkers often return only sparse verdicts. Domain-specific analog-design agents, including AnalogCoder-Pro, combine simulator feedback with generative and optimization loops. General-purpose frontier coding agents such as Claude Code and Codex provide broad tool use without analog-specific diagnostics. Across both classes, simulator feedback drives iteration without a checker-aligned policy for choosing numerical repair, localized netlist editing, or broader topology repair. We present AnalogTriage, a checker-aligned repair-routing framework for orchestrating agentic analog-circuit generation. Its verified numerical-repair path searches continuous device values at fixed topology and accepts a repair only after the official checker re-evaluates the materialized circuit. For validated device-level families, checker-aligned generated probing (ProbGen) translates checker semantics into graded functional measurements, which are combined with operating-point facts to guide generative fallbacks. The router sends proxy-feasible misses to localized editing and other unresolved failures to broader bias or topology repair. On 60 candidate-paired PhyChip starts, AnalogTriage passes 38 circuits, compared with 18 for AnalogPro. Independent replay verifies every additional pass as a fixed-topology numerical repair. On the eight-family AnalogCoder headroom slice, AnalogTriage reaches a 100% official-checker pass rate, compared with 66.3% for direct Codex. On strict PhyChip, it reaches 100% Pass@1, compared with 81.3%. AnalogTriage reports under one-tenth as many provider tokens as Direct Codex in both matched-backbone campaigns.",
+   "authors": [
+    "Yundeng Li",
+    "Zhao Yuxin",
+    "Zhiqin Zhang",
+    "Zhuoyi Lin",
+    "Zhiguang Cao"
+   ],
+   "published": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23942",
+   "pdf": "https://arxiv.org/pdf/2612.23942",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "https://openalex.org/W7252495958",
+   "title": "VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation",
+   "abstract": "LLM-based Verilog code generation has shown promise in reducing manual hardware design effort, but current agent-based systems still struggle with complex Register-Transfer Level (RTL) tasks. Simulation feedback is often routed as raw failure information, repairs are weakly grounded in signal behavior, and iterative debugging can revisit ineffective edits. We propose VeriMA, a memory-enhanced multi-agent framework for RTL generation built around route-aware context orchestration, structured evidence feedback, and scope-aware memory. VeriMA routes retrieved candidates, design knowledge, verification results, waveform traces, and previous attempts across the staged agentic workflow. It converts waveform mismatches into semantic evidence for targeted repair and separates loop-local, task-local, and cross-task memory to reduce repetitive ineffective repairs. Experiments show that VeriMA surpasses current methods, achieving a 99.4% syntax pass rate and 97.4% functional pass rate on VerilogEval v2, as well as a 96.0% syntax pass rate and 88.0% functional pass rate on RTLLM v2. We further organize VeriMA as a reusable toolkit that connects the core generation, refinement, waveform-debugging, and memory modules with benchmark-specific loading and evaluation interfaces, enabling evaluation on more realistic RealBench tasks.",
+   "authors": [
+    "Zhao Yuxin",
+    "Zhiqin Zhang",
+    "Zhang Ni",
+    "Jinhai Hu",
+    "Zhuoyi Lin",
+    "Zhiguang Cao"
+   ],
+   "published": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23601",
+   "pdf": "https://arxiv.org/pdf/2612.23601",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "https://openalex.org/W7252495544",
+   "title": "LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors",
+   "abstract": "A gain reported for a learned physical-design predictor can come from the evaluation instead of the model, yet machine learning for electronic design automation has, to our knowledge, no instrument that checks for this. Because the EDA data generator is a staged, re-runnable flow, three such artifacts can be checked mechanically: stage leakage, where a feature postdates the claimed prediction stage; duplicate leakage, where identical inputs fall on both sides of a split; and noise-floor violations, where the claimed margin is smaller than the tool's response to negligible input perturbations. LeakAudit checks them with a flow-stage ontology, duplicate clustering that yields an exposure-free split, and a noise-floor-adjusted significance test. A 3,818-sample CircuitNet-N14 subset contains only 1,484 distinct inputs, so a random five-fold split puts an exact duplicate of the test input in training for 87.5% of samples. A nearest-neighbor memorizer reaches a congestion structural similarity of 0.921, against 0.378 when duplicates are kept together. OpenROAD-flow-scripts runs of five designs are bit-identical for identical inputs, so the floor needs input perturbation. Of 69 single-run quality-of-results changes of 1-3% from real knob changes, 39 cannot be distinguished, at the 5% level, from a +/-0.5% clock-period jitter (30 on sky130hd); 33 remain so against the conservative detrended floor (24 on sky130hd). A placement-density jitter gives same-order floors on both sky130hd designs; 23 of the 38 sky130hd changes fall below both floors. One global-route metric raises the leave-one-design-out R^2 of a \"pre-route\" wirelength predictor from 0.595 to 0.947. On an emulated flow, none of nine layout-level-significant AUC gains among seven hotspot predictors survives the combined noise-floor and design-level test. A twelve-item checklist condenses the findings.",
+   "authors": [
+    "Jeffery Wu"
+   ],
+   "published": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23670",
+   "pdf": "https://arxiv.org/pdf/2612.23670",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "doi:10.21872/annual2026_16651",
+   "title": "GenAI Workbench: AI-Assisted Analysis and Synthesis of Engineering Systems from Multimodal Engineering Data",
+   "abstract": "Modern engineering platforms excel at discipline-specific areas such as CAD, CAM, and CAE, but often lack native systems engineering frameworks. This disconnect, where system-level requirements and architectures are managed separately from detailed component design, hinders holistic development and increases integration risks. To address this, we present the GenAI Workbench, a Model-Based Systems Engineering (MBSE) environment that integrates systems engineering principles into the designer's workflow. Built on an open-source PLM platform, it establishes a unified digital thread by linking semantic data from documents, physical B-rep geometry, and relational system graphs. This multimodal foundation enables the synthesis of diverse design methodologies within a cohesive digital engineering environment. The workbench facilitates an AI-assisted workflow that provides immediate system-level context. A designer can ingest source documents, from which the system automatically extracts requirements and uses vision-language models to generate an initial system architecture, such as a Design Structure Matrix (DSM). This provides an early, actionable geometric model of components and their interactions directly within the design environment, creating a tangible link between system requirements and the physical design. By embedding these capabilities into the design workflow, the GenAI Workbench has the potential to enhance engineer effectiveness. It automates complex architectural synthesis and provides crucial system-level insights without disrupting processes, ensuring greater coherence between the system architecture and its physical implementation. The efficacy of this framework is demonstrated through a case study of the AI-assisted workflow for an analysis scenario. Ultimately, this fosters a more integrated, data-driven, and informed engineering design and systems engineering methodology.",
+   "authors": [
+    "Hasan Sinan Bank",
+    "Daniel R. Herber"
+   ],
+   "published": "2026-12-15",
+   "url": "https://doi.org/10.21872/annual2026_16651",
+   "pdf": "https://arxiv.org/pdf/2603.00251",
+   "venue": "IISE Annual Conference & Expo",
+   "source": "OpenAlex",
+   "tags": [
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "doi:10.21872/annual2026_15832",
+   "title": "Bridging the CAD Interoperability Gap: Leveraging Large Language Models for Cross-Platform Macro Translation",
+   "abstract": "The persistent challenge of interoperability between Computer-Aided Design (CAD) systems remains a significant bottleneck in digital engineering workflows, leading to data loss, geometric errors, and costly rework. While standardized formats like STEP and IGES offer partial solutions, they often fail to preserve design intent, feature history, and parametric relationships. This paper proposes a novel methodology to address this issue by leveraging the semantic understanding and code-generation capabilities of Large Language Models (LLMs). We hypothesize that CAD system-specific macro or scripting languages (e.g., VBA in SolidWorks, AutoLISP in AutoCAD) provide a fertile ground for LLM-mediated translation. This research investigates the feasibility of using LLMs to interpret the design logic and geometric commands encapsulated in one CAD system's macro and accurately regenerate its functional equivalent in another system's native scripting language. We detail an experimental framework where macro files from a selection of major CAD platforms are used as input prompts for state-of-the-art LLMs. The generated output scripts are then validated by executing them in the target CAD software, with the resulting 3D models being compared against the originals for geometric fidelity and functional parity. The results demonstrate that LLMs can effectively act as intelligent translators, offering a new pathway toward seamless, intent-preserving CAD interoperability that complements existing geometric data exchange standards.",
+   "authors": [
+    "Md Tarique Hasan Khan",
+    "Hongbo Du",
+    "Saki Rezwana"
+   ],
+   "published": "2026-12-15",
+   "url": "https://doi.org/10.21872/annual2026_15832",
+   "pdf": null,
+   "venue": "IISE Annual Conference & Expo",
+   "source": "OpenAlex",
+   "tags": [
+    "CAD 生成",
+    "LLM/智能体"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2612.20526",
+   "title": "SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering",
+   "abstract": "Modern chip design couples register-transfer level (RTL) behavior with downstream logic synthesis, timing, and physical implementation. Recent benchmarks and agent systems study RTL generation, repository repair, and cross-stage EDA optimization. We introduce SILICONBENCH, a full-stack hardware agent benchmark of 94 repository-level tasks curated from 30 real-world open-source SystemVerilog repositories and packaged in the standardized Harbor architecture. Agents work from self-contained specifications without presupplied grading testbenches, construct their own tests, and use EDA feedback to revise RTL and, where permitted, timing constraints or hard-SRAM floorplans. Each task enables the functional, synthesis, gate-level, timing, and physical checks required by its objective. A separate verifier container evaluates submitted design files using private tests and integrity checks. Pass Rate ranges from 84.0% on Claude Opus 5.5 to 27.7% on DeepSeek-V4.1-Flash-1017. Among failed runs, 21.3% pass RTL simulation but fail downstream checks. Some agents attempt to bypass evaluation checks, but no successful attempts are observed. These results highlight the challenges of coordinating functional correctness, implementation constraints, and tool use in repository-scale hardware engineering. Project website: https://siliconbench.github.io/.",
+   "authors": [
+    "Shang Liu",
+    "Wenji Fang",
+    "Jing Wang",
+    "Ziyan Guo",
+    "Yao Lu",
+    "Zhiyao Xie"
+   ],
+   "published": "2026-12-13",
+   "url": "https://doi.org/10.48550/arxiv.2612.20526",
+   "pdf": "https://arxiv.org/pdf/2612.20526",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "doi:10.66238/seais.v2i3.87",
+   "title": "A Structured Counterexample-Guided Framework for Automated Repair of LLM-Generated RTL Code",
+   "abstract": "Large language models (LLMs) frequently produce Verilog that fails functional verification, and real LLM defects are seldom confined to a single token. This paper presents SCE, a structured counterexample-guided framework for repairing LLM-generated RTL code. A failure found by differential simulation is condensed into a structured counterexample: the shortest failing episode after reset, shrunk by delta debugging and annotated with divergence tags, bit masks and suspicious lines. The counterexample ranks candidate edits, is replayed against batches of candidate patches compiled into one testbench, and yields a graded fitness for a best-first multi-edit search. On 148 failing GPT-3.5 and GPT-4 generations from RTLLM, SCE repairs 24 designs (16.2%), compared with 14 (9.5%) for a verification-guided baseline given the same time budget; 14 of its repairs require two or three coordinated edits. On injected VerilogEval v2 defects it repairs 94.7% of single-site and 85.0% of double-site defects. No accepted patch is refuted by a bounded sequential equivalence check.",
+   "authors": [
+    "Grace Ellis",
+    "Katherine Lin",
+    "Ivy Ali"
+   ],
+   "published": "2026-12-04",
+   "url": "https://doi.org/10.66238/seais.v2i3.87",
+   "pdf": "https://seais.org/index.php/SEAIS/article/download/87/110",
+   "venue": "Software Engineering and Artificial Intelligence Systems",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-16"
+  },
   {
    "id": "doi:10.47852/bonviewaaes62029869",
    "title": "Neural Network Decision Support System for Modernization Project Management of Machine-Building Production",
