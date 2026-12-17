@@ -1,10 +1,189 @@
 {
- "updated": "2026-12-16T11:44:44+00:00",
- "new_today": 8,
- "errors": [
-  "arXiv: HTTP Error 429: Unknown Error"
- ],
+ "updated": "2026-12-17T05:53:23+00:00",
+ "new_today": 7,
+ "errors": [],
  "papers": [
+  {
+   "id": "arxiv:2612.26821",
+   "title": "Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli",
+   "abstract": "Deploying LLM agents for RTL debugging and verification requires diagnosing which reasoning steps succeed and which fail. However, existing benchmarks typically evaluate a single end-to-end outcome per bug, such as patch pass rate, obscuring whether failures stem from fault localization, invariant specification, or test generation. We introduce Triptych, a repository-level benchmark that annotates each of 130 RTL bugs with three linked references, namely its root-cause statements, a violation-detecting assertion, and positive/negative stimuli. The three references validate one another in co-simulation, and each of them scores a separate task on the bug. In these tasks, the agent must localize the bug, write an assertion that detects it, and generate a stimulus that triggers it. In addition, design-comprehension probes on the six processor and SoC designs that contain the bugs show how well agents comprehend the RTL. In total, Triptych comprises 1,300 task instances over 122,888 lines of RTL. Seven LLM agents with repository-navigation tools localize the buggy module with 83.0% F1 on average but the buggy statements with 54.0%. They reach 61.4% on assertion generation and 46.5% on stimulus generation. Per-bug scores of the three tasks correlate weakly, with mean Spearman coefficients between 0.11 and 0.21. Therefore, for each bug, the score of one task is a weak proxy for the others, and Triptych reports all three.",
+   "authors": [
+    "Yinshuai Li",
+    "Jinyan Xu",
+    "Liangwei Qiu",
+    "Wei Peng",
+    "Yinqian Zhang"
+   ],
+   "published": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26821",
+   "pdf": "https://arxiv.org/pdf/2612.26821v1",
+   "venue": "arXiv cs.AR, cs.CR, cs.SE",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "arxiv:2612.26389",
+   "title": "BrepRevise: Agentic Mesh-to-B-rep Reconstruction via 3D Feedback-Guided Surface Instance Refinement",
+   "abstract": "Reconstructing geometrically accurate and topologically consistent boundary representations (B-reps) from meshes remains a key challenge in CAD reverse engineering. Local geometric cues alone are often insufficient to reliably distinguish smoothly connected surface instances, leading to erroneous merging or over-segmentation. Moreover, prior segment-and-fit pipelines lack a feedback-based error correction mechanism, allowing early partitioning errors to propagate through the reconstruction pipeline and compromise reconstruction quality. To address these challenges, we propose BrepRevise, an agentic mesh-to-B-rep reconstruction framework that directly refines surface instance assignments on native meshes. A multimodal agent integrates geometric information with multiview visual observations to autonomously generate point prompts and invoke a segmentation tool for iterative refinement. To assess the global impact of local refinements, we introduce a novel 3D execution feedback mechanism that compares the complete current and candidate 3D partitions, guiding the agent's partition update and termination decisions. Furthermore, we construct a dataset of multi-round tool-interaction trajectories for supervised fine-tuning (SFT) and subsequently optimize the agent's point-prompting policy via group relative policy optimization (GRPO) with 3D execution rewards. Extensive experiments demonstrate that BrepRevise outperforms state-of-the-art methods in both surface instance segmentation accuracy and B-rep reconstruction quality.",
+   "authors": [
+    "Zhiwei Dong",
+    "Hengji Li",
+    "Liangyu Chen",
+    "Qirui Wang",
+    "Yuanqi Li",
+    "Xiang Li",
+    "Jie Guo",
+    "Wenping Wang",
+    "Yanwen Guo"
+   ],
+   "published": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26389",
+   "pdf": "https://arxiv.org/pdf/2612.26389v1",
+   "venue": "arXiv cs.CV, cs.AI",
+   "source": "arXiv",
+   "tags": [
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "arxiv:2612.26205",
+   "title": "CipherFlute: Embedding Secrets in Everyday Objects with 3D-Printed Whistles That Can Be Decoded Without Special Equipment",
+   "abstract": "From PINs to recovery passphrases for cryptocurrency wallets, there is a demand for keeping secret information offline, in physical form, as a supplementary means for emergencies. This paper proposes CipherFlute, a method that encodes secret information into the tube lengths of multiple whistles embedded in a 3D-printed everyday object and reads it out from the pitches produced when the whistles are blown. Because the code is expressed as shape, the material and color of the storage medium are largely unconstrained, and a wide range of filaments for common FDM 3D printers can be used. The embedded whistle unit can be printed without support material over a 270-degree range of orientations, from -135 to +135 degrees about its long axis when laid flat, so it can be placed to suit the shapes of various everyday objects. We release as a toolkit the CAD data of the whistle unit, the encoding and decoding code, procedural information for decoding without any electronic device, and a skill for large language model agents that embeds whistles into everyday objects. Using the toolkit, we present examples designed by an AI: embeddings into a card, a box, a bookend, a 3D-printer filament spool, and image tiles made by dividing a picture into a grid.",
+   "authors": [
+    "Kazutaka Kurihara"
+   ],
+   "published": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26205",
+   "pdf": "https://arxiv.org/pdf/2612.26205v1",
+   "venue": "arXiv cs.HC",
+   "source": "arXiv",
+   "tags": [
+    "LLM/智能体"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "arxiv:2612.24648",
+   "title": "MATE-CAD: Mechanical Assembly Testing and Evaluation for CAD Generation",
+   "abstract": "A generated CAD assembly can look correct yet connect its parts incorrectly or permit the wrong motion. We introduce MATE-CAD (Mechanical Assembly Testing and Evaluation for CAD Generation), a benchmark that evaluates part geometry and mechanical relationships together. We curate 411 complete assemblies and 2,668 two-part assemblies from Fusion 360 Gallery. For each assembly, we derive paired natural and engineering descriptions from rendered views and CAD records to vary the input detail while keeping the reference fixed. Whole-assembly normalization accounts for differences in scale and pose while preserving relative dimensions. A shared correspondence between part instances links part overlap to connectivity, relative pose, physical consistency, and kinematic agreement. A further 57 executable specifications test how mechanisms respond to changes in design parameters and drive inputs. We compare eight language models, four input conditions, and three CAD backends in separate experiments. Models with nearly identical part overlap can differ substantially in physical consistency. On 200 assemblies, adding dimensions and joint information to natural descriptions raises the mean Assembly Quality Score for Codex with GPT-6.1 Sol from 0.395 to 0.643.",
+   "authors": [
+    "Fengxiao Fan",
+    "Fan Sang",
+    "Xiaolong Yin",
+    "Ruofeng Tong",
+    "Min Tang",
+    "Peng Du"
+   ],
+   "published": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24648",
+   "pdf": "https://arxiv.org/pdf/2612.24648v1",
+   "venue": "arXiv cs.GR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "CAD 生成",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "arxiv:2612.24993",
+   "title": "Can Vision-Language Models Follow the References in Architectural Drawings? A Benchmark of Grounded Links",
+   "abstract": "Drawing sets are read by following links: a dimension gives the distance between two elements, a code names a door, a callout bubble opens a detail on another sheet. No drawing benchmark scores such links with boxes at both ends. We present one. Links are derived by rules from source files, on a CAD tier (Chinese metric plans) and a PDF tier (US bid sets), and kept only if they pass an objective test of the printed value, code width or referenced sheet; a synthetic tier adds links known by construction: 46,445 links of five types. We do not aim to beat the frontier model; we measure it against open-weight systems that run on-premise, since many drawings are confidential and some may not leave the premises. Open VLMs prompted zero-shot on the whole image fail (at most 0.04 on CAD links, 0.25 on callouts). On callout sources of PDFs with a text layer, a detector-plus-reader pipeline (0.88) beats GPT-5.5 by 0.44 [0.15, 0.57] and is not separated from GPT-6 Astra given the sheet index (0.93; one run, contamination not excluded). Dimensions stay unsolved: on covered links of 95 drawing-disjoint blocks, geometry reaches 0.34 and Astra given the scale 0.35 when the whole element must be boxed, and Astra leads (0.63 against 0.39) under a post-hoc rule that a box need only centre on the line. The target figure of a cross-sheet reference has no definition in the file, and its ground-truth tier moves Astra's two-call chain from 0.60 to 0.87. The tests check the source end of a link, not its target, so we audited a sample by hand: three annotators mark 0.955 of 290 decided dimension links correct (0.79 counting unsure) and, almost entirely from one annotator, 0.95 of callout sources and 0.85 of figure boxes; CAD tags (0.20) and the synthetic types stay unconfirmed. Links, protocol and systems are released; sheet renders await permission.",
+   "authors": [
+    "Kamil Sabbagh",
+    "Anastasia Volkova",
+    "Bayar Pak",
+    "Anastasia Antsiferova",
+    "Arina Chumachenko",
+    "Valentin Khrulkov",
+    "Andrey Kuznetsov"
+   ],
+   "published": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24993",
+   "pdf": "https://arxiv.org/pdf/2612.24993v1",
+   "venue": "arXiv cs.CV, cs.LG",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "arxiv:2612.23178",
+   "title": "Numbers Matter: Rethinking Numerical Reasoning for CAD Generation",
+   "abstract": "Recent advances in multimodal large language models have enabled the generation of executable parametric CAD programs from images, combining modeling operations with numerical parameters. Yet, knowing which operations to perform is not enough to reconstruct the correct geometry; the numerical parameters determine what these operations actually construct. Unlike ordinary text, CAD numbers are continuous and spatially interdependent, jointly defining the final 3D shape. While existing methods largely focus on planning modeling operations, numerical parameters are still commonly predicted as text tokens, without fully capturing their underlying structure. To address this, we propose NumCAD, which models numerical structure both across parameters and within individual values. First, we propose a Numeric Structure-Aware Loss that incorporates numerical proximity and place-value information into token-level supervision through digit-wise interval distances. Second, we introduce a Numeric Blueprint that establishes the coarse spatial layout of each construction step in a canonical coordinate system, guiding precise parameter generation. Furthermore, we leverage the executability of CAD programs to develop geometry-feedback-guided self-distillation, which selects high-quality construction trajectories through geometric verification and distills them back into the model. Experimental results show that our method outperforms existing approaches conditioned on both multi-view images and point clouds, despite using only a single image as input. Project link: https://tanxserious.github.io/NumCAD/.",
+   "authors": [
+    "Zhenshan Tan",
+    "Kesen Zhao",
+    "Zhouli Yu",
+    "Xianyi Chen",
+    "Ran Chen",
+    "Qi Cui",
+    "Qi Guo",
+    "Tianrun Chen",
+    "Deyi Ji",
+    "Qi Zhu",
+    "Lanyun Zhu",
+    "Xingyu Zhu",
+    "Yi Tan",
+    "Cheng Chen"
+   ],
+   "published": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.23178",
+   "pdf": "https://arxiv.org/pdf/2612.23178v2",
+   "venue": "arXiv cs.CV",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "CAD 生成",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "arxiv:2612.23116",
+   "title": "AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing",
+   "abstract": "The manipulation capabilities of a robot depend jointly on its gripper design and controller. Task-level performance provides limited information about how to revise either. We propose AGCCD, an agentic AI framework that designs both a gripper and its controller, synthesizing a multi-part underactuated mechanism for a single-actuator parallel-jaw gripper together with the closed-loop control code that operates it. Given a natural language task description, models of the objects and environment, and success criteria, AGCCD uses a design harness comprising a library of 28 parametric mechanisms, reusable CAD components, physics simulation, and mechanical verification tools. Agents specify the desired mechanism motions, forces, and contact events with respect to gripper actuation as a motion program, synthesize mechanisms and executable control code, trace failures in simulated execution to their causes, and iteratively revise the mechanical design and controller. We evaluate AGCCD on six manipulation tasks that require mechanical sequencing, alignment, force amplification, and reach extension. In preliminary simulation experiments, AGCCD completes all six tasks, whereas stock gripper fingers succeed only on Ethernet cable unplugging, for which AGCCD improves throughput by 446%. Revisions guided by finite-element feedback reduce peak stress by a median of 91%. We also demonstrate a synthesized mechanism on a physical robot. Project website: http://agentic-design.github.io/",
+   "authors": [
+    "Uksang Yoo",
+    "Anton Kourakin",
+    "Alvin Zhu",
+    "Kaiyuan Chen",
+    "Shuangyu Xie",
+    "Cael Magner",
+    "Ken Goldberg"
+   ],
+   "published": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.23116",
+   "pdf": "https://arxiv.org/pdf/2612.23116v1",
+   "venue": "arXiv cs.RO, cs.AI",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "CAD 生成",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
   {
    "id": "doi:10.21872/annual2026_17278",
    "title": "CPD-LLM: A Design Syntax-Aware Large Language Model (LLM) for User-Driven Customized Product Design (CPD)",
@@ -55,22 +234,22 @@
    "first_seen": "2026-12-16"
   },
   {
-   "id": "https://openalex.org/W7252495958",
+   "id": "arxiv:2612.23601",
    "title": "VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation",
    "abstract": "LLM-based Verilog code generation has shown promise in reducing manual hardware design effort, but current agent-based systems still struggle with complex Register-Transfer Level (RTL) tasks. Simulation feedback is often routed as raw failure information, repairs are weakly grounded in signal behavior, and iterative debugging can revisit ineffective edits. We propose VeriMA, a memory-enhanced multi-agent framework for RTL generation built around route-aware context orchestration, structured evidence feedback, and scope-aware memory. VeriMA routes retrieved candidates, design knowledge, verification results, waveform traces, and previous attempts across the staged agentic workflow. It converts waveform mismatches into semantic evidence for targeted repair and separates loop-local, task-local, and cross-task memory to reduce repetitive ineffective repairs. Experiments show that VeriMA surpasses current methods, achieving a 99.4% syntax pass rate and 97.4% functional pass rate on VerilogEval v2, as well as a 96.0% syntax pass rate and 88.0% functional pass rate on RTLLM v2. We further organize VeriMA as a reusable toolkit that connects the core generation, refinement, waveform-debugging, and memory modules with benchmark-specific loading and evaluation interfaces, enabling evaluation on more realistic RealBench tasks.",
    "authors": [
     "Zhao Yuxin",
-    "Zhiqin Zhang",
+    "Zhang Zhiqin",
     "Zhang Ni",
-    "Jinhai Hu",
-    "Zhuoyi Lin",
-    "Zhiguang Cao"
+    "Hu Jinhai",
+    "Lin Zhuoyi",
+    "Cao Zhiguang"
    ],
    "published": "2026-12-15",
    "url": "https://arxiv.org/abs/2612.23601",
-   "pdf": "https://arxiv.org/pdf/2612.23601",
-   "venue": "arXiv",
-   "source": "OpenAlex",
+   "pdf": "https://arxiv.org/pdf/2612.23601v1",
+   "venue": "arXiv cs.AI",
+   "source": "arXiv",
    "tags": [
     "测试/评测",
     "EDA/芯片",
@@ -80,7 +259,7 @@
    "first_seen": "2026-12-16"
   },
   {
-   "id": "https://openalex.org/W7252495544",
+   "id": "arxiv:2612.23670",
    "title": "LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors",
    "abstract": "A gain reported for a learned physical-design predictor can come from the evaluation instead of the model, yet machine learning for electronic design automation has, to our knowledge, no instrument that checks for this. Because the EDA data generator is a staged, re-runnable flow, three such artifacts can be checked mechanically: stage leakage, where a feature postdates the claimed prediction stage; duplicate leakage, where identical inputs fall on both sides of a split; and noise-floor violations, where the claimed margin is smaller than the tool's response to negligible input perturbations. LeakAudit checks them with a flow-stage ontology, duplicate clustering that yields an exposure-free split, and a noise-floor-adjusted significance test. A 3,818-sample CircuitNet-N14 subset contains only 1,484 distinct inputs, so a random five-fold split puts an exact duplicate of the test input in training for 87.5% of samples. A nearest-neighbor memorizer reaches a congestion structural similarity of 0.921, against 0.378 when duplicates are kept together. OpenROAD-flow-scripts runs of five designs are bit-identical for identical inputs, so the floor needs input perturbation. Of 69 single-run quality-of-results changes of 1-3% from real knob changes, 39 cannot be distinguished, at the 5% level, from a +/-0.5% clock-period jitter (30 on sky130hd); 33 remain so against the conservative detrended floor (24 on sky130hd). A placement-density jitter gives same-order floors on both sky130hd designs; 23 of the 38 sky130hd changes fall below both floors. One global-route metric raises the leave-one-design-out R^2 of a \"pre-route\" wirelength predictor from 0.595 to 0.947. On an emulated flow, none of nine layout-level-significant AUC gains among seven hotspot predictors survives the combined noise-floor and design-level test. A twelve-item checklist condenses the findings.",
    "authors": [
@@ -88,9 +267,9 @@
    ],
    "published": "2026-12-15",
    "url": "https://arxiv.org/abs/2612.23670",
-   "pdf": "https://arxiv.org/pdf/2612.23670",
-   "venue": "arXiv",
-   "source": "OpenAlex",
+   "pdf": "https://arxiv.org/pdf/2612.23670v1",
+   "venue": "arXiv cs.AR, cs.LG",
+   "source": "arXiv",
    "tags": [
     "测试/评测",
     "EDA/芯片"
@@ -1986,8 +2165,8 @@
   },
   {
    "id": "arxiv:2611.38811",
-   "title": "VeriSegue: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators",
-   "abstract": "Pre-silicon verification of RISC-V processors and AI accelerators faces a trade-off between local throughput and deep-state reachability: local reinforcement-learning (RL) generators stall before multi-step preconditions, whereas one-way large language model (LLM) pipelines suffer from template ceilings, retry latency, hidden offsets, parameter collapse, and cold-reset restarting. We present VeriSegue, a closed-loop local-cloud framework pairing compact on-premise RL with execution-guided frozen-LLM reasoning. Grounded in our findings, this paradigm points to a promising direction across chip design and verification, keeping proprietary RTL and waveforms local for R&D privacy while uniting local speed with bounded cloud reasoning for stronger effectiveness. VeriSegue triggers handoff via control-flow velocity ($γ_{\\mathrm{cf}}$) and returns deep contexts to local rollouts at zero extra cloud cost; Stage 2 integrates backward-slice CF-UCB scheduling, constructor synthesis (SynLib), hybrid formal/trace inversion (TraceSMT), and boundary batching under a three-oracle gate. Across five open-source RTL designs (RocketChip, SonicBOOM, Gemmini, AxCore, and unseen CVA6), eight LLMs, and Verilator/VCS, Stage-1 GRPO outperforms masked GenHuzz PPO on all five VCS metrics in 1.96x less time. Under equal wall-clock horizons, VeriSegue wins 5/5 seeds ($p=0.0079$) over FLAME on every target, lifting real RTL coverage by +20.2%-41.4% (+9.17 pp VCS Score), reaching 100% zero-shot CVA6 functional closure, and cutting accelerator cost by 4.1x-4.5x (9.0/10 AxCore defects). Differential triage exposes 20 new root causes (11 RTL bugs and live 0-day GEM-D8), 53 silent Gemmini escapes, and a formally checked 45 nm AxCore patch eliminating a -47.8 pp ImageNet-1K ResNet-18 collapse and 100% quantized-LLM NaN failure.",
+   "title": "AirLock: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators",
+   "abstract": "Pre-silicon register-transfer-level (RTL) verification of RISC-V processors and AI accelerators faces two complementary bottlenecks: local search restarts from cold reset and stalls behind coupled preconditions, whereas existing large language model (LLM) verifiers rely on prompt-only text feedback rather than converting verified setups into reusable local execution contexts. We present AirLock, a closed-loop local-cloud verification framework uniting RTL-guided witness synthesis with invariant-protected context return (ExtractSeed, Compose, and Validate). Through an instruction-set-decoupled four-hook adapter, AirLock keeps full RTL source and waveforms on premises, pairing local reinforcement learning (RL) on processors (or parametric sweeps on accelerators) with budget-bounded LLM inference over compact 4-hop backward RTL slices. Frontier scheduling and sandboxed constructor synthesis yield differentially verified witnesses, which ExtractSeed converts into replayable, invariant-guarded prefixes returned locally for reset-replayed suffix search without additional LLM queries. We evaluate AirLock across seven unmodified RTL targets (five RISC-V processors and two AI accelerators), eleven local and cloud LLMs, and dual simulators (Verilator and Synopsys VCS). AirLock outperforms state-of-the-art baselines (GenHuzz, Cascade, and FLAME), achieving 31.7%-49.9% relative code-coverage gains over GenHuzz and 20.2%-41.4% over FLAME. Under native VCS, it achieves a 12.3% relative Score gain over FLAME with $6.2\\times$ fewer API calls and 65.3% lower API cost. Overall, AirLock isolates 23 deduplicated root causes (including 14 functional RTL bugs, with fixes merged upstream in CVA6 and Ibex) alongside 53 silent reference-simulator escapes.",
    "authors": [
     "Yiran He",
     "Haihua Shen",
@@ -1997,15 +2176,16 @@
    ],
    "published": "2026-11-28",
    "url": "https://arxiv.org/abs/2611.38811",
-   "pdf": "https://arxiv.org/pdf/2611.38811v1",
+   "pdf": "https://arxiv.org/pdf/2611.38811v2",
    "venue": "arXiv cs.AR",
    "source": "arXiv",
    "tags": [
     "测试/评测",
+    "CAD 生成",
     "EDA/芯片",
     "LLM/智能体"
    ],
-   "score": 6,
+   "score": 7,
    "first_seen": "2026-12-01"
   },
   {
