@@ -1,8 +1,53 @@
 {
- "updated": "2026-12-18T05:25:00+00:00",
+ "updated": "2026-12-19T05:14:04+00:00",
  "new_today": 2,
  "errors": [],
  "papers": [
+  {
+   "id": "doi:10.9734/acri/2026/v26i122336",
+   "title": "LandscapeAI: An AI-Assisted CAD-Based Platform for Intelligent Landscape Planning and Site Design",
+   "abstract": "Conventional landscape planning involves multiple workflows for site assessment, spatial drafting, plant selection, design validation, cost estimation and project documentation. The fragmentation of these activities can complicate design iteration and the management of project information. This study presents Landscape AI, a browser-based platform that integrates an interactive two-dimensional computer-aided design (CAD) environment with context-aware artificial intelligence (AI) assistance, deterministic design validation, persistent project management and independent budget planning. The platform incorporates site-specific parameters, including geographical location, plot dimensions, soil characteristics, sunlight, water availability, landscape style and maintenance preferences. Structured project information, CAD objects, validation findings, budget records and bounded conversation history provide the context for assistant interactions. The CAD subsystem supports geometric modification, layer management, measurements and export in SVG, JSON, DXF and PDF formats. Functional evaluation through browser-level verification demonstrated user authentication, project creation, context-specific plant recommendations, multi-turn interactions and appropriate handling of empty budget records. At one automated verification checkpoint, 21 of 23 tests passed, with the remaining two failures attributed to test-account creation and credential conflicts during test setup. The browser-based evaluation was conducted in an explicitly identified rule-based mode rather than using a live generative AI model. The findings demonstrate the functional integration of the proposed subsystems within a shared project environment. Landscape AI provides a framework for computer-assisted landscape planning that maintains human control over design decisions while supporting structured information management and context-aware recommendations.",
+   "authors": [
+    "Y. Angel",
+    "Kethepalli Aditya Vardhan",
+    "Amara Satya Gayatri Kumari",
+    "Duvada Dhanalakshmi",
+    "Angani Sriram Charan Teja",
+    "Erpina Harsha Vardhini",
+    "Pamidimalla Sriram Sai Prasad"
+   ],
+   "published": "2026-12-17",
+   "url": "https://doi.org/10.9734/acri/2026/v26i122336",
+   "pdf": "https://doi.org/10.9734/acri/2026/v26i122336",
+   "venue": "Archives of Current Research International",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "doi:10.82973/wrtt5t57",
+   "title": "One-Shot Learning-by-Demonstration for Industrial Assembly Processes",
+   "abstract": "Frequent product change in high-mix low-volume assembly turns robot programming into a recurring bottleneck. Learning-by-Demonstration (LbD) replaces the programming effort by demonstration of the task instead. This paper provides an overview of the foundations and related work, derives six characteristics that such an LbD system should exhibit for industrial assembly and rates seven one-shot approaches against them. Existing methods e.g. fail to fully account for downstream-task-aware grasping, multi-directional and force-aware joining, and the effective utilization of accessible engineering information. Based on this analysis, a concept for LbD utilizing a single demonstration and CAD data alongside parameterizable skill primitives is presented. The parameters of the skills are categorized into offline parameters - extracted from markerless multi-camera footage and optimized within a CAD-based digital twin - and online parameters, which are grounded in the current scene during execution. The extracted task sequence will be confirmed once by the operator and executed by a behavior tree for pick, place, insert and insert-with-turning operations. Grasps will be derived from CAD data and the subsequent operation, filtered against the current scene. For contact-based assembly operations, a force-aware Vision-Language-Action model will be used. The realization and evaluation of the modules are the subject of future work.",
+   "authors": [
+    "David Kötter",
+    "Oliver Petrović",
+    "Christian Brecher"
+   ],
+   "published": "2026-12-16",
+   "url": "https://doi.org/10.82973/wrtt5t57",
+   "pdf": "https://abs-research.com/index.php/abs/article/download/13/15",
+   "venue": "Universität Stuttgart - Aachen-Berlin-Stuttgart-Reihe",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "LLM/智能体"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-19"
+  },
   {
    "id": "arxiv:2612.28482",
    "title": "Augmentation-Induced Invariances for Contrastive Boundary-Representation CAD Learning",
