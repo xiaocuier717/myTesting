@@ -1,8 +1,103 @@
 {
- "updated": "2026-12-20T05:02:23+00:00",
- "new_today": 0,
+ "updated": "2026-12-21T05:42:06+00:00",
+ "new_today": 4,
  "errors": [],
  "papers": [
+  {
+   "id": "doi:10.31224/9138",
+   "title": "A reference curve-based parametrization algorithm for automated ship hull generation and dual geometric-hydrodynamic validation",
+   "abstract": "Ship hull geometry is inherently complex; however, standard design conventions and principles make it appropriate for parametric representation. A hull design must satisfy multidisciplinary requirements, such as hydrodynamic performance and cargo capacity, and the parametrization must be flexible enough to capture the range of hull forms these requirements demand. Recent advancements in machine learning further increase the need for large-scale hull geometry datasets, further driving the need for parametrization methods. To this end, we introduce a ship hull parametrization algorithm for the generation of hull geometries from ship-specific reference curves, rather than relying on analytical shape families used in previous works. We further develop a fully automated surface generation pipeline that produces watertight triangulated hull surfaces, required for CAD and CFD-based hull modeling workflows. The proposed parametrization is validated by recreating benchmark hull forms and assessing them against two distinct criteria, for geometric and hydrodynamic fidelity, thereby evaluating the shape and functional accuracy of the reconstructed hulls.",
+   "authors": [
+    "Christoforos Lefkiou",
+    "Phoevos K. Koukouvinis",
+    "Sotirios P. Chatzis",
+    "Marinos Charalambous"
+   ],
+   "published": "2026-12-18",
+   "url": "https://doi.org/10.31224/9138",
+   "pdf": "https://engrxiv.org/preprint/download/9138/14748/12931",
+   "venue": "Engineering Archive (engrXiv)",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "CAD 生成",
+    "B-rep/几何"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2612.28436",
+   "title": "RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation",
+   "abstract": "Generating register-transfer-level (RTL) code requires more than syntactic correctness: circuits must preserve their interfaces and satisfy width and signedness, reset, cycle-level timing, protocol, and storage semantics. EDA-grounded agents use simulation, synthesis, and formal feedback to repair RTL, but reliability also depends on workflows that determine circuit representations, evidence acquisition, and semantic repair targets. Misalignment between task requirements and predefined workflows can yield non-diagnostic evidence, redundant tool invocations, or misdirected repair actions. We present RTLStrategist, which makes workflow design task-adaptive and revisable in response to execution feedback. A compact Strategy Planner predicts and revises a typed RTL Strategy Sketch encoding semantic risks, evidence utility, resources, constraints, and workflow family. A higher-capacity Workflow Realizer maps each strategy to a typed WorkflowSpec that orchestrates specialized agents and EDA tools under budget constraints. Upon execution failure, EDA evidence guides either bounded inner-loop RTL repair under the current workflow or outer-loop replanning that revises the strategy and regenerates the WorkflowSpec. Supervised fine-tuning (SFT) learns schema-valid initial strategies and feedback-conditioned revisions, while Group Relative Policy Optimization with Controlled Field Attribution (GRPO-CFA) combines group-relative sketch credit with field-localized advantages derived from matched single-field executions. Across three RTL benchmarks, RTLStrategist establishes a new state of the art among the evaluated agentic RTL systems, achieving a macro-average Pass@1 of 84.11% and outperforming the best-performing external MAS baseline by 10.16 percentage points. On VerilogEval-v2-ext, RTLStrategist achieves 94.58% Pass@1 while using 60.4% fewer raw model tokens than that baseline.",
+   "authors": [
+    "Shukai Liu",
+    "Yu Zhou",
+    "Qimin Xu",
+    "Siyu Wang",
+    "Cailian Chen",
+    "Xinping Guan"
+   ],
+   "published": "2026-12-17",
+   "url": "https://doi.org/10.48550/arxiv.2612.28436",
+   "pdf": "https://arxiv.org/pdf/2612.28436",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2612.27919",
+   "title": "A Transaction-Identity Framework for Deterministic Timeout Root-Cause Isolation in Subsystem and SoC Verification",
+   "abstract": "Simulation timeouts are a recurring class of regression failure in modern SoC verification, yet existing tools offer no mechanism to classify their root cause: every timeout manifests as a silent termination with identical symptom, masking fundamentally different underlying failure classes. We present a progress-based timeout debug framework that reframes simulation timeouts as forward-progress violations: observable, classifiable, and diagnosable at first occurrence without simulation restart. The framework introduces a lightweight unique-identifier (UID) mechanism assigned exclusively at the scenario layer, three protocol-agnostic progress monitors, and a subsystem telemetry agent that correlates per-channel RTL state with transaction identity to produce three-layer diagnostic reports spanning sequence, RTL, and bus layers. We validate the framework across three AMBA protocol DUTs (AHB-Lite DMA, AXI-Lite DMA, AHB2APB bridge) covering nine injected fault scenarios in three distinct failure classes. The framework detects all nine faults at first occurrence with zero re-runs, identifies failures invisible to conventional scoreboards, and ports across protocols with a shared monitor core requiring zero modification. The approach generalises to any transaction-oriented block (DMA engines, bridges, interconnects, and coherency agents) where a request-to-completion lifecycle can be instrumented.",
+   "authors": [
+    "Vikash Kumar"
+   ],
+   "published": "2026-12-17",
+   "url": "https://doi.org/10.48550/arxiv.2612.27919",
+   "pdf": "https://arxiv.org/pdf/2612.27919",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "arxiv:2612.29622",
+   "title": "SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation",
+   "abstract": "Robotic manipulation requires accurate object localization in workcells whose part catalogues, camera configurations, and visual conditions can change. We present SAM-FoundationX, an open-source perception pipeline for CAD-based 6-DoF object pose estimation that combines pretrained segmentation, stereo, and pose models without target-object neural-network fine-tuning. SAM 3 generates text-prompted instance proposals, and FoundationPose registers each candidate against its object model. For calibrated multi-view RGB input, FoundationStereo provides metric depth through feasibility-aware stereo-pair selection; measured depth can be used when available. Geometric feedback connects these stages through optional CAD-guided re-segmentation, render-based candidate ranking, and cross-view pose consolidation. Dataset-specific configurations expose the sensing and selection choices needed for deployment while keeping the pretrained networks fixed. We evaluate the pipeline on selected BOP datasets, covering household-object manipulation and industrial part localization. We then demonstrate the pipeline on a real AgileX Piper arm in a camera-calibration and pick-and-place workflow. The study examines how component integration, calibration, and proposal selection influence application-relevant perception, and discusses the requirements for connecting the resulting poses to a robotic manipulation system.",
+   "authors": [
+    "Zheng Wang",
+    "Yizhou Zhao",
+    "Bowen Wen",
+    "Wind Yuan",
+    "Nishant Sharma",
+    "Louise Huang",
+    "Gabriel James Goenawan",
+    "Zi Jian Yew",
+    "Felix Neumann",
+    "Anton Boykov"
+   ],
+   "published": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.29622",
+   "pdf": "https://arxiv.org/pdf/2612.29622v1",
+   "venue": "arXiv cs.RO, cs.AI",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-21"
+  },
   {
    "id": "doi:10.9734/acri/2026/v26i122336",
    "title": "LandscapeAI: An AI-Assisted CAD-Based Platform for Intelligent Landscape Planning and Site Design",
