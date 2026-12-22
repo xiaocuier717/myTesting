@@ -1,8 +1,221 @@
 {
- "updated": "2026-12-21T05:42:06+00:00",
- "new_today": 4,
+ "updated": "2026-12-22T06:44:41+00:00",
+ "new_today": 10,
  "errors": [],
  "papers": [
+  {
+   "id": "doi:10.66710/ijersem.v2i12.11",
+   "title": "Predictive Maintenance Model for Press Brake Components using FEA Data and Machine Learning",
+   "abstract": "Press brake machines operate under repeated bending loads that can cause stress concentration, elastic deformation and fatigue damage in the ram, bed, side frames and tooling. Finite Element Analysis (FEA) can quantify structural response for defined load cases, while supervised machine learning (ML) can provide rapid surrogate estimates when trained on a sufficiently broad and traceable simulation dataset. This paper organizes the proposed FEA-to-ML predictive-maintenance workflow described in the project report, including parametric CAD modelling, structural/fatigue simulation, dataset preparation, regression training and maintenance decision support. An important source limitation must be stated: although the report title and opening abstract refer to press-brake components, its detailed CAD/FEA result section describes an automotive disc-brake assembly, and the ML implementation section explicitly identifies its probe plots as demonstration data rather than measured simulation results. The reported stress, displacement and strain values are therefore presented only as disc-brake results and are not treated as press-brake validation. The document does not provide verified press-brake simulation cases or independently validated ML performance metrics. The paper consequently presents a technically structured framework and a source-critical interpretation rather than claiming a completed, validated press-brake predictive-maintenance model.",
+   "authors": [
+    "Mekala Hemanth",
+    "Muchakala Suresh"
+   ],
+   "published": "2026-12-30",
+   "url": "https://doi.org/10.66710/ijersem.v2i12.11",
+   "pdf": "https://ijersem.com/wp-content/uploads/2026/12/1121224.pdf",
+   "venue": "International Journal of Emerging Research in Science Engineering and Management",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "CAD 生成"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "arxiv:2612.33261",
+   "title": "AIDA automates multi-part CAD assembly geometric design from open-ended functional intent",
+   "abstract": "Automating early-embodiment design of multi-part computer-aided design (CAD) assemblies from functional intent remains challenging because existing generative design approaches struggle to resolve geometric interdependencies among components without predefined design specifications. Here we propose AIDA (Autonomous Intent-driven Design of Assemblies), a generative multi-part CAD assembly design framework that can maintain geometric consistency through the intent-anchored staged design commitment representation. It can also progressively establishes interdependent design decisions and adaptively revises them with the centralized supervisor-specialist multi-agent architecture. We quantitatively assess conceptual planning, assembly realization, CAD delivery and geometric quality, as well as human-rated design quality. Experiments show that staged design representation facilitates conceptual problem resolution and precise geometric realization. Across 27 open-ended design tasks, AIDA achieves 100% complete CAD delivery with zero measured solid overlap. AIDA also has higher human-rated requirement satisfaction and novelty with less direct supervisory involvement than baseline workflows. Taken together, AIDA advances autonomous geometric assembly design by connecting open-ended reasoning with verifiable geometry.",
+   "authors": [
+    "Lingjia Zhang",
+    "Tianze Huang",
+    "Haoyang Zhao",
+    "Changyu Liu",
+    "Youyi Bi"
+   ],
+   "published": "2026-12-20",
+   "url": "https://arxiv.org/abs/2612.33261",
+   "pdf": "https://arxiv.org/pdf/2612.33261v1",
+   "venue": "arXiv cs.AI",
+   "source": "arXiv",
+   "tags": [
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "doi:10.66408/convr.2026.27038",
+   "title": "Deep learning model to predict cross-sectional geometries from point cloud utilizing the structural characteristics of steel bridges",
+   "abstract": "In this research, a deep learning model is developed to efficiently determine the length and plate thickness of flanges and webs for each member from point cloud data of the entire steel bridge. In bridge design, cross-sectional geometries are determined based on section forces, resulting in cross-sections of various lengths and plate thicknesses. Therefore, it would be efficient to estimate the values of all members from point cloud data measured by a stationary laser scanner capable of measuring large areas in a short time. The training data was created from 3D CAD models with member labels assigned. Furthermore, it was confirmed that data using the point cloud data laser measurement tool exhibits high reproduction accuracy rather than sampling points on surfaces. Regarding the learning model configuration, a model was proposed that incorporates not only point cloud shape features but also new parameters representing structural characteristics of bridges as FilM: distances from support points and distributions of section forces. Although the scope of the data is still somewhat limited, It was confirmed that this approach improved reproduction accuracy.",
+   "authors": [
+    "Nao Hidaka"
+   ],
+   "published": "2026-12-20",
+   "url": "https://doi.org/10.66408/convr.2026.27038",
+   "pdf": "https://2027.sasbe.net/index.php/conference/article/download/27038/130",
+   "venue": "Proceedings of Smart and Sustainable Built Environment Conference Series",
+   "source": "OpenAlex",
+   "tags": [
+    "B-rep/几何"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "arxiv:2612.32188",
+   "title": "R2GSkills: Circuit Dataset Construction Harness with Repair Knowledge",
+   "abstract": "Learning from circuit layouts requires diverse datasets that preserve spatial geometry and circuit connectivity. Existing datasets and EDA agents address complementary stages, but corpus expansion still requires repeated source qualification, physical repair, and representation verification. We present R2GSkills, an extensible agent harness that automatically acquires open-source RTL and converts qualified designs into verified image and graph datasets. The Repair Knowledge Base (RKB) lets users apply validated recipes to new designs and contribute fixes for newly encountered failures. Reusable converters generate images and graphs at multiple physical-design stages. Independent validators compare these outputs with raw EDA artifacts to catch errors that tensor shapes alone cannot reveal. Compared with LLM-only repair using the same model and EDA tools, the harness raises repair success on 1,198 eligible baseline failures from 47.8% to 82.0% with DeepSeek and from 77.9% to 88.7% with GPT. Mean API cost per case falls from \\$0.178 to \\$0.045 with DeepSeek and from \\$0.229 to \\$0.088 with GPT. On all 120 test designs, R2GSkills passes every image and graph check. None of the converters developed with GPT or DeepSeek passes the full set of image checks or the full set of graph checks on any test design. We have released the dataset, which currently contains 6,010 physical implementations of 1,795 RTL designs across four platforms: ASAP7, Nangate45, SKY130HD, GF180. The same acquisition and conversion procedures can extend the dataset to any open-source designs.",
+   "authors": [
+    "Shan Shen",
+    "Ao Yang",
+    "Zewei Zhou",
+    "Yue Yuan",
+    "Yule Sheng",
+    "Ruichao He",
+    "Danyang Zhang",
+    "Daying Sun"
+   ],
+   "published": "2026-12-19",
+   "url": "https://arxiv.org/abs/2612.32188",
+   "pdf": "https://arxiv.org/pdf/2612.32188v1",
+   "venue": "arXiv cs.AI",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "arxiv:2612.32092",
+   "title": "Agent-Polycube: An AI-Agent-Guided CAD-to-IGA Framework for Polycube, All-Hexahedral Control Mesh, and Volumetric Spline Construction",
+   "abstract": "Constructing volumetric spline representations from boundary representation (B-Rep) geometries remains challenging in isogeometric analysis (IGA). Polycube structures serve as parametric domains for all-hexahedral (all-hex) control mesh generation. However, automatically constructing polycube structures for complex geometries remains difficult. The previous learning-based methods make polycube construction from input geometries more automatic, but applying them to more complex models can lead to higher computational costs. In this paper, we present Agent-Polycube, a novel AI-agent-guided CAD-to-IGA framework that uses a multimodal large language model (MLLM) to design polycube structures from observations of an input triangular mesh. The same agent system supports mechanical-part and organic-shape routes, each with a fixed sequence of stages. In both routes, the MLLM uses geometric observations to select grid dimensions and arrange Cube and oriented through-hole Cube (THC) primitives, leaving the remaining grid cells Empty. Geometric tools construct candidate polycube structures and report topology and local boundary defects. The MLLM uses this feedback and visual comparison to revise the arrangement before selecting a candidate polycube structure for final geometric verification. The agent generated 101 candidate polycube structures for 44 input geometries. All 101 structures passed the final topology and local boundary checking. The generated polycube structures are used for parametric mapping and subdivision to produce all-hex control meshes. After improving mesh quality, we construct truncated hierarchical volumetric splines on the resulting control meshes. We then extract Bézier elements for IGA.",
+   "authors": [
+    "Yuxuan Yu",
+    "Honghua Lou",
+    "Hua Tong",
+    "Yongjie Jessica Zhang"
+   ],
+   "published": "2026-12-19",
+   "url": "https://arxiv.org/abs/2612.32092",
+   "pdf": "https://arxiv.org/pdf/2612.32092v1",
+   "venue": "arXiv cs.CE",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "CAD 生成",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "arxiv:2612.32439",
+   "title": "Compositional RTL Verification with Theorem Proving and Model Checking",
+   "abstract": "LLMs now write SystemVerilog Assertions (SVAs) quickly and in large numbers, which makes an old sign-off question harder: are the assertions complete? Teams answer it only indirectly, with formal coverage, mutation scores and bug hunts. We present AssertALL, a flow in which an LLM agent does the heavy work and a theorem prover keeps it honest, so that completeness is proved rather than argued. The agent writes, in Lean, a functional specification of the block, a design-faithful model that follows the RTL, and a proof that the model meets the specification. A design-independent generator turns the proved model into per-clock SVAs, which a commercial model checker proves on the RTL. A machine-checked bridge theorem states that if every generated SVA holds, the RTL's port behaviour is allowed by the specification, so the many small model-checking results compose into one block-level guarantee. We applied the flow to a 14-module data-routing block of a production tensor engine, using Claude Code with Claude Opus 5.5; one engineer reviewed only the specification and the signal map. Measured with standard sign-off metrics against the block's mature hand-written suite (482 assertions), the generated suite (182 assertions) puts 65% of the functional registers into its formal core (hand-written: 53%). It detects 92% of functional mutation faults (89%). It catches every historical RTL bug in our experiments except one. The work also uncovered new specification, testbench and RTL issues.",
+   "authors": [
+    "Yu Zeng",
+    "Todd Swanson"
+   ],
+   "published": "2026-12-19",
+   "url": "https://arxiv.org/abs/2612.32439",
+   "pdf": "https://arxiv.org/pdf/2612.32439v1",
+   "venue": "arXiv cs.LO, cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "arxiv:2612.31817",
+   "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+   "abstract": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to multi-billion-parameter LLMs or yield a reusable algorithm. We evaluate autonomous weight-editing agents on 4B-27B LLMs for programmatic CAD generation under a held-out evaluation protocol. Gradient-free weight editing fails to bootstrap new CAD skills from scratch, but effectively corrects catastrophic fine-tuning drift on 4B, 8B, and 27B models, reducing general-text KL drift by up to 94% while maintaining task accuracy. Auditing these runs shows that independent agent runs converge on the same closed-form operator on the LoRA input factor, which we formalize as Contrastive Covariance Filtering (CCF). Using domain and general activation covariances from a single forward pass, CCF computes a closed-form filter that retains domain behavior while suppressing general drift in minutes on one GPU without retraining. We evaluate CCF across three domains and three seeds each: programmatic CAD on 4B-27B models, MetaMathQA math on Llama-3.2-1B, and Dolly-15k safety on Qwen3.5-4B. Compared to WiSE-FT, CCF achieves up to 17.9x lower KL at higher CAD accuracy and 93% less WikiText-2 forgetting on math. On safety, it restores HEx-PHI alignment from 46.7% to 95.3%, and across benchmarks it outperforms Safe LoRA and training-time subspace baselines.",
+   "authors": [
+    "Soheyl Massoudi",
+    "Nathan Corecco",
+    "Grégory Duthé",
+    "Mark Fuge"
+   ],
+   "published": "2026-12-19",
+   "url": "https://arxiv.org/abs/2612.31817",
+   "pdf": "https://arxiv.org/pdf/2612.31817v1",
+   "venue": "arXiv cs.LG, cs.AI, cs.CL",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "CAD 生成",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "doi:10.15584/di.2026.21.16",
+   "title": "Artificial Intelligence in CAD Design: Between Automation and Accountability",
+   "abstract": "This article examines the impact of artificial intelligence (AI) on computer-aided design (CAD), focusing on the tensions between process automation and the preservation of human control and accountability. AI is transforming CAD by automating routine tasks, generating design variants, and supporting simulations, which translates into shortened design cycles and reduced costs. However, AI implementation entails significant challenges: integration with legacy systems, data security, scarcity of high-quality training datasets, and the risk of designer skill atrophy. Furthermore, questions arise regarding legal liability for algorithmic errors and the boundaries between human creativity and machine generation. The article argues that the future of AI in CAD depends on developing implementation strategies at the level of design firms, legislators, and social costs, with the balance between efficiency and ethics being of paramount importance.",
+   "authors": [
+    "Agnieszka Molga",
+    "Jacek Wołoszyn",
+    "Michał Wołoszyn"
+   ],
+   "published": "2026-12-19",
+   "url": "https://doi.org/10.15584/di.2026.21.16",
+   "pdf": "https://journals.ur.edu.pl/di/article/download/13898/12813",
+   "venue": "Dydaktyka Informatyki",
+   "source": "OpenAlex",
+   "tags": [],
+   "score": 0,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "doi:10.25148/fiuir.32047",
+   "title": "Physics-Informed Antenna Design And Optimization Using Machine Learning",
+   "abstract": "Computational cost is a critical aspect in the simulation of electromagnetic structures, including antennas. Specifically, it greatly impacts the design and optimization process of antennas. Computational cost minimization efforts must be made to cater to the need for quicker discovery of new and improved designs. Notably, various well-formulated numerical techniques, such as the Finite Element Analysis, Method of Moments, and Finite Integration Technique, are currently used to simulate antennas. However, these techniques need to be efficiently integrated into the antenna design and optimization process. Additionally, it is crucial to develop and test new electromagnetic analysis techniques and continue to improve the existing methods. Considering these factors, this dissertation addresses several challenges in antenna simulation, offering innovative solutions and methodologies that can have significant implications for cost reduction in antenna design and optimization. The first part of the dissertation addresses CAD modeling challenges associated with a complex antenna type, namely, origami antennas. It introduces a toolset that leverages origami mathematics to automate the creation of origami antenna models in simulation software. The toolset is capable of creating a wide range of origami antenna CAD models in a few seconds, which can later be used for electromagnetic analysis. Next, the dissertation introduces a novel class of multi-objective functions aimed at enhancing the efficiency of multi-objective antenna optimizations. These functions integrate antenna design expertise into the optimization process by offering versatile fitness improvement during optimization. By applying our method to various antenna optimizations, we demonstrate that we can achieve superior performance compared to traditional linear summation-based fitness functions, thereby achieving substantial improvements in parameters such as directivity, bandwidth, and gain. The next part focuses on the application of deep learning techniques for building efficient surrogate models capable of predicting antenna performance parameters. The proposed deep learning models are valuable in scenarios where there is a need for simulating many similar designs, and when simulation data is readily available. They accurately learn the antenna near-field behavior, facilitating precise predictions of far-field properties and critical metrics, such as the reflection coefficient. Notably, our results demonstrate the remarkable efficiency of this approach; specifically, our approach is 200 times faster than traditional full-wave simulations and it maintains high accuracy. Finally, this dissertation delves into a new electromagnetic analysis method utilizing physics-informed deep learning in performing waveguide eigenanalysis. This is demonstrated by solving the Helmholtz partial differential equations (PDEs) for closed waveguides with appropriate boundary and initial conditions. Our approach is highly accurate and calculates eigenmode distributions with an error of less than −12 dB compared to both analytical and full-wave simulation results. In summary, our work on physics-informed and machine learning- enabled EM modeling has the potential to significantly impact the evolution of new numerical techniques in the field of computational electromagnetics.",
+   "authors": [
+    "Md Rayhan Khan"
+   ],
+   "published": "2026-12-18",
+   "url": "https://doi.org/10.25148/fiuir.32047",
+   "pdf": null,
+   "venue": "",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "https://openalex.org/W7253787648",
+   "title": "CVDP-Verified: Auditing Verifier Soundness, Automated Harness Repair, and Cross-Family Equivalence Gaps in Hardware LLM Benchmarks",
+   "abstract": "Hardware coding benchmarks now grade autonomous agents and supply reward signals for reinforcement learning. When a benchmark's grading harness has bugs, broken hardware designs pass silently and corrupt both leaderboards and trained models. We audit all 872 tasks in NVIDIA's Comprehensive Verilog Design Problems (CVDP v1.1.0) using Python AST reachability analysis. Excluding dead code, 8.1% of executable tasks (61/749) contain unmasked silent-pass bugs, and 32.8% (246/749) contain reachable Python grading bugs overall. We build an automated patcher that repairs all 213 auto-patchable reachable-bug tasks with zero syntax errors and quarantines 39 assertion-free testbenches. To test whether real agents exploit weak checks, we evaluate 5 models across 2 families on all 15 nonzero-baseline area-optimization tasks (75 runs), backed by real CVDP simulation. Overall, 9.1% (5/55) of area-passing designs are broken, including 7.4% (4/54) that pass CVDP's full testbench and area gate. Catching all five failures requires combining parameterized simulation, differential testing, and triaged bounded formal checks.",
+   "authors": [
+    "Veni Mohan"
+   ],
+   "published": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.29579",
+   "pdf": "https://arxiv.org/pdf/2612.29579",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-22"
+  },
   {
    "id": "doi:10.31224/9138",
    "title": "A reference curve-based parametrization algorithm for automated ship hull generation and dual geometric-hydrodynamic validation",
@@ -435,7 +648,7 @@
    ],
    "published": "2026-12-15",
    "url": "https://arxiv.org/abs/2612.23601",
-   "pdf": "https://arxiv.org/pdf/2612.23601v1",
+   "pdf": "https://arxiv.org/pdf/2612.23601v2",
    "venue": "arXiv cs.AI",
    "source": "arXiv",
    "tags": [
@@ -1075,7 +1288,7 @@
    ],
    "published": "2026-12-09",
    "url": "https://arxiv.org/abs/2612.14358",
-   "pdf": "https://arxiv.org/pdf/2612.14358v1",
+   "pdf": "https://arxiv.org/pdf/2612.14358v2",
    "venue": "arXiv cs.AR",
    "source": "arXiv",
    "tags": [
@@ -4707,7 +4920,7 @@
   {
    "id": "doi:10.1145/3845814.3850039",
    "title": "TranSAGE: Automating Spatial Accelerator Generation for Large-Scale Transformer Models",
-   "abstract": "Large-scale Transformers have achieved remarkable success across NLP, computer vision, and robotics, but their growing computational and memory demands challenge efficient inference. Spatial accelerators offer advantages in on-chip bandwidth and energy efficiency, yet designing them for large models remains costly and time-consuming. Existing accelerator generators typically focus on single-operation support, overlooking the benefits of multi-operation pipelining, which limits throughput and energy efficiency. We propose TranSAGE, a compiler-based framework that jointly optimizes scheduling for large-scale Transformers under multi-operation pipelining and generates corresponding accelerator implementations. Our approach integrates a design space exploration (DSE) engine with multi-operation dataflow optimization and a dynamic programming-based graph partitioning algorithm to efficiently identify pipeline-friendly operation clusters and their optimal dataflow parameters. We further design spatial architecture primitives and lowering passes to automatically generate efficient RTL implementations. Evaluations on four representative LLMs demonstrate that TranSAGE achieves up to 2.41x higher throughput and 13.04x higher energy efficiency than commercial GPU/NPU baselines. Compared with state-of-the-art accelerator generators, TranSAGE achieves up to 11.33x higher throughput and 6.07x higher energy efficiency. Our code is available at https://github.com/sjtu-zhao-lab/TranSAGE.",
+   "abstract": "Large-scale Transformers have achieved remarkable success across NLP, computer vision, and robotics, but their growing computational and memory demands challenge efficient inference. Spatial accelerators offer advantages in on-chip bandwidth and energy efficiency, yet designing them for large models remains costly and time-consuming. Existing accelerator generators typically focus on single-operation support, overlooking the benefits of multi-operation pipelining, which limits throughput and energy efficiency. We propose TranSAGE, a compiler-based framework that jointly optimizes scheduling for large-scale transformers under multi-operation pipelining and generates corresponding accelerator implementations. Our approach integrates a DSE engine with multi-operation dataflow optimization and a dynamic programming-based graph partitioning algorithm to efficiently identify pipeline-friendly operation clusters and their optimal dataflow parameters. We further design spatial architecture primitives and lowering passes to automatically generate efficient RTL implementations. Evaluations on four representative LLMs demonstrate that TranSAGE achieves up to 2.41× higher throughput and 13.04× higher energy efficiency over commercial GPU/NPU baselines. Compared with state-of-the-art accelerator generators, TranSAGE achieves up to 11.33× higher throughput and 6.07× higher energy efficiency. Our code is available at https://github.com/sjtu-zhao-lab/TranSAGE.git.",
    "authors": [
     "Chi Zhang",
     "Yi Sun",
@@ -4717,7 +4930,7 @@
    ],
    "published": "2027-04-10",
    "url": "https://doi.org/10.1145/3845814.3850039",
-   "pdf": "https://doi.org/10.1145/3845814.3850039",
+   "pdf": "https://dl.acm.org/doi/10.1145/3845814.3850039",
    "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
    "source": "OpenAlex",
    "tags": [
