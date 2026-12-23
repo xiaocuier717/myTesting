@@ -1,8 +1,158 @@
 {
- "updated": "2026-12-22T06:44:41+00:00",
- "new_today": 10,
+ "updated": "2026-12-23T06:01:36+00:00",
+ "new_today": 6,
  "errors": [],
  "papers": [
+  {
+   "id": "arxiv:2612.37414",
+   "title": "From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power Side-Channel Leakage",
+   "abstract": "RTL power side-channel (PSC) leakage assessment can detect leakage weaknesses in chip design, but automated repair from these observations remains limited: leakage observations do not reveal the leakage root cause; large language models (LLMs) still lack the knowledge required for PSC leakage repair; a repair may itself introduce new leakage. To address these limitations, this paper presents a root-cause-driven agentic repair framework for RTL PSC leakage. First, the framework adopts a root-cause localization method based on leakage propagation graph analysis, which traces secret-related paths backward and aggregates leakage observations into repair root causes to reduce area overhead. Second, we build a security rule library for PSC leakage repair from prior studies and repair cases, refine its applicability conditions and constraints through local RTL validation, and use it to guide the planning, repair, and review agents. Finally, we adopt a verification-feedback mechanism that re-checks every repaired design with functional regression, synthesis, and leakage reassessment, iterating until no residual leakage is detected or the iteration budget is exhausted. Across all four evaluated cores, the repaired designs pass whole-core TVLA and occupy 4.4%-38.9% less mapped area than the smallest compared TVLA-passing baseline for each core. Through FPGA testing of the repaired AES, the first key byte cannot be recovered by the first-order correlation power analysis (CPA) with 100,000 power traces, showing significant improvement in leakage protection. Our code and data will be made available.",
+   "authors": [
+    "Yingjie Xia",
+    "Hao Tong",
+    "Li Kuang",
+    "Jiaji He",
+    "Qian Peng"
+   ],
+   "published": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.37414",
+   "pdf": "https://arxiv.org/pdf/2612.37414v1",
+   "venue": "arXiv cs.CR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "arxiv:2612.36620",
+   "title": "ROOT: Trajectory-Guided RTL Optimization via Imitation Learning from Synthesis-Selected Rewriting",
+   "abstract": "E-graph-based equality saturation has become a standard approach for RTL optimization by expanding the RTL design space via equivalence-preserving rewrites. However, performance estimation remains challenging, as static cost models are inaccurate while synthesis-based evaluation is expensive. In contrast, recent LLM-based RTL optimization methods directly generate optimized designs but still struggle to ensure correctness and performance. To address this limitation, we propose ROOT, a synthesis-guided rewrite trajectory learning framework for RTL optimization. ROOT reframes RTL optimization as a trajectory prediction problem, where high-quality rewrite sequences are extracted from the e-graph saturation process under synthesis feedback supervision and treated as expert demonstrations. These trajectories are used to learn reusable optimization policies that generalize to unseen RTL designs. We encode the recovered trajectories into position-aware RTL graph representations and train a heterogeneous graph neural network (HGNN) to predict node-level rewrite actions via a progressive multi-stage imitation learning scheme. At inference time, ROOT directly generates optimization trajectories without e-graph search or synthesis evaluation, and produces optimized RTL by executing predicted trajectories while preserving equivalence. Experiments on RTL benchmarks show that ROOT reduces end-to-end optimization runtime by over 90% compared with conventional e-graph-based workflows, while achieving quality of results (QoR) comparable to the best designs found under a bounded e-graph search budget.",
+   "authors": [
+    "Kexin Chen",
+    "Yi Liu",
+    "Dongsheng Zuo",
+    "Xuhang Wang",
+    "Qiang Xu",
+    "Gang Chen"
+   ],
+   "published": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.36620",
+   "pdf": "https://arxiv.org/pdf/2612.36620v1",
+   "venue": "arXiv cs.AR, cs.LG",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "arxiv:2612.37246",
+   "title": "TorchCAD: A Differentiable Implicit Geometry Kernel",
+   "abstract": "CAD is indispensable in engineering and is used, among other things, for interference checks between bodies, face-to-face assembly constraints, tolerance stack-ups, and to export meshes to simulation tools. No current CAD kernel natively provides these capabilities in a differentiable manner, so modern machine learning and optimization pipelines must treat CAD as a black-box evaluator. This is due to the underlying geometry representation: B-rep stores faces and edges but does not lend itself well to automatic differentiation, while F-rep is differentiable and parallelizable but lacks referenceable faces and edges which are crucial in engineering. We present TorchCAD, a code-driven, GPU-accelerated F-rep kernel that identifies faces and edges by tracing their descent in the CSG tree with a continuous, differentiable metric. It provides differentiable face-to-face constraints, mesh extraction with sharp edges and persistent face and edge labels, and solid-to-solid interference checking.",
+   "authors": [
+    "Tim Aebersold",
+    "Gerhard Bräunlich",
+    "Mark Fuge"
+   ],
+   "published": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.37246",
+   "pdf": "https://arxiv.org/pdf/2612.37246v1",
+   "venue": "arXiv cs.GR, cs.CE",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "arxiv:2612.35089",
+   "title": "PhysCAD: physics-grounded text-to-CAD benchmarking and preference optimization",
+   "abstract": "Large language models have enabled Text-to-CAD systems that generate editable parametric models from natural-language descriptions. However, these systems are evaluated mainly in terms of program executability, geometric similarity, or visual plausibility. It therefore remains unclear whether a generated model can enter a simulation workflow and remain structurally reliable under load. We present PhysCAD, a framework in which a single pipeline, comprising program execution, volumetric meshing, and static finite-element analysis, serves as both the evaluation criterion and the source of the training signal. As the evaluation criterion, the pipeline underlies PhysCAD-Bench, a benchmark that pairs a simulation-screened corpus of text descriptions, CadQuery programs, and reference models with a unified evaluation protocol. The protocol measures pipeline reachability, geometry consistency, and Strict Static Pass, a static reliability criterion that combines solver completion, safety factors, and a displacement limit. As the source of the training signal, the same pipeline is run offline, and the outcomes are converted into preference pairs. Supervised fine-tuning first establishes an executable CadQuery prior, and Direct Preference Optimization then enables a discrete program generator to learn from non-differentiable finite-element feedback without any simulator calls during gradient updates. On 1,200 test prompts, the resulting model, PhysCAD-DPO, achieves a Strict Static Pass rate of 78.5%, compared with 60.0% after supervised fine-tuning. The proportion of outputs satisfying both the static and geometric criteria increases from 35.0% to 50.8%. PhysCAD provides a reproducible basis for evaluating and improving simulation-compatible Text-to-CAD generation under a controlled static-analysis protocol.",
+   "authors": [
+    "Zhijing Yang",
+    "Jiahan Chen",
+    "Jiasheng Xue",
+    "Fence Yuan",
+    "Yin Li",
+    "Tianshui Chen"
+   ],
+   "published": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.35089",
+   "pdf": "https://arxiv.org/pdf/2612.35089v1",
+   "venue": "arXiv cs.CV",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "CAD 生成",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "arxiv:2612.35488",
+   "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+   "abstract": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outperform both OpenROAD and a leading commercial flow. (1) Surpassing existing EDA tools. Guided solely by PPA and verification feedback, GPT-6.3-Astra develops separate C++ tools for seven RISC-V designs at 45 nm and 7 nm, outperforming both baselines on all five PPA metrics with zero DRC and DRV violations. Our tools meet setup timing in 12 of 14 cases, compared with 10 for the commercial flow. (2) Cross-stage co-optimization. Building the tool in a single codebase allows the agent to jointly optimize placement and routing for each design. (3) Recursive self-improvement and transfer. Across five public designs, the agent continually refines a shared scaffold comprising the tool codebase and a playbook of engineering skills. On an unseen design, the agent uses this scaffold to beat the commercial flow on all five PPA metrics with a $1.81\\times$ speedup. All five open-weight models adapt the tool and produce DRC-free layouts for this design. (4) Open contest and 3D stacking. The agent develops a post-placement timing optimizer in eight hours, outperforming the ISPD 2026 human winner on all 12 benchmarks. All eight face-to-face 3D layouts pass verification with a roughly 40% smaller per-die footprint than the commercial 2D baseline. Five match or improve upon it in setup timing, power, and routed wirelength. Together, these results show that LLM agents are closing the gap between academic and commercial EDA and opening a new path toward self-evolving development of industry-level software.",
+   "authors": [
+    "Ming Chen",
+    "Chengrui Gao",
+    "Rong-Xi Tan",
+    "Peng Xie",
+    "Ruo-Tong Chen",
+    "Xi Lin",
+    "Haoyuan Xu",
+    "Haopu Shang",
+    "Siyuan Xu",
+    "Mingxuan Yuan",
+    "Ke Xue",
+    "Chao Qian"
+   ],
+   "published": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.35488",
+   "pdf": "https://arxiv.org/pdf/2612.35488v1",
+   "venue": "arXiv cs.LG, cs.AI, cs.CE",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "arxiv:2612.35246",
+   "title": "NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation",
+   "abstract": "Large language models (LLMs) have demonstrated considerable potential in automating complex engineering tasks through natural language interaction and tool-assisted reasoning. However, applying LLM-based agents to electronic design automation (EDA) remains challenging due to the structural complexity of gate-level netlists, the need for precise circuit manipulation, and the dependencies among multi-step instructions. In this work, we present a tool-augmented LLM agent for netlist question answering (QA), analysis, and transformation. The proposed framework integrates intent-aware tool routing, adaptive task planning, and structured evidence management to translate natural language instructions into executable EDA operations. By combining the reasoning capabilities of LLMs with deterministic circuit analysis and synthesis tools, our framework supports structural queries, formal verification, and logic optimization while maintaining design consistency across interactions. Experimental results on 67 test cases comprising 458 natural language instructions demonstrate that our agent achieves prompt-level success rates of 82.97\\% and 93.67\\% using GPT-4o-mini and Claude Haiku 4.5, respectively, highlighting the potential of tool-augmented LLM agents for automated netlist analysis and manipulation.",
+   "authors": [
+    "Yonghao Wang",
+    "Zebang Zhou",
+    "Yutao Wang",
+    "Chengxi Li"
+   ],
+   "published": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.35246",
+   "pdf": "https://arxiv.org/pdf/2612.35246v1",
+   "venue": "arXiv cs.AI",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-23"
+  },
   {
    "id": "doi:10.66710/ijersem.v2i12.11",
    "title": "Predictive Maintenance Model for Press Brake Components using FEA Data and Machine Learning",
@@ -144,12 +294,12 @@
    "authors": [
     "Soheyl Massoudi",
     "Nathan Corecco",
-    "Grégory Duthé",
+    "Gregory Duthé",
     "Mark Fuge"
    ],
    "published": "2026-12-19",
    "url": "https://arxiv.org/abs/2612.31817",
-   "pdf": "https://arxiv.org/pdf/2612.31817v1",
+   "pdf": "https://arxiv.org/pdf/2612.31817v2",
    "venue": "arXiv cs.LG, cs.AI, cs.CL",
    "source": "arXiv",
    "tags": [
@@ -197,14 +347,14 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": "https://openalex.org/W7253787648",
+   "id": "doi:10.48550/arxiv.2612.29579",
    "title": "CVDP-Verified: Auditing Verifier Soundness, Automated Harness Repair, and Cross-Family Equivalence Gaps in Hardware LLM Benchmarks",
    "abstract": "Hardware coding benchmarks now grade autonomous agents and supply reward signals for reinforcement learning. When a benchmark's grading harness has bugs, broken hardware designs pass silently and corrupt both leaderboards and trained models. We audit all 872 tasks in NVIDIA's Comprehensive Verilog Design Problems (CVDP v1.1.0) using Python AST reachability analysis. Excluding dead code, 8.1% of executable tasks (61/749) contain unmasked silent-pass bugs, and 32.8% (246/749) contain reachable Python grading bugs overall. We build an automated patcher that repairs all 213 auto-patchable reachable-bug tasks with zero syntax errors and quarantines 39 assertion-free testbenches. To test whether real agents exploit weak checks, we evaluate 5 models across 2 families on all 15 nonzero-baseline area-optimization tasks (75 runs), backed by real CVDP simulation. Overall, 9.1% (5/55) of area-passing designs are broken, including 7.4% (4/54) that pass CVDP's full testbench and area gate. Catching all five failures requires combining parameterized simulation, differential testing, and triaged bounded formal checks.",
    "authors": [
     "Veni Mohan"
    ],
    "published": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.29579",
+   "url": "https://doi.org/10.48550/arxiv.2612.29579",
    "pdf": "https://arxiv.org/pdf/2612.29579",
    "venue": "arXiv",
    "source": "OpenAlex",
