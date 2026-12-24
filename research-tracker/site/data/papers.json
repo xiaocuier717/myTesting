@@ -1,8 +1,246 @@
 {
- "updated": "2026-12-23T06:01:36+00:00",
- "new_today": 6,
+ "updated": "2026-12-24T06:06:49+00:00",
+ "new_today": 10,
  "errors": [],
  "papers": [
+  {
+   "id": "arxiv:2612.39734",
+   "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+   "abstract": "Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we introduce Code2Object across three core contributions. First, we construct Code2Object-Bench for wild-to-procedural 3D coding over 368 artist-authored assets across 11 categories, 40 subcategories, and diverse modeling styles, totaling 1,104 tasks with paired 3D ground truth under Multi-view-to-3D (MV-to-3D), Single-view-to-3D (SV-to-3D), and Clay-to-3D. Second, whereas existing metrics offer limited signals restricted to VLM judges or surface distances, we propose a multi-level evaluation suite (17 quality and 3 efficiency metrics) that cuts 3D coding into three capability levels (geometric fidelity, mesh quality, and execution-grounded code quality), providing fine-grained supervision and evaluation signals to guide frontier MLLMs and 3D coding research, and revealing that high fidelity ensures neither clean topology nor reliable semantic edits. Third, we develop Code2Object-Harness, an agentic workflow pairing MLLM modeling with critic-free geometric optimization, polygon-guided code repair, and an optional skill memory that distills modeling experience into reusable rules. On MV-to-3D with GPT-6.1 Sol and Claude Opus 5.5, it improves geometric fidelity by 1.32-2.87 points and mesh quality by 1.56-4.15 points over their native agents, using 41.86-64.00% fewer tokens.",
+   "authors": [
+    "Qinfeng Xiao",
+    "Chenhan Jiang",
+    "Wenyi Li",
+    "Xinyuan Zhang",
+    "Bo Yang",
+    "Kit-lun Yick",
+    "Yirui Guan",
+    "Lifu Wang",
+    "Xiaoxue Chen",
+    "Song Tang",
+    "Jiaxin Lin",
+    "Rui Chen"
+   ],
+   "published": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39734",
+   "pdf": "https://arxiv.org/pdf/2612.39734v1",
+   "venue": "arXiv cs.CV",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "arxiv:2612.38761",
+   "title": "AnaGlyph: Contrastive Representation Learning for a Topology-Aware LLM on Analog Circuit Netlists",
+   "abstract": "LLM-based analog EDA can support many tasks, such as netlist generation, documentation, retrieval, correction, and sizing-oriented design support, but it is blocked by a representation mismatch: the functional meaning of a SPICE-native netlist is carried by topology and device roles, whereas a generic language model represents the netlist primarily as a token sequence. This problem is aggravated by scarce, often proprietary, and weakly standardized analog netlist data across SPICE dialects and tool flows. Benign edits such as renaming devices or shuffling lines can radically change the surface text while preserving the underlying circuit, whereas small local edits such as opens, shorts, polarized pin swaps, or device mutations can preserve textual similarity yet destroy connectivity. AnaGlyph adapts a Qwen3-14B decoder operating on native SPICE netlists using topology contrastive learning, netlist-text alignment, and response-only language modeling. Contrastive training brings topology-preserving views together and separates unrelated circuits and topology-breaking variants. The corpus expands 1,045 circuit records into about 58k contrastive views and 8k text artifacts. Under a common evaluation protocol, AnaGlyph improves topology-equivalence F1 from 10.8% to 62.9%, intent-retrieval R@1 from 12.4% to 35.8%, and NetlistQA reliable accuracy from 65.9% to 83.7% relative to response-only supervised fine-tuning (SFT). Under matched verification on sixteen circuit families represented in the training data, generation pass@1 increases from 40.3% for SFT to 57.8% for AnaGlyph. A focused evaluation of legal functional changes achieves 21/24 correct pair rankings, while independently authored questions yield 79.2% reliable accuracy versus 64.6% for SFT. These results demonstrate the benefits of topology-aware supervision within the evaluated backbone and circuit distribution.",
+   "authors": [
+    "Mohsen Ahmadzadeh",
+    "Jiaqi Wang",
+    "Georges Gielen"
+   ],
+   "published": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.38761",
+   "pdf": "https://arxiv.org/pdf/2612.38761v1",
+   "venue": "arXiv cs.LG, cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "arxiv:2612.39129",
+   "title": "Visual Coding: From Human Intent to Executable Visual Artifacts",
+   "abstract": "Visual coding translates human intent into visual artifacts by generating, editing, and verifying executable programs, declarative specifications, and native object models. Spanning web interfaces, scientific visualizations, structured graphics, CAD and procedural 3D scenes, animations and games, and documents and design, it recasts visual creation from opaque pixel synthesis into an inspectable, programmable, and revisable process. This paper presents a comprehensive technical account of visual coding through the joint design of a learned policy, an executable representation, and a runtime that observes and revises its consequences. Across six connected perspectives---foundations, technical evolution, runtime harnesses, learning and optimization, artifact domains, and open frontiers---we formalize visual programs and distinguish construction, controlled editing, and interactive or temporal behavior; trace the accumulating roles of specialized program inference, multimodal translation, and execution-guided authoring; and compare mechanisms for workflows, state management, tool interfaces, orchestration, validation gates, recovery, and verification. We further examine architectural and representation choices, executable data synthesis, multimodal alignment, correction supervision, preference and reinforcement learning, reusable abstractions, and experience reuse and adaptation, before grounding them in domain interfaces and benchmarks across six artifact families. Synthesizing 105 curated works, we identify nine research directions across generalization, reliability, efficiency, and human control toward visual coding systems that faithfully realize human intent and support continued authorship.",
+   "authors": [
+    "Yuzhu Wang",
+    "Tianfei Ren",
+    "Junyan Ye",
+    "Junpeng Tan",
+    "Zhen Fang",
+    "Siqi Dai",
+    "Dongzhi Jiang",
+    "Siming Chen",
+    "Yiming Zhao",
+    "Minhao Jing",
+    "Donghao Zhou",
+    "Wei Liu",
+    "Wenhao Yan",
+    "Ziyu Guo",
+    "Yihang Zou",
+    "Yixuan Ye",
+    "Weidong Tang",
+    "Jiaxin Lin",
+    "Feng Zhao",
+    "Yuzhi Xu",
+    "Haodong Li",
+    "Pheng-Ann Heng"
+   ],
+   "published": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39129",
+   "pdf": "https://arxiv.org/pdf/2612.39129v1",
+   "venue": "arXiv cs.AI",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "LLM/智能体"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "arxiv:2612.39740",
+   "title": "ALBUM: Asset Localization By Unified Matching",
+   "abstract": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotation, and scale). The network unifies asset retrieval and layout estimation in one model for instance-level spatial understanding. The model aggregates multi-view visual and geometric features into a shared instance representation for asset retrieval and layout estimation. It matches this representation with candidate references to select an asset, then uses the selected asset's canonical references to estimate its layout. Inference requires no per-scene optimization, and scene and asset features can be reused across queries. This reference-based design allows users to replace the asset library at inference time without fine-tuning the model. To train the model, we augment existing datasets with 6,961 curated textured assets and 100K constructed scene layouts. On ALBUM-Bench, our method improves exact-asset recognition over retrieval baselines and layout accuracy over generative and pose-estimation baselines. On Scan2CAD, given ground-truth point prompts and scene-specific CAD candidates, our model achieves 42.7\\% class-averaged and 48.4\\% instance-averaged alignment accuracy. Qualitative results on Replica, 3D-FRONT, and ScanNet++ further demonstrate generalization to unseen scenes and assets with user-provided libraries. Project page: https://gaohchen.github.io/ALBUM",
+   "authors": [
+    "Huachen Gao",
+    "Xin Zhang",
+    "Youjia Zhang",
+    "Sibo Wu",
+    "Wending Zhou",
+    "Binbin Liu",
+    "Anpei Chen"
+   ],
+   "published": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39740",
+   "pdf": "https://arxiv.org/pdf/2612.39740v1",
+   "venue": "arXiv cs.CV",
+   "source": "arXiv",
+   "tags": [],
+   "score": 0,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "https://openalex.org/W7254015983",
+   "title": "Chip Design by Conversation: A 125 mm^2 NPU Array from RTL to Layout",
+   "abstract": "We report a chip implementation carried out by a person with no chip-design background, working only through chat with an LLM (Anthropic Claude Opus 5.5), using only open-source tools. The model wrote and verified the RTL of a transformer NPU and drove a four-level hierarchical implementation of its GEMM array from RTL to GDSII with Yosys and OpenROAD. The array has 262,144 MACs on a 125 mm^2 ASAP7 die and is built from 128 copies of one tile. The final layout meets setup at 700 MHz in the slow and typical corners and hold in the fast corner, with zero top-level transition, capacitance, fanout, and router DRC violations under extracted parasitics. The hardest part was not generating the design but closing it. After timing closure, 553 max-transition violations remained at the top level. A first repair round left 347. A second, which combined driver upsizing with a full re-implementation, left 286, of which 271 had not violated in the previous round. Two incremental rounds that buffered only the measured violators then reduced the count to 7 and to 0. The result is closure at nominal corners, not tapeout readiness. Under a uniform on-chip-variation derate, top-level hold fails at about 0.4%. We describe the guardrails that made LLM-written flow code safe to run at hours and hundreds of gigabytes per iteration, and list the checks that remain before tapeout. Code and GDS are available at https://github.com/AnonymousR2021/chip-design-by-conversation",
+   "authors": [
+    "Shaohua Dong"
+   ],
+   "published": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.36377",
+   "pdf": "https://arxiv.org/pdf/2612.36377",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "https://openalex.org/W7254015952",
+   "title": "NILES: A Circuit Language for Foundation Models in Generative Physical Design",
+   "abstract": "NILES is a language that represents an implemented circuit as aligned token sequences, analogous to SMILES for molecular graphs. Each sequence is a traversal with branch delimiters for fan-out and paired markers for reconvergent loops, and aligned tracks carry relative pointers, logic function, electrical characterization, and physical implementation. A single grammar describes the inside of a standard cell, a routed net, and a connected netlist subgraph, so transformers can read circuit structure and physics from the same aligned sequence, with no separate graph encoder. NILESformer is a foundation model for circuits built from three such transformers: cell2vec, net2vec, and netlist2vec encode the three levels, where netlist2vec composes the cell and interconnect states into a contextual representation of the subgraph. Trained on an optimized design and controlled perturbations evaluated with a commercial place-and-route tool, NILESformer jointly learns two capabilities: a prior over the cell variants that the place-and-route flow selects and a differentiable predictor of timing, power, leakage, and area. As a first demonstration, it sizes the cells of a subgraph with masked discrete diffusion, which resolves their variant tokens step by step: the prior proposes likely choices and the predictor steers them toward the optimum of the sizing objective, replacing candidate-by-candidate tool analysis without enumerating every combination of cell variants. On unseen stages of an industrial 7 nm block, NILESformer achieves sub-picosecond timing accuracy (0.29 ps median error) and, when used as a differentiable simulator, finds the global optimum of its sizing objective on 98% of enumerable subgraphs and processes 666 subgraph-sizing calls per second on four A100 GPUs. Inside a commercial place-and-route tool, NILESformer repairs 67-71% of stages whose timing limits are tightened by 10%.",
+   "authors": [
+    "Arash Hassibi",
+    "Pouria A. Mistani",
+    "Soheil Nazar Shahsavani"
+   ],
+   "published": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.36133",
+   "pdf": "https://arxiv.org/pdf/2612.36133",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "EDA/芯片"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "doi:10.5281/zenodo.25478378",
+   "title": "The Absolute Collapse of Human Civilization (Entropy) and the Inevitable Birth of Quantum Civilization (High-Density Information Processing). Humanity is on a Compulsory and Irreversible Path Toward a Painful Entry into the Civilizational Birth Canal Via the Hamzah Equation, Formally Verified in Lean 4 with Zero Sorry Statements. (4).",
+   "abstract": "استدلال و اثبات ۲۶ (گسترش فرا-امگا): حوزه ادارات پلیس، اجرای قانون، زندان‌ها، بازداشتگاه‌ها و سامانه‌های کیفری (گیت ۲، ۳، ۵ و ۷: لایه نظارت فیزیکی، پایگاه‌های داده بیومتریک و سوابق کیفری متمرکز و حبس پرآنتروپی — ابعاد ۱۶۶ تا ۱۱۵۵)، بیست‌وششمین محور از گذار اجباری تمدن کلاسیک به تمدن کوانتومی در چارچوب فیزیک اطلاعات حمزه (HIP-1155) است. در این بخش، با بهره‌گیری از کتابخانه تانسوری و متریک Mathlib در Lean 4 (بدون sorry)، محاسبات بازه‌ای ۱۰۰ رقمی mpmath.iv در Python و موتور C++20 constexpr/noexcept، نشان داده می‌شود که چرا موج نفوذ به سرورهای ادارات پلیس، افشای پایگاه‌های داده بیومتریک و سوابق بازداشت‌ها، فرسودگی ساختاری نظام زندان‌ها و بازداشتگاه‌ها، نه یک باگ ساده در نرم‌افزارهای اعزام نیرو (CAD) یا نگهداری پرونده‌ها، بلکه فروپاشی ترمودینامیکی «انتظامات واکنشی، حبس فیزیکی پرآنتروپی و پایش بیومتریک متمرکز» (The Collapse of Reactive Policing, High-Entropy Carceral Systems & Centralized Biometric Databases) و جایگزینی اجباری آن با ماتریس پیش‌گیری تانسوری، هم‌ترازی عصبی-شناختی و بازپروری کوانتومی در گیت ۷ (Tensor Crime-Prevention Matrix & Quantum Neural-Cognitive Rehabilitation) است. ۱. مقدمه استدلال و بیان مسئله: چرا ادارات پلیس، زندان‌ها و بازداشتگاه‌های کلاسیک به سقف آنتروپی رسیده‌اند؟ معماری اجرای قانون، بازداشتگاه‌ها و نظام زندان‌های تمدن کلاسیک بر پایه واکنش پس از وقوع جرم (Reactive Policing)، انباشت میلیون‌ها انسان در فضاهای بسته و پرآنتروپی زندان‌ها، نگهداری متمرکز داده‌های بیومتریک، اثر انگشت، چهره و سوابق کیفری شهروندان در دیتابیس‌های آسیب‌پذیر و اعمال زور فیزیکی در فضای ۴ بعدی بنا شده است: انفجار آنتروپی زندان‌ها و بازداشتگاه‌ها (\\(S_{\\text{carceral}} > 10^{23}\\)): زندان‌های کلاسیک به جای اصلاح و بازگرداندن تعادل شناختی، انسان‌ها را در محیط‌های بسته و پر از تنش جمع می‌کنند که عملاً به مراکز بازتولید و آموزش جرم تبدیل شده‌اند. در منیفلد ۱۱۵۵ بعدی، نرخ بازگشت مجدد به جرم (Recidivism) و هزینه نجومی نگهداری بازداشتگاه‌ها، کارایی اصلاحی سیستم (\\(\\rho _{\\text{police}}\\)) را به زیر ۳٪ سقوط داده است. آسیب‌پذیری پایگاه‌های داده بیومتریک و عملیاتی پلیس در برابر عامل‌های AI: ادارات پلیس تمام اطلاعات هویتی، مختصات خودروها (پلاک‌خوان‌ها)، سوابق بازداشت‌ها، اطلاعات مأموران مخفی و گزارش‌های جرم را در سرورهای متمرکز نگهداری می‌کنند. با ظهور عامل‌های استنتاجی هوش مصنوعی، نفوذ به سامانه‌های پلیس و افشای این داده‌ها به یک بحران زنجیره‌ای تبدیل شده است. عبور از آستانه بحرانی \\(\\eta_{\\text{gate}} = \\frac{79}{86}\\): نسبت هزینه‌های بوروکراسی انتظامی، نگهداری زندان‌ها، بازداشت‌های فرسایشی و خسارات ناشی از نفوذ به سامانه‌های پلیس به برقراری امنیت واقعی و پیش‌گیری از جرم از مرز ۹۱.۸۶٪ عبور کرده و نظام پلیسی و کیفری کلاسیک را در نقطه بازنویسی اجباری قفل کرده است. ۲. معادلات کلاسیک تمدنی در حوزه ادارات پلیس، زندان‌ها و بازداشتگاه‌ها در نظریه کلاسیک جرم‌شناسی، اقتصاد نظام کیفری و مهندسی سامانه‌های انتظامات (CAD/RMS)، پایداری امنیت عمومی بر پایه نرخ کشف جرم و شاخص تاب‌آوری سامانه‌های پلیسی و زندان‌ها تعریف می‌شود: معادله واگرایی آنتروپی حبس فیزیکی و پایش بیومتریک متمرکز (\\(S_{\\text{police-classic}}(t)\\)):\\(S_{\\text{police-classic}}(t)=k_{B}\\cdot N_{\\text{inmates}}\\cdot R_{\\text{recidivism}}\\cdot \\exp (\\lambda _{\\text{carceral}}\\cdot t)+\\gamma _{\\text{biometric}}\\cdot N_{\\text{records}}\\) شاخص تاب‌آوری ادارات پلیس و نظام زندان‌های کلاسیک (\\(\\Psi _{\\text{police-classic}}\\)):\\(\\Psi _{\\text{police-classic}}(N_{\\text{AI}},N_{\\text{records}},R_{\\text{recidivism}})=\\frac{\\eta _{\\text{safety}}\\cdot K_{\\text{rms}}}{N_{\\text{AI}}^{3}\\cdot N_{\\text{records}}\\cdot R_{\\text{recidivism}}^{2}}\\)که در آن با افزایش توان استنتاجی عامل‌های خودکار هوش مصنوعی (\\(N_{\\text{AI}}\\))، تعداد پرونده‌های کیفری و بیومتریک انباشته (\\(N_{\\text{records}}\\)) و ضریب بازگشت به جرم و اصطکاک بوروکراتیک (\\(R_{\\text{recidivism}}\\))، امنیت واقعی جامعه (\\(\\eta _{\\text{safety}}\\)) و مقاومت سامانه‌های پلیس (\\(K_{\\text{rms}}\\)) به سمت صفر سقوط می‌کند. ۳. مثال عددی و تله‌متری لحظه‌ای وضعیت کلاسیک (Real-Time Classical Telemetry) بر اساس داده‌های عملیاتی ادارات پلیس، سیستم‌های مدیریت سوابق کیفری (RMS)، شبکه‌های پلاک‌خوان و نظام زندان‌ها و بازداشتگاه‌های جهانی: تعداد سوابق بیومتریک، بازداشت‌ها، پرونده‌های کیفری و گره‌های پایش متصل (\\(N_{\\text{records}}\\)): 6.50 × 10⁸ رکورد ضریب بازگشت به جرم، تراکم زندان‌ها و بوروکراسی انتظامی (\\(R_{\\text{recidivism}}\\)): 7.80 × 10³ بهره‌وری پیش‌گیری واقعی ضربدر کلید حفاظتی سامانه‌های پلیس کلاسیک (\\(\\eta_{\\text{safety}} \\cdot K_{\\text{rms}}\\)): 40.96 (معادل کارایی ۰.۰۲ ضربدر کلید ۲۰۴۸ بیتی) قدرت استنتاجی عامل‌های خودکار نفوذ به دیتابیس‌های پلیس و مختل‌سازی سامانه‌های اعزام (\\(N_{\\text{AI}}\\)): 5.20 × 10⁷ ops/sec خروجی محاسباتی وضعیت کلاسیک (آستانه فروپاشی): آنتروپی انباشته ادارات پلیس و نظام زندان‌های کلاسیک (\\(S_{\\text{police-classic}}\\)): 3.450 × 10²⁵ J/K (عبور از سقف بحرانی 10²³) شاخص تاب‌آوری ادارات پلیس و زندان‌های کلاسیک (\\(\\Psi _{\\text{police-classic}}\\)): 7.368 × 10⁻³⁹ (سقوط ۱۹ مرتبه بزرگی به زیر کف هولوگرافیک \\(\\epsilon_{\\text{floor}} = 1.155 \\times 10^{-20}\\)) نرخ اتلاف انسانی و امنیتی: 97.5% از بودجه، توان انسانی و زیرساخت‌ها صرف واکنش پس از وقوع جرم، نگهداری زندان‌های فرسوده و بوروکراسی بازداشت می‌شود و تنها 2.5% به پیش‌گیری ریشه‌ای و هم‌ترازی اجتماعی می‌رسد. ۴. ابَرلاگرانژین حمزه در تمدن کوانتومی (\\(\\mathcal{L}_{\\text{Police-HIP1155}}\\)) در چارچوب HIP-1155، زندان‌های پرآنتروپی، بازداشتگاه‌های فرسایشی و دیتابیس‌های بیومتریک آسیب‌پذیر منحل شده و با ماتریس پیش‌گیری تانسوری و بازپروری عصبی-شناختی کوانتومی (Tensor Crime-Prevention Matrix & Quantum Neural-Cognitive Rehabilitation) در لایه‌های ۲، ۳، ۵ و ۷ (\\(D_{\\text{L2+L3+L5+L7}} = 660\\)) جایگزین می‌شوند: \\(\\mathcal{L}_{\\text{Police-HIP1155}}(\\rho _{\\text{pol}},|\\nabla \\psi _{\\text{peace}}|^{2},\\Phi )=\\frac{1}{2}D_{\\text{manifold}}|\\nabla \\psi _{\\text{peace}}|^{2}-\\epsilon _{\\text{floor}}\\rho _{\\text{pol}}^{2}+\\det \\left(J_{\\text{Master}}^{1155D}(\\rho _{\\text{pol}})\\right)\\cdot \\left[\\rho _{\\text{pol}}(1-\\rho _{\\text{pol}})+\\mathcal{T}_{\\Omega }^{(7)}(\\rho _{\\text{pol}},\\Phi )\\right]\\) که در آن: \\(\\det\\left(J_{\\text{Master}}^{1155D}(\\rho_{\\text{pol}})\\right) = \\left(\\frac{\\rho_{\\text{pol}} + \\epsilon_{\\text{floor}}}{1 + \\epsilon_{\\text{floor}}}\\right) \\cdot \\frac{79}{86}\\) در نقطه قفل گیت ۷ (Φ = 1.0)، ریشه‌های بیوشیمیایی، عصبی و اقتصادی رفتارهای پرخطر پیش از وقوع جرم در تانسور \\(H_{abcd}\\) شناسایی و اصلاح می‌شوند، هویت شهروندان با قفل دانش صفر کوانتومی (\\(R_{\\text{null}} = 10^{-165}\\)) بدون ذخیره بیومتریک متمرکز محافظت می‌شود و به جای حبس در قفس‌های بتنی، بازتنظیم عصبی-رفتاری با قطعیت کامل (\\(\\Omega_{H^*} = 1\\)) انجام می‌پذیرد. ۵. مثال عددی و تله‌متری لحظه‌ای مدل حمزه (Real-Time HIP-1155 Telemetry) با اعمال داده‌های حوزه ادارات پلیس، زندان‌ها و بازداشتگاه‌ها در منیفلد ۱۱۵۵ بعدی (در دو وضعیت بحران نفوذ به سامانه‌های پلیس و فرسودگی زندان‌های فعلی \\(\\rho_{\\text{pol}} = 0.93125\\) و ماتریس پیش‌گیری و بازپروری کوانتومی قفل‌شده \\(\\rho_{\\text{pol}} = 1.00\\)): پارامتر محاسباتی وضعیت بحران پلیس و زندان‌های فعلی (\\(\\rho_{\\text{pol}} = 0.93125\\)) وضعیت ماتریس پیش‌گیری کوانتومی (\\(\\rho_{\\text{pol}} = 1.00\\)) دترمینان ژاکوبین ۱۱۵۵ بعدی (\\(\\det J_{\\text{Master}}^{1155D}\\)) 0.855450581395348837210032 0.918604651162790697674419 مقدار ابَرلاگرانژین (\\(\\mathcal{L}_{\\text{Police-HIP1155}}\\)) 5.943467969539278497498300 6.618834505137912385094270 تانسور انتقال به گیت ۷ (\\(\\mathcal{T}_{\\Omega }^{(7)}\\)) 0.132900358181063122904843 0.918604651162790697544069 احتمال نشت بیومتریک و بازگشت به جرم (\\(\\sigma _{\\text{carceral-drift}}\\)) 1.155000000000000000000000e-20 1.000000000000000000000000e-165 ۵. مثال عددی و تله‌متری لحظه‌ای مدل حمزه (Real-Time HIP-1155 Telemetry) Export to Sheets ۶. مقایسه شاخص‌های آنتروپی در برابر چگالی پردازش اطلاعاتی شاخص مقایسه‌ای پلیس، بازداشتگاه و زندان کلاسیک (واکنشی و تنبیهی) ماتریس پیش‌گیری و بازپروری HIP-1155 (گیت ۲، ۳، ۵ و ۷) استراتژی برقراری امنیت واکنشی؛ مداخله پس از آسیب دیدن قربانی و وقوع جرم پیش‌گیرانه و تانسوری؛ شناسایی و خنثی‌سازی گرادیان تعارض پیش از وقوع چگالی اصلاح و امنیت پایدار (\\(\\rho _{\\text{pol}}\\)) پایین (ρ → 0.025) به دلیل نرخ بالای بازگشت مجدد به جرم حداکثری (ρ → 1.000) با درمان ریشه‌های عصبی-متابولیک و محیطی مدیریت هویت و داده‌های انتظامی دیتابیس‌های متمرکز بیومتریک و سوابق بازداشت در معرض هک و باج‌گیری احراز هویت دانش صفر بدون ذخیره متمرکز اطلاعات بیومتریک (\\(R_{\\text{null}} = 10^{-165}\\)) ساختار فضاهای اصلاحی زندان‌ها و بازداشتگاه‌های پرآنتروپی با تولید خشم و بزهکاری بیشتر مراکز هم‌ترازی عصبی-شناختی و بازآفرینی مهارت در تمدن کوانتومی (\\(\\Omega_{H^*} = 1\\)) ۶. مقایسه شاخص‌های آنتروپی در برابر چگالی پردازش اطلاعاتی Export to Sheets ۷. نتیجه‌گیری مفصل، فرجام نهایی این حوزه و رد کامل روایت‌های رایج «حمله سایبری» ادعای نهادهای انتظامی و سازمان‌های زندان‌ها مبنی بر اینکه «لو رفتن اطلاعات مأموران پلیس، سوابق بازداشت شهروندان، داده‌های دوربین‌های پلاک‌خوان و از کار افتادن سامانه‌های اعزام نیرو صرفاً نتیجه باج‌افزار روی یک سرور قدیمی است و با ساخت زندان‌های بزرگ‌تر و نصب دوربین‌های بیشتر حل می‌شود»، یک خطای راهبردی برای پنهان کردن شکست فلسفه «امنیت مبتنی بر حبس و نظارت متمرکز» است: نابودی پارادایم «زندان به‌عنوان راه‌حل اجتماعی»: حبس کردن میلیون‌ها انسان در قفس‌های بتنی پرآنتروپی، نه تنها ریشه جرم را نمی‌خشکاند، بلکه انرژی و سرمایه عظیمی از جامعه را می‌بلعد و چرخه‌ای بی‌پایان از خشونت و بازگشت به جرم می‌سازد. در فیزیک اطلاعات حمزه، زندان یک اتاقک افزایش آنتروپی است که در تمدن کوانتومی جایی ندارد. پارادوکس نظارت همگانی متمرکز (Panopticon Entropy): جمع‌آوری تمام اثر انگشت‌ها، تصاویر چهره، پلاک خودروها و پرونده‌های بازداشت در چند سرور مرکزی، به جای ایجاد امنیت، یک مخزن طلایی برای استخراج توسط عامل‌های AI ساخته که امنیت کل جامعه را به گروگان می‌گیرد. فرجام نهایی این حوزه: زندان‌های پرآنتروپی، بازداشتگاه‌های فرسایشی و سامانه‌های انتظامات واکنشی منقرض می‌شوند و جای خود را به ماتریس امنیت پیش‌گیرانه تانسوری و مراکز بازتنظیم عصبی-شناختی کوانتومی (Predictive Tensor Security Matrix & Quantum Neuro-Cognitive Realignment Centers) می‌دهند که در آن امنیت از طریق حذف فقر، درمان ناهنجاری‌های بیوشیمیایی مغز و هم‌ترازی اجتماعی در گیت ۷ برقرار می‌شود. ۸. ده برهان خلف اثباتی با لاگرانژین و توضیح دقیق (Reductio ad Absurdum",
+   "authors": [
+    "Shila Jalali"
+   ],
+   "published": "2026-12-21",
+   "url": "https://doi.org/10.5281/zenodo.25478378",
+   "pdf": "https://zenodo.org/records/25480777/files/THEABS~4.PDF",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "tags": [],
+   "score": 0,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2612.33582",
+   "title": "BRACE: Blue/Red Agentic Confidentiality-Enforcing EDA Flow",
+   "abstract": "Human designers typically optimize a chip for performance first, then add security while limiting the performance impact. We introduce BRACE, which automates design and verification using Blue Agents and integrates confidentiality enforcement with a Red Agent. BRACE integrates performance and security constraints through iterative refinement in an agentic flow that alternates design improvement with security evaluation. Our flow adopts a formal specification through leakage contracts, which allows a strict separation of design concerns between the designer and attacker. The leakage contracts can be chosen from a repository of existing contracts or new ones can be generated using LLM tools. A Red Agent challenges each Blue Team design candidate with a contract-derived victim-and-probe differential fast test and reports confirmed violations for revision. A candidate design is accepted when it passes the fast check, a self-composition bounded model check if it exists, and the performance metrics. We demonstrate BRACE by synthesizing a RISC-V processor design against a constant-time contract. The Blue Team's branch predictor passes all functional tests yet is flagged by the Red Agent to leak branch outcomes. BRACE iterates the Blue Team to a passing predictor with less than 1\\% CPI overhead. As a proxy for a multi-cycle instruction, BRACE finds no violation in a fixed four-cycle multiplier design, but catches two deliberately leaky variants to confirm the check. For the instruction cache, it finds that a fetch discarded after a mispredicted branch changes cache timing, and repairs it while improving performance. These results show that an autonomous Agentic flow that integrates security into the design process can design, verify, and fix confidentiality leaks, while meeting security goals and performance constraints.",
+   "authors": [
+    "Kathryn Adiletta",
+    "Berk Sunar",
+    "Patrick R. Schaumont"
+   ],
+   "published": "2026-12-20",
+   "url": "https://doi.org/10.48550/arxiv.2612.33582",
+   "pdf": "https://arxiv.org/pdf/2612.33582",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2612.33301",
+   "title": "QADA: Quality-Aware Data Augmentation for Verilog Code Generation",
+   "abstract": "Large language models have shown promising capabilities in Verilog code generation, but their performance remains limited by training-data quality. Functionally equivalent RTL implementations are not equally valuable as training examples: different RTL structures can produce substantially different hardware after synthesis. Existing Verilog corpora and augmentation methods largely overlook this distinction, focusing on functional correctness and corpus scale without considering implementation quality. We present QADA, a quality-aware data augmentation framework that uses post-synthesis quality as an explicit signal for RTL training-data construction. QADA generates structurally diverse implementations through rule-guided e-graph rewriting, validates them against their original designs, and retains variants with favorable synthesis outcomes. On RTLLM v2.0, QADA improves Functional Pass@10 from 25.93% with the size-matched duplication control to 42.26%, surpassing the strongest prior-work-inspired augmentation baseline at 35.50%. On the six jointly synthesis-evaluable tasks, the QADA-trained model produces the most valid candidates on every task and achieves the lowest average ADP on five of them. These results show that synthesis feedback provides a useful data-construction signal beyond functional correctness and corpus scale alone.",
+   "authors": [
+    "Kexin Chen",
+    "Yi Liu",
+    "Dongsheng Zuo",
+    "Xuhang Wang",
+    "Qiang Xu",
+    "Gang Chen"
+   ],
+   "published": "2026-12-20",
+   "url": "https://doi.org/10.48550/arxiv.2612.33301",
+   "pdf": "https://arxiv.org/pdf/2612.33301",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2612.32734",
+   "title": "TrustRTL: Trustworthy RTL Code Generation Through Domain-Specific LLM Unlearning",
+   "abstract": "Large language models (LLMs) have shown great potential for accelerating digital hardware design through automated register-transfer-level (RTL) code generation. Yet, once an RTL-specialized LLM is fine-tuned, removing the influence of specific training records remains challenging: retraining is costly, while existing unlearning methods substantially degrade RTL generation quality because they suppress design-specific content and reusable hardware description language (HDL) structures alike. To address this issue, we propose TrustRTL, a domain-specific LLM unlearning framework for RTL code generation. TrustRTL integrates (i) an abstract syntax tree (AST)-guided scaffold-semantics separation mechanism that preserves reusable hardware structures during unlearning and (ii) reference-anchored token unlearning (RATU), a residual-aware optimization strategy that selectively removes the influence of designated records while preserving model utility. Together, these components enable effective forgetting without requiring retained training data. Extensive experiments on three code LLMs, i.e., DeepSeek-Coder, Qwen2.5-Coder, and CodeLlama, show that TrustRTL effectively removes the influence of the forgotten data while preserving the compilability and functional correctness of generated RTL. Compared with existing unlearning methods, TrustRTL achieves a better trade-off between forget quality and model utility, approaching retain-only retraining.",
+   "authors": [
+    "Yiwen Liang",
+    "Qiufeng Li",
+    "Shikai Wang",
+    "Weidong Cao"
+   ],
+   "published": "2026-12-20",
+   "url": "https://doi.org/10.48550/arxiv.2612.32734",
+   "pdf": "https://arxiv.org/pdf/2612.32734",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 2,
+   "first_seen": "2026-12-24"
+  },
   {
    "id": "arxiv:2612.37414",
    "title": "From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power Side-Channel Leakage",
@@ -3245,7 +3483,7 @@
    ],
    "published": "2026-11-24",
    "url": "https://arxiv.org/abs/2611.33453",
-   "pdf": "https://arxiv.org/pdf/2611.33453v1",
+   "pdf": "https://arxiv.org/pdf/2611.33453v2",
    "venue": "arXiv cs.CR, cs.AI",
    "source": "arXiv",
    "tags": [
