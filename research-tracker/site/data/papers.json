@@ -1,8 +1,162 @@
 {
- "updated": "2026-12-24T06:06:49+00:00",
- "new_today": 10,
+ "updated": "2026-12-25T06:01:25+00:00",
+ "new_today": 7,
  "errors": [],
  "papers": [
+  {
+   "id": "arxiv:2612.41332",
+   "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+   "abstract": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assignment pairs a detailed engineering brief with heterogeneous materials, such as drawings, specifications, and existing native CAD projects, requiring agents to coordinate interdependent operations in native CAD environments to deliver a coherent design. To evaluate these open-ended deliverables, we combine programmatic checks of explicit constraints with independent agent inspection, scoring functional correctness, engineering quality, and visual quality separately. Experiments across twelve frontier (M)LLMs show that even the strongest agent reaches only 71.93 out of 100, and most score below 50. While current models can often construct plausible basic geometry, they struggle to maintain coherence across long-horizon workflows and satisfy professional assembly and manufacturing requirements.",
+   "authors": [
+    "Yuchi Wang",
+    "Xinyu Fang",
+    "Rongyao Fang",
+    "Tiancheng Gu",
+    "Weihao Yu",
+    "Xilin Wei",
+    "Yizhou Wang",
+    "Dayiheng Liu",
+    "Hongsheng Li",
+    "Shuai Bai"
+   ],
+   "published": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.41332",
+   "pdf": "https://arxiv.org/pdf/2612.41332v1",
+   "venue": "arXiv cs.CL, cs.AI, cs.CV",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "arxiv:2612.40697",
+   "title": "DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation",
+   "abstract": "Generating multi-module RTL designs with large language models requires consistent behavior across module boundaries. Existing LLM-based flows entangle specification reasoning with RTL implementation in a single generation step, and integration failures that propagate across modules obscure their root causes. We present DeRTL, an agentic framework that decouples design reasoning from RTL implementation through three contracts. From the natural-language specification, DeRTL derives structural, protocol, and functional contracts that make module interfaces, interaction timing, and functional behavior explicit and give each module a focused generation context. After multi-IR static linting, the validated contracts are compiled into an executable intermediate representation (IR) that serves as a reference model: satisfiability modulo theories-based bounded reachability analysis on the IR generates tests under protocol constraints, and RTL outputs are compared against the IR cycle by cycle. When an integration failure occurs, DeRTL replays each instance's recorded inputs to localize the fault to module logic or instance connections before repair. On ChipVerilog tasks with three or more modules, DeRTL achieves 52.94\\%--58.82\\% pass@5 across three LLMs, compared with 0\\% for direct generation.",
+   "authors": [
+    "Yan Tan",
+    "Xiangchen Meng",
+    "Zijun Jiang",
+    "Yangdi Lyu"
+   ],
+   "published": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.40697",
+   "pdf": "https://arxiv.org/pdf/2612.40697v1",
+   "venue": "arXiv cs.AR, cs.AI",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "arxiv:2612.40126",
+   "title": "Agentic System for Auditable Geometry Repair, Defeaturing, and Mesh Generation for Finite Element Analysis",
+   "abstract": "Geometric models created in computer-aided design (CAD) programs or reconstructed from scans often have to be repaired or simplified before they can be reused for other purposes, such as editing in CAD, rendering or printing in computer graphics, or meshing for finite element analysis. This preprocessing is often manual and time-consuming, and automating it requires understanding the geometry and choosing each operation according to the intended use of the model. We present Geo2FEA, an agentic framework, driven by a single general-purpose language model, that repairs, defeatures, and meshes CAD models, polygon meshes, and multi-file assemblies according to a natural-language request. Geo2FEA combines three distinctive characteristics: (1) No case-specific thresholds, coordinates, or face identifiers are hard-coded in the framework, (2) No geometry operation is accepted without passing deterministic validation gates, and (3) No run is delivered without a record of what was removed, preserved, and repaired. In the repair of faulty surfaces, the framework delivers watertight, edge-manifold surfaces that preserve the input object for 35 of 41 models from a published repair study. It repairs and meshes 84 of 100 models from the Thingi10K dataset that Gmsh cannot mesh without repair, and the resulting tetrahedral meshes contain no inverted elements. In targeted defeaturing and assembly, it removes the features specified in the request, namely, engraved letters from a CAD model and implant hardware from a scanned spine, and builds one cerebrospinal-fluid domain from three anatomical surfaces that touch and overlap. The meshes requested in these cases contain no inverted elements, and every element satisfies the quality requirement stated in the request. Geo2FEA is an automated and auditable preprocessing framework that delivers, with every run, the record needed to review and reproduce it.",
+   "authors": [
+    "Nicolas Useche Castillo",
+    "Mahmoud Golestanian",
+    "Hector Gomez"
+   ],
+   "published": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.40126",
+   "pdf": "https://arxiv.org/pdf/2612.40126v1",
+   "venue": "arXiv cs.CE",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何",
+    "EDA/芯片"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "arxiv:2612.40423",
+   "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+   "abstract": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing. Such errors barely change IoU or Chamfer distance, so neither the agent nor standard benchmarks see them. JunctionAgent makes the agent review its model junction by junction and gives it junction evidence for the review: a training-free tool that cuts every junction of the candidate across its seam, compares it with the scan, and returns one verdict per junction, stating where the scan cannot decide. To measure the effect we build TWJ: thin-walled parts with ground-truth junctions, a virtual scanner, and validated junction metrics. In paired tests fixed in advance, JunctionAgent makes 65% fewer junction errors than a frontier coding agent on 112 test parts (615 to 217) and raises the share of models with no junction error from 75% to 86%, at similar run time; existing reconstruction methods reach about 1%. The gain replicates on new parts and on nine part families written after the method was frozen. Controls separate the ingredients: generic measurement tools bring no detectable gain, the review removes the errors, and the evidence saves a quarter of the run time of an agent that reviews on its own. What such an agent lacks at junctions is neither skill nor tools, but a pointer to where its feedback is blind.",
+   "authors": [
+    "Shaocong Dong",
+    "Xiangjun Gao",
+    "Lihe Ding",
+    "Ping Yin",
+    "Dan Xu"
+   ],
+   "published": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.40423",
+   "pdf": "https://arxiv.org/pdf/2612.40423v1",
+   "venue": "arXiv cs.CV",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "LLM/智能体"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "doi:10.62643/ijerst.2026.v22.n4.5090",
+   "title": "Three-Dimensional Component CAD Verification and Geometric Alignment Inspections of Industrial Engine Parts",
+   "abstract": "Global machine vision valuations reached USD 22.60 billion in 2025 and are projected at USD 25.30 billion in 2026, with quality assurance and inline inspection capturing 44% of industrial vision deployments. High-volume engine assembly lines, CNC metrology cells, and robotic pick-and-place stations urgently require automated three-dimensional component CAD verification and geometric alignment inspection across multi-angle metallic parts. Traditional manual checks suffer from operator fatigue and subjective tolerances, while baseline Geometric Morphological Analysis Neural Networks (GMANet) trained on 64x64 maps achieve only 74.92% accuracy and lack quantitative alignment outputs. To overcome these limitations, this project pairs a Bottleneck Transformer Network (BoTNet) extracting 2,048-dimensional representations across 20,000 ten-class engine part images with a proposed Sparse Projection Oblique Randomer Forest (SPORF) classifier, benchmarked against Histogram-based Gradient Boosting (HGB, 93.95%) and Regularized Discriminant Analysis (RDA, 95.85%). Implemented in Python 3.12.0 with transactional LMDB authentication, OpenCV contour alignment overlays, multi-colored Tkinter dashboards, and Gemini Explainable AI (XAI) verification, BoTNet + SPORF achieves 98.45% test accuracy, 99.92% microAUC, and 100% agreement across 100 held-out test cases while rejecting irrelevant inputs.",
+   "authors": [
+    "Cheedala Venkata Prudhvila",
+    "Y.V. Adi Satyanarayana"
+   ],
+   "published": "2026-12-22",
+   "url": "https://doi.org/10.62643/ijerst.2026.v22.n4.5090",
+   "pdf": "https://ijerst.org/index.php/ijerst/article/download/5090/4704",
+   "venue": "International Journal of Engineering Research and Science & Technology",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "doi:10.1021/acs.nanolett.6c04879",
+   "title": "Reframing the Design Language of Structural DNA Nanotechnology",
+   "abstract": "DNA nanotechnology's reliance on a small set of established structural features distinguishes it from RNA- and protein-based nanotechnologies. Focus on B-form DNA, sticky end connectors, and antiparallel junctions using standardized duplex-based models underpins many of the computer-aided design and engineering methodologies that standardize the DNA design process. However, these representations also constrain the molecular interactions and dynamic or functional properties that are routinely explored. This Mini-Review examines (1) how structural motifs are embedded within various DNA design and simulation frameworks, (2) which experimentally realized features exist outside standard computational workflows, (3) how generative and optimization-driven approaches allow for design space exploration through their nucleic acid representations, and (4) how data-driven methods connect features to physical behavior from simulations and experiments. Finally, we offer an outlook on moving beyond standard DNA modeling through extensible representations, formalizing expert knowledge through human-AI design workflows, and connecting computational designs with experimental feedback.",
+   "authors": [
+    "A.J. Vetturini",
+    "Jonathan Cagan",
+    "R. E. Taylor"
+   ],
+   "published": "2026-12-22",
+   "url": "https://doi.org/10.1021/acs.nanolett.6c04879",
+   "pdf": "https://pubs.acs.org/nalefd/article-pdf/doi/10.1021/acs.nanolett.6c04879/69581254/acs.nanolett.6c04879.pdf",
+   "venue": "Nano Letters",
+   "source": "OpenAlex",
+   "tags": [],
+   "score": 0,
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "doi:10.56415/csjm.v34.15",
+   "title": "A Practical Hands-On Study for integrating Python-to-FPGA open-source tools in specific Edge-AI Design flows",
+   "abstract": "In recent years, a significant proliferation of research focusing on mapping neural network architectures onto Field Programmable Gate Array devices (FPGAs) utilizing fully opensource electronic design automation (EDA) toolchains has emerged. Rather than replacing robust commercial vendor suites, which remain mandatory for ultra-high-end aerospace and data-center silicon applications, this trend reflects a parallel effort to expand accessibility in hardware acceleration. Our objective is to investigate capabilities of compiling high-level Python code to physical FPGA ending with the design of a specific free and open-source software flow (FOSS-Edge-AI) easy to use on low-cost platforms. Experiments using this flow are also provided.",
+   "authors": [
+    "Ioana Dogaru",
+    "Radu Dogaru"
+   ],
+   "published": "2026-12-18",
+   "url": "https://doi.org/10.56415/csjm.v34.15",
+   "pdf": "https://www.math.md/files/csjm/v34-n3/v34-n3-(pp323-342).pdf",
+   "venue": "Computer Science Journal of Moldova",
+   "source": "OpenAlex",
+   "tags": [
+    "EDA/芯片"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-25"
+  },
   {
    "id": "arxiv:2612.39734",
    "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
@@ -99,19 +253,19 @@
   {
    "id": "arxiv:2612.39740",
    "title": "ALBUM: Asset Localization By Unified Matching",
-   "abstract": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotation, and scale). The network unifies asset retrieval and layout estimation in one model for instance-level spatial understanding. The model aggregates multi-view visual and geometric features into a shared instance representation for asset retrieval and layout estimation. It matches this representation with candidate references to select an asset, then uses the selected asset's canonical references to estimate its layout. Inference requires no per-scene optimization, and scene and asset features can be reused across queries. This reference-based design allows users to replace the asset library at inference time without fine-tuning the model. To train the model, we augment existing datasets with 6,961 curated textured assets and 100K constructed scene layouts. On ALBUM-Bench, our method improves exact-asset recognition over retrieval baselines and layout accuracy over generative and pose-estimation baselines. On Scan2CAD, given ground-truth point prompts and scene-specific CAD candidates, our model achieves 42.7\\% class-averaged and 48.4\\% instance-averaged alignment accuracy. Qualitative results on Replica, 3D-FRONT, and ScanNet++ further demonstrate generalization to unseen scenes and assets with user-provided libraries. Project page: https://gaohchen.github.io/ALBUM",
+   "abstract": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotation, and scale). The network unifies asset retrieval and layout estimation in one model for instance-level spatial understanding. The model aggregates multi-view visual and geometric features into a shared instance representation for asset retrieval and layout estimation. It matches this representation with candidate references to select an asset, then uses the selected asset's canonical references to estimate its layout. Inference requires no per-scene optimization, and scene and asset features can be reused across queries. This reference-based design allows users to replace the asset library at inference time without fine-tuning the model. To train the model, we augment existing datasets with 6,961 curated textured assets and 100K constructed scene layouts. On ALBUM-Bench, our method improves exact-asset recognition over retrieval baselines and layout accuracy over generative and pose-estimation baselines. On Scan2CAD, given ground-truth point prompts and scene-specific CAD candidates, our model achieves 42.7% class-averaged and 48.4% instance-averaged alignment accuracy. Qualitative results on Replica, 3D-FRONT, and ScanNet++ further demonstrate generalization to unseen scenes and assets with user-provided libraries. Project page: https://gaohchen.github.io/ALBUM",
    "authors": [
     "Huachen Gao",
     "Xin Zhang",
     "Youjia Zhang",
     "Sibo Wu",
     "Wending Zhou",
-    "Binbin Liu",
+    "Bingbing Liu",
     "Anpei Chen"
    ],
    "published": "2026-12-23",
    "url": "https://arxiv.org/abs/2612.39740",
-   "pdf": "https://arxiv.org/pdf/2612.39740v1",
+   "pdf": "https://arxiv.org/pdf/2612.39740v2",
    "venue": "arXiv cs.CV",
    "source": "arXiv",
    "tags": [],
@@ -119,14 +273,14 @@
    "first_seen": "2026-12-24"
   },
   {
-   "id": "https://openalex.org/W7254015983",
+   "id": "doi:10.48550/arxiv.2612.36377",
    "title": "Chip Design by Conversation: A 125 mm^2 NPU Array from RTL to Layout",
    "abstract": "We report a chip implementation carried out by a person with no chip-design background, working only through chat with an LLM (Anthropic Claude Opus 5.5), using only open-source tools. The model wrote and verified the RTL of a transformer NPU and drove a four-level hierarchical implementation of its GEMM array from RTL to GDSII with Yosys and OpenROAD. The array has 262,144 MACs on a 125 mm^2 ASAP7 die and is built from 128 copies of one tile. The final layout meets setup at 700 MHz in the slow and typical corners and hold in the fast corner, with zero top-level transition, capacitance, fanout, and router DRC violations under extracted parasitics. The hardest part was not generating the design but closing it. After timing closure, 553 max-transition violations remained at the top level. A first repair round left 347. A second, which combined driver upsizing with a full re-implementation, left 286, of which 271 had not violated in the previous round. Two incremental rounds that buffered only the measured violators then reduced the count to 7 and to 0. The result is closure at nominal corners, not tapeout readiness. Under a uniform on-chip-variation derate, top-level hold fails at about 0.4%. We describe the guardrails that made LLM-written flow code safe to run at hours and hundreds of gigabytes per iteration, and list the checks that remain before tapeout. Code and GDS are available at https://github.com/AnonymousR2021/chip-design-by-conversation",
    "authors": [
     "Shaohua Dong"
    ],
    "published": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.36377",
+   "url": "https://doi.org/10.48550/arxiv.2612.36377",
    "pdf": "https://arxiv.org/pdf/2612.36377",
    "venue": "arXiv",
    "source": "OpenAlex",
@@ -138,7 +292,7 @@
    "first_seen": "2026-12-24"
   },
   {
-   "id": "https://openalex.org/W7254015952",
+   "id": "doi:10.48550/arxiv.2612.36133",
    "title": "NILES: A Circuit Language for Foundation Models in Generative Physical Design",
    "abstract": "NILES is a language that represents an implemented circuit as aligned token sequences, analogous to SMILES for molecular graphs. Each sequence is a traversal with branch delimiters for fan-out and paired markers for reconvergent loops, and aligned tracks carry relative pointers, logic function, electrical characterization, and physical implementation. A single grammar describes the inside of a standard cell, a routed net, and a connected netlist subgraph, so transformers can read circuit structure and physics from the same aligned sequence, with no separate graph encoder. NILESformer is a foundation model for circuits built from three such transformers: cell2vec, net2vec, and netlist2vec encode the three levels, where netlist2vec composes the cell and interconnect states into a contextual representation of the subgraph. Trained on an optimized design and controlled perturbations evaluated with a commercial place-and-route tool, NILESformer jointly learns two capabilities: a prior over the cell variants that the place-and-route flow selects and a differentiable predictor of timing, power, leakage, and area. As a first demonstration, it sizes the cells of a subgraph with masked discrete diffusion, which resolves their variant tokens step by step: the prior proposes likely choices and the predictor steers them toward the optimum of the sizing objective, replacing candidate-by-candidate tool analysis without enumerating every combination of cell variants. On unseen stages of an industrial 7 nm block, NILESformer achieves sub-picosecond timing accuracy (0.29 ps median error) and, when used as a differentiable simulator, finds the global optimum of its sizing objective on 98% of enumerable subgraphs and processes 666 subgraph-sizing calls per second on four A100 GPUs. Inside a commercial place-and-route tool, NILESformer repairs 67-71% of stages whose timing limits are tightened by 10%.",
    "authors": [
@@ -147,7 +301,7 @@
     "Soheil Nazar Shahsavani"
    ],
    "published": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.36133",
+   "url": "https://doi.org/10.48550/arxiv.2612.36133",
    "pdf": "https://arxiv.org/pdf/2612.36133",
    "venue": "arXiv",
    "source": "OpenAlex",
@@ -875,7 +1029,7 @@
    ],
    "published": "2026-12-15",
    "url": "https://arxiv.org/abs/2612.24648",
-   "pdf": "https://arxiv.org/pdf/2612.24648v1",
+   "pdf": "https://arxiv.org/pdf/2612.24648v2",
    "venue": "arXiv cs.GR",
    "source": "arXiv",
    "tags": [
@@ -2679,7 +2833,7 @@
   {
    "id": "doi:10.5281/zenodo.24692220",
    "title": "BenchFuzz: Sound Differential Fuzzing, Certified Repair and LLM-Guided Generation for RISC-V Cores — A Controlled Study on PicoRV32 and a Head-to-Head Comparison on Encarsia's Rocket and BOOM Bugs",
-   "abstract": "Processor verification needs stimulus, a trustworthy verdict, and a way from a long failing test to a fix. Recent LLM-guided fuzzers report large gains in coverage and bug counts, but evaluate detection alone, on different designs, metrics and budgets. We present BenchFuzz, a role-separated differential verification loop for RISC-V cores in which every LLM output is a proposal checked by a validator or a formal proof, and evaluate it in two settings. On PicoRV32, a lockstep oracle over the RISC-V Formal Interface raises no false alarm on upstream RTL (150/150 control runs), reproduces Cascade's bug P6 on the commit Cascade evaluated, and exposes a residual fence deviation on current master. Random and mutational generators saturate all reachable RTL within a few hundred programs and detect 14 of 15 injected bugs; delta debugging shrinks failures by a median 93.1%. A template repair baseline produces gate-passing patches for 9 of 14 bugs, of which whole-core formal equivalence certifies only 7; a free-tier LLM (gemini-3.5-flash-lite) repairs 12 of 14 with certified pass@1 0.74 and no gate-passing but wrong patch, and a blind control shows that on plain operator faults it uses the observed failure (0.82 against 0.33). On the 60 Rocket and BOOM bugs of the Encarsia benchmark, where DifuzzRTL, ProcessorFuzz and Cascade have per-bug results, BenchFuzz with a random generator matches DifuzzRTL and ProcessorFuzz on Rocket (one bug short of Cascade) and exceeds all three on BOOM; LLM-written generator templates, derived only from measured ISA gaps and validated on the bug-free cores, raise detection to 16 and 19 of 30 and find 6 bugs none of the three detects, with a few free-tier requests and minutes per bug; setup sequences derived from model checking of never-activated bugs, and instruction kinds no generator emitted, find four bugs no fuzzer had found. ChipFuzzer reports more (20 per core) with commercial models and 24h per bug. Every detection is replayed on its bug-free core; these checks exposed five Rocket and BOOM floating-point and CSR behaviours that differ from Spike and would otherwise have been reported as bugs, and applied to each program instead of filtering those behaviours they add a BOOM bug none of the three detects (20 of 30 BOOM bugs). A dual-hart PicoRV32 whose arbiter log is replayed lets delta debugging shrink timing-sensitive concurrency failures to 2–13 lines, and an 11M–85M-parameter generator trained from scratch on mutant kills matches, but does not yet beat, the generators it learned from on held-out Rocket and BOOM mutants. We close with the capabilities BenchFuzz lacks and a roadmap to FPGA acceleration.",
+   "abstract": "Processor verification needs stimulus, a trustworthy verdict, and a way from a long failing test to a fix. Recent LLM-guided fuzzers report large gains in coverage and bug counts, but evaluate detection alone, on different designs, metrics and budgets. We present BenchFuzz, a role-separated differential verification loop for RISC-V cores in which every LLM output is a proposal checked by a validator or a formal proof, and evaluate it in two settings. On PicoRV32, a lockstep oracle over the RISC-V Formal Interface raises no false alarm on upstream RTL (150/150 control runs), reproduces Cascade's bug P6 on the commit Cascade evaluated, and exposes a residual fence deviation on current master. Random and mutational generators saturate all reachable RTL within a few hundred programs and detect 14 of 15 injected bugs; delta debugging shrinks failures by a median 93.1%. A template repair baseline produces gate-passing patches for 9 of 14 bugs, of which whole-core formal equivalence certifies only 7; a free-tier LLM (gemini-3.5-flash-lite) repairs 12 of 14 with certified pass@1 0.74 and no gate-passing but wrong patch, and a blind control shows that on plain operator faults it uses the observed failure (0.82 against 0.33). On the 60 Rocket and BOOM bugs of the Encarsia benchmark, where DifuzzRTL, ProcessorFuzz and Cascade have per-bug results, BenchFuzz with a random generator matches DifuzzRTL and ProcessorFuzz on Rocket (one bug short of Cascade) and exceeds all three on BOOM; LLM-written generator templates, derived only from measured ISA gaps and validated on the bug-free cores, raise detection to 16 and 19 of 30 and find 6 bugs none of the three detects, with a few free-tier requests and minutes per bug; setup sequences derived from model checking of never-activated bugs, and instruction kinds no generator emitted, find four bugs no fuzzer had found, for 44 of the 47 activatable bugs; each remaining miss is diagnosed. A timing oracle against the bug-free RTL shows that 25 of 134 surviving Rocket mutants change only timing, and profiles written from each survivor's netlist sink kill 48 more. ChipFuzzer reports more (20 per core) with commercial models and 24h per bug. Every detection is replayed on its bug-free core; these checks exposed five Rocket and BOOM floating-point and CSR behaviours that differ from Spike and would otherwise have been reported as bugs, and applied to each program instead of filtering those behaviours they add a BOOM bug none of the three detects (20 of 30 BOOM bugs). A dual-hart PicoRV32 whose arbiter log is replayed lets delta debugging shrink timing-sensitive concurrency failures to 2–13 lines, and an 11M–85M-parameter generator trained from scratch on mutant kills matches, but does not yet beat, the generators it learned from on held-out Rocket and BOOM mutants. We close with the capabilities BenchFuzz lacks and a roadmap to FPGA acceleration.",
    "authors": [
     "Subodh Satish Dalvi"
    ],
