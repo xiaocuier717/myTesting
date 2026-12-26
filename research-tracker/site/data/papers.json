@@ -1,8 +1,31 @@
 {
- "updated": "2026-12-25T06:01:25+00:00",
- "new_today": 7,
+ "updated": "2026-12-26T05:54:28+00:00",
+ "new_today": 1,
  "errors": [],
  "papers": [
+  {
+   "id": "https://openalex.org/W7254367003",
+   "title": "HiVa-GRPO: Calibrated Hints and Harder Variants for Reinforcement Learning of Verilog Generation",
+   "abstract": "Reinforcement learning with verifiable rewards has become the main recipe for training large language models (LLMs) to write Verilog, and group relative policy optimization (GRPO) is its most common form. GRPO learns only from groups of rollouts whose rewards differ. On a verified Verilog corpus, however, a large share of problems never produce a useful group: when the policy passes every rollout, the group has no gradient, and when it fails every rollout, the partial-credit reward at best favors slightly better incorrect designs. Existing Verilog RL pipelines simply discard these problems. We present HiVa-GRPO, which recovers a learning signal in both regimes. Problems the policy cannot solve receive hinted specifications that make them easier. Problems it has mastered receive harder variants with their own reference design and testbench, accepted only after simulation checks. Every hint and variant is calibrated on the policy, and the method only adds training groups, so every update of vanilla GRPO is kept. Applied to CodeV-R1 with only 600 training problems, HiVa-GRPO reaches 71.3% pass@1 on VerilogEval v2 and 71.2% on RTLLM v2, a new state of the art among 7B Verilog models. It improves every model we apply it to: three other recent Verilog models trained with RL or preference optimization gain 1.9 to 4.7 points of pass@1, and a general code model gains about 10 points. On the same problems, it outperforms vanilla GRPO trained with the same number of rollouts.",
+   "authors": [
+    "Armin Abdollahi",
+    "Negin Ashrafi",
+    "Mehdi Kamal",
+    "Massoud Pedram"
+   ],
+   "published": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.40506",
+   "pdf": "https://arxiv.org/pdf/2612.40506",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-26"
+  },
   {
    "id": "arxiv:2612.41332",
    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
@@ -556,7 +579,7 @@
    "published": "2026-12-30",
    "url": "https://doi.org/10.66710/ijersem.v2i12.11",
    "pdf": "https://ijersem.com/wp-content/uploads/2026/12/1121224.pdf",
-   "venue": "International Journal of Emerging Research in Science Engineering and Management",
+   "venue": "International Journal of Emerging Research in Science, Engineering, and Management",
    "source": "OpenAlex",
    "tags": [
     "测试/评测",
