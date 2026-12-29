@@ -1,8 +1,142 @@
 {
- "updated": "2026-12-28T06:36:25+00:00",
- "new_today": 0,
+ "updated": "2026-12-29T07:09:02+00:00",
+ "new_today": 6,
  "errors": [],
  "papers": [
+  {
+   "id": "arxiv:2612.44367",
+   "title": "Agentic AI in System-on-Chip Design and Verification: A Survey",
+   "abstract": "Large language models (LLMs) can write hardware description code, but a single model response rarely meets the correctness, timing, and security requirements of a System-on-Chip (SoC). Recent work therefore places LLMs inside agents that plan, call electronic design automation (EDA) tools, read the results, and revise their own output. This survey reviews agentic AI across the SoC lifecycle: register-transfer level (RTL) generation, functional and formal verification, flow automation, design space exploration, physical and analog design, and security verification. We organize the literature along three axes: the degree of autonomy, the agent organization, and the oracle, meaning the tool or model that decides whether an output is acceptable. We argue that the oracle is the most informative of the three. A simple probabilistic model shows why: additional iterations raise the chance that an agent returns an answer, but only a stronger oracle raises the chance that a returned answer is correct. We then examine the security of the agents themselves, including prompt injection, poisoned models, and misuse, and the hardware and runtime support needed to execute agents on SoC platforms. A comparison of reported results shows that systems exceeding 95% on module-level benchmarks coexist with pass rates of at most 34% reported for state-of-the-art models on a broader industrial-style suite. We close with open problems in oracle independence, repository-scale design, evaluation, and secure tool access.",
+   "authors": [
+    "Muhammed Kawser Ahmed",
+    "Forcha Peter",
+    "Zhaoqi Wang",
+    "Christophe Bobda"
+   ],
+   "published": "2026-12-28",
+   "url": "https://arxiv.org/abs/2612.44367",
+   "pdf": "https://arxiv.org/pdf/2612.44367v1",
+   "venue": "arXiv eess.SY, cs.CR, eess.SP",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "arxiv:2612.44098",
+   "title": "ArchLean: Formally Verified Multi-Resolution Simulation and Auditing for Pre-RTL Computer Architecture",
+   "abstract": "Pre-RTL architecture exploration relies on multi-resolution (zoom-in/zoom-out) simulation, modeling a focal block in cycle detail while folding surrounding memory and fabric layers into coarse approximations. When custom C++ or Python simulators act as both design and evaluator, two silent failures undermine conclusions: conservation collapse (negative times, phantom bandwidth, dropped tensors) and granularity overdraft from unmodeled contention. We present ArchLean, a postulate-driven Lean 4 foundation for pre-RTL simulation and auditing. A category-free kernel (6,438 LoC) derives four contention/quota primitives and a compositional timing algebra from Metric Temporal Causality (P1) and Bounded-Supply Conservation (P2) under disclosed technology presets. One core drives two engines: (1) Forward Constructive Modeling checks zero-proof mixed-resolution graphs in <0.5 s, prunes designs via all-schedule bounds, and compiles stream-equivalent loops via Perceus to native C (1.75-27.7 ms per 100k steps, 0 KiB RSS growth from 100k to 1M); (2) Reverse Non-Invasive Auditing pairs parity and work-floor gates with a proved O(Nlog N) trace auditor and interval verifier. Across 44 open-source simulators (134 pairs, 2023-2026), 21.6% certify sufficient granularity within 5% width, 22.4% fail physical constraints (26 upstream defect certificates across 22 simulators [23 bugs] plus 4 hardware wear/thermal walls), and 56.0% show insufficient granularity (52.2% threshold-invariant). Across 192 agentic co-design rounds (4 benchmarks, 4 LLM families), constructive ArchLean cuts final violations from 56.3% to 0%, lifts valid speedup 1.70x over Python and +19.9% over trace auditing, and raises unseen-skew certification from 1/4 to 4/4 with zero wasted rounds.",
+   "authors": [
+    "Zekai Chen",
+    "Zhonghao Chen",
+    "Taixin Li",
+    "Xueqing Li",
+    "Huazhong Yang"
+   ],
+   "published": "2026-12-28",
+   "url": "https://arxiv.org/abs/2612.44098",
+   "pdf": "https://arxiv.org/pdf/2612.44098v1",
+   "venue": "arXiv cs.AR",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "arxiv:2612.43926",
+   "title": "Vibe-Attention: A Silicon-Validated 28 nm Attention Chip Designed and Taped Out with AI Agents in Three Days",
+   "abstract": "This paper presents Vibe-Attention, an accelerator that computes one complete INT8 attention head, a building block of large language models. AI coding agents led the design under the supervision of two designers, from specification to tape-out in three days. The agents wrote the reference model, RTL and testbench, and carried out synthesis, placement and routing. Fabricated in 28 nm CMOS, the chip occupies a core area of 0.31 mm^2 and runs at up to 390 MHz at 0.95 V. Measurement results on an agent-designed test board match the reference model bit for bit on all 458,752 values from 14 input sets. A newer agent produced a redesign with the same arithmetic, SRAM and synthesized logic area that in simulation matches the silicon results, improves multiplier utilization from 28.3% to 98.5% and computes a head 13.91x faster at equal clock frequency. The RTL, reference model and recorded chip outputs are public.",
+   "authors": [
+    "Zhishuai Zhang",
+    "Zengchun Chen"
+   ],
+   "published": "2026-12-27",
+   "url": "https://arxiv.org/abs/2612.43926",
+   "pdf": "https://arxiv.org/pdf/2612.43926v1",
+   "venue": "arXiv cs.AR, cs.AI",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "arxiv:2612.42743",
+   "title": "GrowBrep: Growing Closed B-Rep Shells One Face at a Time under Grammar Constraints",
+   "abstract": "Boundary representation (B-Rep) is the native format of computer-aided design (CAD), and generating it means producing continuous geometry and discrete topology at the same time, with topology as a hard constraint. A B-Rep is usable downstream only if it closes into a solid, yet existing generators do not enforce closure while generating and can only check it after decoding. We present GrowBrep, an autoregressive B-Rep generator that makes closure a property of its sequence grammar. GrowBrep serializes a solid as a shell that grows one face at a time along a frontier of open edges. Each edge is introduced exactly once and closed exactly once by a second half-edge, and the sequence cannot end while any edge remains open, so every sequence the model is allowed to finish describes a combinatorially closed, consistently oriented shell. The grammar does not constrain geometry, which the model still has to learn. Geometry is tokenized by per-primitive autoencoders with a finite scalar quantization bottleneck. A decoder-only transformer generates the sequence, conditioned on a complexity token and optionally on an input point cloud, and illegal tokens are masked out at every decoding step. On ABC-1M, 81.7% of GrowBrep's generation attempts yield valid watertight solids, versus 49.0% for the strongest baseline, under the same strict validity check on every attempt of every method without rejection sampling. On the distribution-level metrics (COV, MMD, and JSD) it is comparable to the strongest baselines. Conditioned on point clouds, it produces a valid solid for 80.0% of the inputs, compared with 51.6% for the closest prior method on its own published test set, at 65x lower cost per cloud. Drawing five independent samples per cloud and keeping the first valid solid raises validity to 95.8%.",
+   "authors": [
+    "Zidian Qiu",
+    "Rendong Liang",
+    "Jiale Xu",
+    "Shurui Liu",
+    "Ancong Wu",
+    "Yuanming Hu"
+   ],
+   "published": "2026-12-26",
+   "url": "https://arxiv.org/abs/2612.42743",
+   "pdf": "https://arxiv.org/pdf/2612.42743v1",
+   "venue": "arXiv cs.CV",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "doi:10.5281/zenodo.25666308",
+   "title": "Beyond Reading the Sheet: Four Empirical Gaps in End-to-End AI Millwork Estimating",
+   "abstract": "Reading an interior millwork drawing into a parts list is only the first step toward a workshop quote. Over weeks of revisions, an agent must also keep early drawing facts across conversation summaries, match every part to an article in a supplier catalogue, and compute boards, edge banding, discounts and VAT without error. Across 995 logged trials with pre-registered decision rules (July-December 2026), we measured where an estimating system built around successive releases of a commercial frontier multimodal model family failed along these four steps and what closed each gap. On raster sheets, tiled viewing raised dimensions found from 4/26 (15.4%) to 25/26 (96.2%); on 87 CAD vector sheets, a geometric filter in deterministic code cut false dimension alerts from 103/1,205 (8.5%) to 2/1,205 (0.17%). After four rounds of conversation summarisation on a 141k-token three-week project, free-text summaries retained 0/12 day-one drawing facts; a separate structured project file kept 12/12 day-one facts and 42/42 checks at 1,384 input tokens per turn (102x less context), and raised retention on five real projects from 22/45 (48.9%) to 45/45 (100%). In a 373,000-article catalogue, structured lookup raised valid alternatives across eight groups from 10.4% to 97.9% and panel build-up switches from 0/14 to 14/14, while cutting missing edge-banding lines across 172 quotes from 54 to 3. Deterministic code raised difficult custom calculations from 5/16 (31.3%) to 16/16 (100%) and removed a discounted-VAT rounding error present in 24% of 280,000 cases; immediate checks on every agent action raised paired pass rates from 17/33 (51.5%) to 32/34 (94.1%), and from 8/13 to 13/13 on unseen cases. Same-conversation self-checking repaired 0 of 56 errors.",
+   "authors": [
+    "Donald Dujardin"
+   ],
+   "published": "2026-12-26",
+   "url": "https://doi.org/10.5281/zenodo.25666308",
+   "pdf": "https://zenodo.org/records/25666309/files/paper-2.pdf",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "source": "OpenAlex",
+   "tags": [
+    "LLM/智能体"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "arxiv:2612.41858",
+   "title": "CADre: Agentic CAD Reverse Engineering via Programmatic Geometry Inspection",
+   "abstract": "Reverse engineering 3D Computer-Aided Design (CAD) shapes is a fundamental challenge in modern engineering workflows, which aims to recover editable construction sequences from static geometry. Large language models are a natural fit for this task because they can synthesize procedural CAD programs, which can be represented as Python code. However, they cannot natively support 3D CAD as a modality, since there are no pretraining data comparable in scale and diversity to image and text data. Prior work bridges this modality gap by training 3D encoders to align geometry with the language model. Yet the alignment is itself a difficult task due to data scarcity, and these approaches tie the encoder to a fine-tuned model, precluding the use of frozen frontier LLMs. We observe that CAD geometry need not be learned as a new modality. An LLM can write programs to read or estimate its structures and dimensions, and render it to grasp the overall shape, so the input arrives entirely as text and images. Building on this observation, we propose CADre, a multi-agent framework for CAD reverse engineering that equips frontier LLMs with a Python environment and a renderer, allowing them to look at and query CAD shapes directly without training a 3D encoder. In our system, a cadre of specialized agents investigate the target geometry, generate CAD programs, and verify the resulting reconstructions collaboratively. Experiments on three CAD datasets show that our system substantially outperforms prior state-of-the-art methods by up to 39 IoU points on the hardest shapes.",
+   "authors": [
+    "Chung-Shien Brian Wang",
+    "Ruyu Wang",
+    "Jonas Kälble",
+    "Dan Zhang",
+    "Jiayi Wang"
+   ],
+   "published": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.41858",
+   "pdf": "https://arxiv.org/pdf/2612.41858v1",
+   "venue": "arXiv cs.CV",
+   "source": "arXiv",
+   "tags": [
+    "CAD 生成",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-29"
+  },
   {
    "id": "doi:10.48550/arxiv.2612.40506",
    "title": "HiVa-GRPO: Calibrated Hints and Harder Variants for Reinforcement Learning of Verilog Generation",
@@ -496,13 +630,13 @@
     "Zhijing Yang",
     "Jiahan Chen",
     "Jiasheng Xue",
-    "Fence Yuan",
+    "Feng Yuan",
     "Yin Li",
     "Tianshui Chen"
    ],
    "published": "2026-12-21",
    "url": "https://arxiv.org/abs/2612.35089",
-   "pdf": "https://arxiv.org/pdf/2612.35089v1",
+   "pdf": "https://arxiv.org/pdf/2612.35089v2",
    "venue": "arXiv cs.CV",
    "source": "arXiv",
    "tags": [
