@@ -1,8 +1,227 @@
 {
- "updated": "2026-12-30T06:30:08+00:00",
- "new_today": 0,
+ "updated": "2026-12-31T06:23:38+00:00",
+ "new_today": 9,
  "errors": [],
  "papers": [
+  {
+   "id": "doi:10.1145/3840404.3848213",
+   "title": "AgenticPD: A Stage-Aware Agentic Framework for Closed-Loop Physical Design Optimization",
+   "abstract": "Physical design quality-of-results (QoR) optimization is hard and expensive. Choices made at one stage can help or hurt later stages. Each evaluation requires a costly EDA run through the full flow. While existing methods still treat optimization as flat parameter tuning or a LLM-based script generation task, we present AgenticPD, a stage-aware agentic framework for physical design QoR optimization. Instead of re-running the full flow after every trial, AgenticPD is organized around the stage boundaries of the physical design flow, where a Judge Agent navigates the search and stage-specialized agents make local decisions within their own stage using stage-local tools. Additionally, the agent harness in AgenticPD provides structured observations, execution history, and agent context management. Experimental results show that AgenticPD achieves the best timing performance among the evaluated PD tuners while maintaining competitive power and area.",
+   "authors": [
+    "Shuo Ren",
+    "Zijin Cheng",
+    "Yaohui Han",
+    "Libo Shen",
+    "Leilei Jin",
+    "Wanting Tian",
+    "Rongliang Fu",
+    "Chao Wang",
+    "Bei Yu",
+    "Tsung-Yi Ho"
+   ],
+   "published": "2027-01-24",
+   "url": "https://doi.org/10.1145/3840404.3848213",
+   "pdf": "https://doi.org/10.1145/3840404.3848213",
+   "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "doi:10.1145/3840404.3848178",
+   "title": "When Fuzzing Meets Understanding: LLM-Driven Semantic Test Generation for RTL Verification",
+   "abstract": "The growing complexity of modern chips poses significant challenges to hardware verification. In recent years, coverage-guided fuzzing has emerged as a promising approach for improving verification efficiency. However, existing hardware fuzzers still struggle to achieve high coverage and expose corner-case bugs, as they predominantly rely on heuristic strategies with limited ability to reason about the internal logic and semantic behavior of the design under test (DUT). In this work, we propose ChipFuzzer, a hardware fuzzing framework that leverages the semantic reasoning capabilities of large language models (LLMs) to improve fuzzing effectiveness. ChipFuzzer adopts a dual-stage workflow comprising a Coverage-Guided stage and a Bug-Guided stage. In the Coverage-Guided stage, ChipFuzzer employs control-flow similarity and discrepancy analysis to guide LLM-driven testcase generation, thereby improving coverage. In the Bug-Guided stage, ChipFuzzer leverages historical bug data to identify bug-prone code regions and prioritize testcase generation for those regions, thus enhancing bug discovery efficiency. Experimental results on three open-source CPU designs show that ChipFuzzer improves average condition coverage by 5.8 percentage points and bug detection rate by 21.1 percentage points over the strongest baseline.",
+   "authors": [
+    "Kun Wang",
+    "Cangyuan Li",
+    "Kaiyan Chang",
+    "Siyang Cai",
+    "Yinhe Han",
+    "Ying Wang"
+   ],
+   "published": "2027-01-24",
+   "url": "https://doi.org/10.1145/3840404.3848178",
+   "pdf": "https://doi.org/10.1145/3840404.3848178",
+   "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "doi:10.1145/3840404.3848289",
+   "title": "VPR-Evolve: Multi-Agent-Driven Algorithm Evolution for FPGA Place and Route",
+   "abstract": "CAD tools typically apply the same fixed, hand-designed algorithms across circuits with widely different structural and timing characteristics. A common way to specialize these one-size-fits-all flows to a target design is to tune the CAD tool’s hyperparameters. However, hyperparameter tuning can only select among behaviors already implemented by the fixed algorithm, limiting the achievable quality of results while requiring many expensive place-and-route evaluations. We present VPR-Evolve, a multi-agent framework that specializes Versatile Place and Route (VPR), the open-source FPGA pack-place-and-route engine in the Verilog-to-Routing (VTR) flow, by evolving its source code for each design. VPR-Evolve uses LLM agents to propose, implement, and evaluate code-level modifications, while a shared memory records prior outcomes and guides subsequent evolution. Every candidate is evaluated through a complete VPR build and run, directly optimizing a composite score measured as a weighted function of critical-path delay (CPD), routed wirelength (WL), and tool runtime (RT). Across five VTR-9 benchmark circuits, VPR-Evolve improves the composite score by up to 2.7% over stock VPR in VTR-9. Relative to stock VPR, it reduces CPD by up to 9.8%, routed WL by up to 18.1%, and tool RT by up to 79.3%. VPR-Evolve reduces CPD by up to 6.0%, routed WL by up to 2.2%, and tool RT by up to 7.8% compared with a hyperparameter-tuning baseline.",
+   "authors": [
+    "Qihang Wu",
+    "Taizun Jafri",
+    "Aman Arora",
+    "Vidya A. Chhabria"
+   ],
+   "published": "2027-01-24",
+   "url": "https://doi.org/10.1145/3840404.3848289",
+   "pdf": "https://doi.org/10.1145/3840404.3848289",
+   "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "doi:10.1145/3840404.3848371",
+   "title": "VeriGRAG: Enhancing LLM-Based Verilog Code Generation with Structure-Aware Soft Prompts",
+   "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities in generating Verilog code from natural language descriptions. However, Verilog code inherently encodes the structural characteristics of hardware circuits, including data path organization and interconnections among components. Effectively leveraging these structural characteristics to enhance the functional and syntactic correctness of LLM-based Verilog code generation remains a significant challenge. To address this challenge, we propose VeriGRAG, a novel framework that converts Verilog code into data path graphs and employs graph neural networks (GNNs) to encode their structural information. A multimodal retriever, trained through knowledge distillation from a cross-attention encoder to a dual encoder, then selects the graph embeddings most relevant to the input hardware description. The VeriFormer module uses learnable query tokens and two-stage training to extract code-relevant structural features and align them with the LLM’s input embedding space, producing structure-aware soft prompts. Experiments on VerilogEval and RTLLM show improvements in both syntactic and functional correctness. With Qwen2.5-Coder-32B as its backbone, VeriGRAG achieves the highest functional pass@1 and pass@5 scores among the compared methods on both benchmarks.",
+   "authors": [
+    "Jiayu Zhao",
+    "Zehua Pei",
+    "Zetao Guo",
+    "Bei Yu",
+    "Song Chen"
+   ],
+   "published": "2027-01-24",
+   "url": "https://doi.org/10.1145/3840404.3848371",
+   "pdf": "https://doi.org/10.1145/3840404.3848371",
+   "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "doi:10.1145/3840404.3848175",
+   "title": "ARES: Adaptive Reasoning-Effort Steering for PPA- and Cost-Aware RTL Optimization with LLM Agents",
+   "abstract": "Large language model (LLM) agents optimize the power, performance, and area (PPA) of register-transfer-level (RTL) designs by iterating over edits, synthesis, and PPA analysis, paying a dollar cost for every LLM call. Prior agents report the quality reached without its normalized cost, attribute that quality to an engineered cross-design memory, and hold the reasoning effort of every call fixed. We propose Ares with three corresponding innovations. (1) We introduce a normalized dollar cost per LLM call reported alongside the figure of merit (FoM), enabling fair comparison across effort levels and optimizers. (2) Using this accounting, we find the construction of the long-term memory matters little. An engineered memory brings no dependable gain over a plain concatenation of the same experience. (3) We instead adapt the per-call reasoning effort by escalating to deeper reasoning only once progress at a lower effort stalls, via a patience counter fit on 21 training designs, allocating reasoning where it pays rather than uniformly across all iterations. On three test designs unseen during training, the effort policy lowers the FoM by 22–28% with Opus 4.6 and by 18–34% with GPT-5.5, where the best fixed effort reaches 20–24% and 19–29%, respectively, at equal normalized cost. Ares closes on average 91% of the gap from an LLM-drafted multiply-accumulate unit to its highly hand-optimized counterpart. It also reaches a 5% lower FoM than state-of-the-art Dr. RTL at only 35% of its cost.",
+   "authors": [
+    "Stef Cuyckens",
+    "M. Jivanescu",
+    "Jun Yin",
+    "Chao Fang",
+    "Marian Verhelst"
+   ],
+   "published": "2027-01-24",
+   "url": "https://doi.org/10.1145/3840404.3848175",
+   "pdf": "https://doi.org/10.1145/3840404.3848175",
+   "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "doi:10.1145/3840404.3848311",
+   "title": "HINT: Toward an Executable Hardware-Intent Intermediate Representation Layer for LLM-Driven RTL Generation",
+   "abstract": "Generating implementation-quality RTL with large language models (LLMs) remains difficult because direct generation must resolve microarchitecture while simultaneously producing and debugging low-level code. We present HINT, an executable hardware-intent intermediate representation layer between behavioral specifications or executable oracles and RTL. HINT makes RTL-relevant microarchitecture explicit, supports pre-RTL checking, and supplies explicit RTL-lowering obligations. We evaluate HINT using both a minimal single-agent flow and a full staged workflow. Across seven operator cases, the HINT-mediated route, with no post-synthesis QoR refinement, produces contract-compliant synthesizable RTL on 7/7 cases; Direct C2RTL and C2HLSC apply to five cases and succeed on 5/5 and 1/5, respectively. Under matched Design Compiler synthesis, HINT reduces area by 5.0%–26.2% relative to five manual RTL implementations and by 8.9%–86.1% relative to five accepted Direct C2RTL results. RealBench AES and SDC, together with a Vortex VPU synthesizing to 561.67k μm2, further demonstrate specification-driven, protocol-rich, memory-rich, and hierarchical designs. In the controlled operator study, the HINT-mediated route shows better observed convergence and avoids the severe implementation-quality degradation seen in several direct-generation results.",
+   "authors": [
+    "Tairan Cheng",
+    "Yi Liu",
+    "Dongsheng Zuo",
+    "Zhengyuan Shi",
+    "Hongji Zhang",
+    "Xiangfei Hu",
+    "Maoshuo He",
+    "Hao Yan",
+    "Qiang Xu"
+   ],
+   "published": "2027-01-24",
+   "url": "https://doi.org/10.1145/3840404.3848311",
+   "pdf": "https://doi.org/10.1145/3840404.3848311",
+   "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "doi:10.1145/3840404.3861072",
+   "title": "GarageWorks: A Shared Testbench Abstraction for RTL Simulation and FPGA Testing",
+   "abstract": "Hardware specialization is increasingly important for addressing performance and efficiency limitations of general-purpose computing. FPGA-based testing enables faster execution of extensive test suites than software RTL simulation, but the two environments typically require separate testbenches and infrastructure. We present GarageWorks (GWS), an open-source framework that enables verification code reuse across RTL simulation and physical FPGA testing. GWS transforms a shared cocotb/Python testbench into an FPGA-compatible program through source-to-source translation, adapting calling semantics while preserving verification logic. Synthesizable GarageWorks Command Dispatchers (GWCDs) handle cycle-sensitive operations, providing lightweight verification infrastructure without requiring a complete processor-based system-on-chip (SoC). GWS integrates automated workflow orchestration, LLM-assisted GWCD generation, and a Model Context Protocol (MCP) interface for external automation. Using Claude Code as an MCP client, we demonstrate agent-driven benchmark and verification-test generation, RTL defect identification and correction, and iterative verification across RTL simulation and physical FPGA testing. For GWS-compatible testbenches, the framework eliminates the need for independently maintained simulation and FPGA testbenches, enabling automated testbench development, cross-backend verification, and debugging of both RTL designs and verification code.",
+   "authors": [
+    "Kazutomo Yoshii"
+   ],
+   "published": "2027-01-24",
+   "url": "https://doi.org/10.1145/3840404.3861072",
+   "pdf": "https://doi.org/10.1145/3840404.3861072",
+   "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "doi:10.1145/3840404.3848272",
+   "title": "SCALE: Self-Supervised Constraint-Aware Layout Generation for Local P&R DRV Fixing at Advanced Nodes",
+   "abstract": "As semiconductor manufacturing advances toward sub-2nm nodes, local place-and-route (P&R) design-rule violation (DRV) fixing is increasingly limited by complex rule interactions, dense multi-layer routing geometries, and foundry-specific constraints. While Large Language Models (LLMs) have demonstrated strong capabilities in EDA scripting and documentation, their application to visual layout understanding is largely unexplored: diagnosing DRC violations from layout imagery demands precise geometric reasoning and foundry-specific rule knowledge absent from general-purpose VLMs. We propose SCALE , a framework with a self-supervised layout-generation stage for local DRV fixing. Multi-layer layout geometry is serialized into structured text, and a fine-tuned language model reconstructs randomly masked polygons from surrounding BEOL context alone, without violation labels. At inference, natural-language rule constraints and high-temperature sampling steer generation toward diverse, violation-prone variants, which an industrial signoff DRC checker validates and annotates into layout–violation pairs for fine-tuning a domain-adapted DRC-VLM. This VLM provides rule-aware geometric guidance for local DRV repair, boosting state-of-the-art agents’ solve rates by +12–25% (up to 97%) on 100 real sub-2 nm cases spanning enclosure, spacing, width, and color-spacing violations.",
+   "authors": [
+    "Chia-Tung Ho",
+    "Haoyu Yang",
+    "G.-S. Zhou",
+    "Yoshi Nishi",
+    "Yaguang Li",
+    "Walker Turner",
+    "Cunxi Yu",
+    "Yiran Chen",
+    "Brucek Khailany"
+   ],
+   "published": "2027-01-24",
+   "url": "https://doi.org/10.1145/3840404.3848272",
+   "pdf": "https://doi.org/10.1145/3840404.3848272",
+   "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
+   "source": "OpenAlex",
+   "tags": [
+    "B-rep/几何",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "arxiv:2612.48742",
+   "title": "Two Failure Modes, Two Judges: Breaking the Plausibility Catch-22 in Context-Aware Decoding",
+   "abstract": "Context-aware decoding (CAD) steers language models toward contradicting passages by subtracting context-free logits, yet breaks down under strong parametric priors. When a large model is prior-locked onto memorized knowledge, its own probability cannot separate true overrides from noise, while self-subtraction degrades clean retrieval-augmented generation (RAG) and reasoning. We uncover a within-task role reversal across these two failure modes: a frozen small sibling (4.5x-23x smaller) judges memory-override plausibility more reliably than the large model (AUROC 0.85-0.92 vs. 0.30-0.63 on MemoTrap, 0.77-0.87 vs. 0.69-0.85 on FaithEval-CF), whereas authority inverts on Qwen3 reasoning. We exploit this asymmetry in WitnessRoute (WR), a training-free lazy deferral decoder that defaults to the large model, invokes its context-free pass only on plausible witness disagreements, and defers under prior lock with positive lift. Paired with a zero-parameter prior-agreement guard (WR-GS0) and four-layer 4K routing across 11 pairs (Qwen3, Llama-3, Gemma-2, Qwen3-32B, MoE Qwen4-35B-A3B), WR-GS0 recovers +8.1 pp mean closed-set prior-lock gain on primary pairs (up to +14.8 pp; +17.8 pp default WR at -6.0 pp 32B worst drop) within -1.7 pp guardrail drops across all 11 pairs, matching unmasked PureL at 13-28% context-free calls. On open-vocabulary and 4K QA, where masked CAD and NWCAD degrade clean RAG and Llama-3 multi-hop exact match via end-of-sequence self-subtraction, WR-GS0 preserves clean 8B/32B accuracy with modest conflict gains and runs 1.09x-1.58x faster than serial CAD/AdaCAD at 32B.",
+   "authors": [
+    "Shengxi Zhang"
+   ],
+   "published": "2026-12-30",
+   "url": "https://arxiv.org/abs/2612.48742",
+   "pdf": "https://arxiv.org/pdf/2612.48742v1",
+   "venue": "arXiv cs.CL",
+   "source": "arXiv",
+   "tags": [
+    "CAD 生成"
+   ],
+   "score": 1,
+   "first_seen": "2026-12-31"
+  },
   {
    "id": "arxiv:2612.44367",
    "title": "Agentic AI in System-on-Chip Design and Verification: A Survey",
@@ -202,7 +421,7 @@
    ],
    "published": "2026-12-24",
    "url": "https://arxiv.org/abs/2612.40697",
-   "pdf": "https://arxiv.org/pdf/2612.40697v1",
+   "pdf": "https://arxiv.org/pdf/2612.40697v2",
    "venue": "arXiv cs.AR, cs.AI",
    "source": "arXiv",
    "tags": [
@@ -2691,6 +2910,32 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "doi:10.1038/s41597-026-08663-5",
+   "title": "A multimodal 3D dataset of an oil and gas non-operational replica",
+   "abstract": "High-quality reality-capture datasets of industrial environments are scarce, and open-access availability is limited due to confidentiality constraints, particularly in the Oil and Gas (O&G) sector. We present the Non-Operational ReplicA (NORA) dataset, an open-access multimodal dataset of a single full-scale, non-operational (O&G)-like industrial replica. It comprises approximately 11 GB of data, including a terrestrial laser-scanned point cloud with approximately 152 million semantically and instance-annotated points. It also includes a 3D CAD model, Piping and Instrumentation Diagram (P&ID), and panoramic imagery. These modalities describe the same asset with explicit links between them, but do not directly form a fully cross-registered benchmark at the object level. NORA contains over 250 object instances, including valves, piping systems, tanks, pumps, and structural elements, reflecting characteristics of industrial scenes such as occlusion and complex geometries. As part of its validation, benchmarking results using segmentation models are provided as reference baselines for comparison. The dataset provides a static multimodal reference intended to support research in 3D segmentation, digital twin development and validation, asset monitoring, and robotics. To support these uses, it is released with standardized annotations, rich metadata, and persistent versioning in accordance with FAIR principles to facilitate reuse and interoperability.",
+   "authors": [
+    "Eduardo Farinati Leite",
+    "Pedro Sidra de Freitas",
+    "Alexandre Ribeiro Frasson",
+    "Ezequiel Eric Olejaz Freire",
+    "Cláudio Rosito Jung",
+    "João Francisco Valiati",
+    "Alessandra da Silva Harrison"
+   ],
+   "published": "2026-12-30",
+   "url": "https://doi.org/10.1038/s41597-026-08663-5",
+   "pdf": "https://www.nature.com/articles/s41597-026-08663-5_reference.pdf",
+   "venue": "Scientific Data",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "arxiv:2612.03410",
    "title": "Gradus: Reaching Hard-to-Hit Functional Coverage Targets via Contract-Guided Waypoints",
    "abstract": "Functional coverage closure in register-transfer-level (RTL) verification is often bottlenecked by a long tail of hard-to-hit cross-coverage targets. Reaching these targets requires coupled configuration states, sequential prerequisites, and cycle-accurate events to line up at one sampling event. Simulation and fuzzing rarely align such tightly constrained combinations, whereas bounded model checking (BMC) suffers from state-space explosion at deep sequential bounds. We present Gradus, a semi-formal large language model (LLM) agent framework that closes hard-to-hit functional coverage targets via contract-guided waypoints. From statically sliced RTL context, Gradus formulates lightweight agentic contracts to detect and resolve waypoint orderings that conflict with RTL guards, realizing segments via simulation while solving tight transitions with localized BMC. By extracting verified transitions into a persistent Kernel Memory with counterexample-guided refinement, Gradus reuses valid stimulus fragments across coupled targets and amortizes verification effort. Gradus closes an average of 94.4% of RISC-V processor targets and 92.1% of IP targets while reducing token usage and runtime by up to 48.5% and 40.9% relative to state-of-the-art agentic baselines.",
@@ -2707,32 +2952,6 @@
    "tags": [
     "测试/评测",
     "EDA/芯片",
-    "LLM/智能体"
-   ],
-   "score": 6,
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "doi:10.1038/s41597-026-08663-5",
-   "title": "A multimodal 3D dataset of an oil and gas non-operational replica",
-   "abstract": "High-quality reality-capture datasets of industrial environments are scarce, and open-access availability is limited due to confidentiality constraints, particularly in the Oil and Gas (O&G) sector. We present the Non-Operational ReplicA (NORA) dataset, an open-access multimodal dataset of a single full-scale, non-operational (O&G)-like industrial replica. It comprises approximately 11 GB of data, including a terrestrial laser-scanned point cloud with approximately 152 million semantically and instance-annotated points. It also includes a 3D CAD model, Piping and Instrumentation Diagram (P&ID), and panoramic imagery. These modalities describe the same asset with explicit links between them, but do not directly form a fully cross-registered benchmark at the object level. NORA contains over 250 object instances, including valves, piping systems, tanks, pumps, and structural elements, reflecting characteristics of industrial scenes such as occlusion and complex geometries. As part of its validation, benchmarking results using segmentation models are provided as reference baselines for comparison. The dataset provides a static multimodal reference intended to support research in 3D segmentation, digital twin development and validation, asset monitoring, and robotics. To support these uses, it is released with standardized annotations, rich metadata, and persistent versioning in accordance with FAIR principles to facilitate reuse and interoperability.",
-   "authors": [
-    "Eduardo Farinati Leite",
-    "Pedro Sidra de Freitas",
-    "Alexandre Ribeiro Frasson",
-    "Ezequiel Eric Olejaz Freire",
-    "Cláudio Rosito Jung",
-    "João Francisco Valiati",
-    "Alessandra da Silva Harrison"
-   ],
-   "published": "2026-12-02",
-   "url": "https://doi.org/10.1038/s41597-026-08663-5",
-   "pdf": "https://www.nature.com/articles/s41597-026-08663-5_reference.pdf",
-   "venue": "Scientific Data",
-   "source": "OpenAlex",
-   "tags": [
-    "测试/评测",
-    "B-rep/几何",
     "LLM/智能体"
    ],
    "score": 6,
@@ -3512,6 +3731,27 @@
    "first_seen": "2026-11-30"
   },
   {
+   "id": "doi:10.1145/3840404.3860925",
+   "title": "LLM-Assisted Verilog Code Refinement for Efficient RTL Clock Gating",
+   "abstract": "RTL clock gating is a popular technique for reducing clock power at the early design stage. Iterative updates of Verilog code, clock-gating inference, and analysis of clock-gating efficiency (CGE) are time-consuming and pose challenges to RTL designers. LLM-assisted automatic refinement of Verilog code for improving CGE is proposed. Since CGE and power depend on switching activity, LLMs generate Idle, Typical, and Peak workloads of the design, one of which is selected by the user as the optimization target. Four LLM clock-gating agents, each given a guideline for a particular clock-gating technique, then sequentially refine the Verilog code, focusing on the registers with low flop-gating efficiency (FGE) under the selected workload. Code updates are accepted only if they are functionally equivalent and reduce post-synthesis power without violating area and timing constraints. Experimental results with five RTL designs show an average FGE improvement of 12.1%p and an average power reduction of 23.6% (up to 59.3%) under the selected workloads, compared to the original Verilog code, outperforming a commercial tool and an LLM baseline, which achieve average power reductions of only 4.1% and 8.6%, respectively.",
+   "authors": [
+    "Geuna Chang",
+    "Seohyun Kim",
+    "Youngsoo Shin"
+   ],
+   "published": "2027-01-24",
+   "url": "https://doi.org/10.1145/3840404.3860925",
+   "pdf": "https://doi.org/10.1145/3840404.3860925",
+   "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
+   "source": "OpenAlex",
+   "tags": [
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 2,
+   "first_seen": "2026-11-29"
+  },
+  {
    "id": "doi:10.3389/fphar.2026.2019493",
    "title": "Molecular mechanisms of DEHP-associated neuroblastoma: an integrated network toxicology and molecular experimental investigation",
    "abstract": "Objective The study aimed to investigate the molecular mechanisms underlying neuroblastoma (NB) associated with Di(2-ethylhexyl) phthalate (DEHP) exposure. Methods DEHP-related target genes were downloaded from public databases. Differential expression analysis and WGCNA were performed to identify NB-related target genes. Enrichment analysis was performed to reveal the function of DEHP-associated NB target genes. Then, machine learning was performed to identify the core genes, the binding ability between DEHP and core genes was predicted by molecular docking. Finally, the protein expression and the effects of the top core gene in NB cell proliferation, migration, and invasion were validated. Results In this study, 24 DEHP-associated genes linked to the MYCN -amplified NB subtype were identified. Enrichment analysis indicated that these genes primarily associated with GABA−gated chloride ion channel activity, GABA receptor activity, and chemical carcinogenesis −reactive oxygen species. The machine learning results showed that seven genes (ALKBH2, CAD, ELOVL6, MAPK11, SGK2, PHGDH, GABRA5) in the random forest (RF) model were the core genes of DEHP affecting NB. SHAP analysis demonstrated PHGDH exerted the greatest contribution among these genes. Molecular docking predicted favourable binding interactions between DEHP and all seven hub genes. Experiments showed that PHGDH protein levels were significantly higher in MYCN -amplified NB tissues. After treatment of NB cells with the PHGDH inhibitor NCT-503, the proliferation, migration, and invasion abilities of NB cells were inhibited. Conclusion Our findings suggest that DEHP may be correlated with the progression of MYCN -amplified NB. PHGDH and relevant downstream signalling pathways represent candidate mediators.",
@@ -3614,27 +3854,6 @@
     "EDA/芯片"
    ],
    "score": 5,
-   "first_seen": "2026-11-29"
-  },
-  {
-   "id": "doi:10.48550/arxiv.2611.29461",
-   "title": "LLM-Assisted Verilog Code Refinement for Efficient RTL Clock Gating",
-   "abstract": "RTL clock gating is a popular technique for reducing clock power at the early design stage. Iterative updates of Verilog code, clock-gating inference, and analysis of clock-gating efficiency (CGE) are time-consuming and pose challenges to RTL designers. LLM-assisted automatic refinement of Verilog code for improving CGE is proposed. Since CGE and power depend on switching activity, LLMs generate Idle, Typical, and Peak workloads of the design, one of which is selected by the user as the optimization target. Four LLM clock-gating agents, each given a guideline for a particular clock-gating technique, then sequentially refine the Verilog code, focusing on the registers with low flop-gating efficiency (FGE) under the selected workload. Code updates are accepted only if they are functionally equivalent and reduce post-synthesis power without violating area and timing constraints. Experimental results with five RTL designs show an average FGE improvement of 12.1 percentage points and an average power reduction of 23.6% (up to 59.3%) under the selected workloads, compared to the original Verilog code, outperforming a commercial tool and an LLM baseline, which achieve average power reductions of only 4.1% and 8.6%, respectively.",
-   "authors": [
-    "Geuna Chang",
-    "Seohyun Kim",
-    "Youngsoo Shin"
-   ],
-   "published": "2026-11-22",
-   "url": "https://doi.org/10.48550/arxiv.2611.29461",
-   "pdf": "https://arxiv.org/pdf/2611.29461",
-   "venue": "arXiv",
-   "source": "OpenAlex",
-   "tags": [
-    "EDA/芯片",
-    "LLM/智能体"
-   ],
-   "score": 2,
    "first_seen": "2026-11-29"
   },
   {
@@ -4142,6 +4361,32 @@
    "first_seen": "2026-11-23"
   },
   {
+   "id": "doi:10.26599/jicv.2026.9210110",
+   "title": "VISTA+: Mesh-based single-view novel view synthesis and computer-aided design-based foreground composition for synthetic driving-scene generation",
+   "abstract": "Synthetic data have emerged as a promising solution for alleviating data scarcity in autonomous driving, especially in cold-start and corner-case scenarios. However, existing synthetic data generation methods still face a trade-off between photorealistic fidelity and engineering scalability. This study proposes VISTA+, a framework for synthetic driving-scene generation that combines mesh-based single-view novel view synthesis (NVS) of static backgrounds with computer-aided design (CAD)-based foreground rendering and foreground-background composition. Unlike multiview neural reconstruction methods, VISTA+ avoids large-scale multiview scene reconstruction while still requiring camera calibration and source-to-target relative poses, thereby reducing engineering complexity. Specifically, we improved mesh-based background NVS by incorporating foreground inpainting, dense depth supervision, structural pretraining, and joint depth-offset prediction. Dynamic foreground objects were rendered using CAD assets under estimated environmental lighting and were then integrated with generated backgrounds through image harmonization. Experiments on the KITTI Vision Benchmark Suite and nuScenes demonstrated that VISTA+ outperformed representative single-view NVS baselines in terms of the peak signal-to-noise ratio (PSNR) and structural similarity index measure (SSIM). Furthermore, synthetic data generated by VISTA+ consistently improved the performance of multiple downstream three-dimensional (3D) object detection models, demonstrating the downstream utility and functional realism of the generated driving scenes.",
+   "authors": [
+    "Song Zhang",
+    "Ruibo Wang",
+    "Jian Li",
+    "Wenxiu Shi",
+    "Huiping Zhu",
+    "Ruo Jia",
+    "Ziyu Lin",
+    "Haiquan Liu"
+   ],
+   "published": "2026-12-29",
+   "url": "https://doi.org/10.26599/jicv.2026.9210110",
+   "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JICV.2026.9210110.pdf",
+   "venue": "Journal of Intelligent and Connected Vehicles",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "B-rep/几何"
+   ],
+   "score": 5,
+   "first_seen": "2026-11-22"
+  },
+  {
    "id": "doi:10.5281/zenodo.24407073",
    "title": "ArchitectOS v79.0: An Offline-First, Geometry-Locked Computational Architecture and Local AI Orchestration Platform",
    "abstract": "Contemporary generative AI tools for architecture predominantly rely on cloud-hosted, prompt-driven diffusion models that lack deterministic geometric fidelity, local regulatory awareness, and data privacy. This paper presents ArchitectOS (v79.0), an offline-first computational architecture platform designed to orchestrate parametric multi-floor plan synthesis, 2D/3D CAD and BIM processing (DXF, DWG, IFC4, OBJ, GLB), and locally executed generative rendering. Unlike text-only image generators, ArchitectOS enforces a geometry-before-pixels paradigm: natural-language architectural briefs (with native Persian language support) and site surveys (Krocki) are first compiled into typed structural geometry (BuildingProjectResultV3), which subsequently drives depth- and line-art-conditioned local diffusion workflows via ComfyUI and local vision/language models via Ollama. We detail the system's dual-process Flask architecture, contract-based orchestration gates, fail-closed execution boundaries, and dual-source regulatory provenance framework. Based on a repository-grounded technical audit, we report verified release-acceptance results (77/77 passing architectural and isolation checks), scoped offline security test baselines, and an explicit account of current engineering limitations.",
@@ -4178,31 +4423,6 @@
     "B-rep/几何"
    ],
    "score": 5,
-   "first_seen": "2026-11-22"
-  },
-  {
-   "id": "doi:10.26599/jicv.2026.9210110",
-   "title": "VISTA+: Mesh-based single-view novel view synthesis and CAD-based foreground composition for synthetic driving-scene generation",
-   "abstract": "Synthetic data has emerged as a promising solution for alleviating data scarcity in autonomous driving, especially in cold-start and corner-case scenarios. However, existing synthetic data generation methods still face a trade-off between photorealistic fidelity and engineering scalability. This paper proposes VISTA+, a framework for synthetic driving-scene generation that combines mesh-based single-view novel view synthesis (NVS) of static backgrounds with computer-aided design (CAD)-based foreground rendering and foreground-background composition. Unlike multi-view neural reconstruction methods, VISTA+ avoids large-scale multi-view scene reconstruction, while still requiring camera calibration and source-to-target relative poses, thereby reducing engineering complexity. Specifically, we improve mesh-based background NVS by incorporating foreground inpainting, dense depth supervision, structural pretraining, and joint depth-offset prediction. Dynamic foreground objects are rendered using CAD assets under estimated environmental lighting and are then integrated with generated backgrounds through image harmonization. Experiments on KITTI and nuScenes demonstrate that VISTA+ outperforms representative single-view NVS baselines in terms of peak signal-to-noise ratio (PSNR) and structural similarity index measure (SSIM). Furthermore, synthetic data generated by VISTA+ consistently improves the performance of multiple downstream three-dimensional (3D) object detection models, demonstrating the downstream utility and functional realism of the generated driving scenes.",
-   "authors": [
-    "Song Zhang",
-    "Ruibo Wang",
-    "Jian Li",
-    "Wenxiu Shi",
-    "Huiping Zhu",
-    "Ruo Jia",
-    "Ziyu Lin",
-    "Haiquan Liu"
-   ],
-   "published": "2026-11-19",
-   "url": "https://doi.org/10.26599/jicv.2026.9210110",
-   "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JICV.2026.9210110.pdf",
-   "venue": "Journal of Intelligent and Connected Vehicles",
-   "source": "OpenAlex",
-   "tags": [
-    "B-rep/几何"
-   ],
-   "score": 1,
    "first_seen": "2026-11-22"
   },
   {
