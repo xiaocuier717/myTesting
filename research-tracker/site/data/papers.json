@@ -1,8 +1,58 @@
 {
- "updated": "2026-12-31T06:23:38+00:00",
- "new_today": 9,
+ "updated": "2027-01-01T06:56:36+00:00",
+ "new_today": 2,
  "errors": [],
  "papers": [
+  {
+   "id": "arxiv:2612.49911",
+   "title": "DraftFormer: Drawing-wide Attention for Panoptic Symbol Spotting in CAD Drawings",
+   "abstract": "Panoptic symbol spotting aims to assign semantic and instance labels to geometric primitives and identify symbol instances in computer-aided design (CAD) drawings. Existing methods typically rely on point- or line-based representations of CAD primitives, facing challenges in capturing the full spatial extent of each primitive while maintaining computational efficiency. We introduce DraftFormer, a raster-vector framework that integrates visual features from a pretrained Vision Transformer (ViT) with geometric representations of CAD primitives. Specifically, we extract ViT features at multiple locations along each primitive and aggregate them into a single primitive-level representation, capturing visual information across each primitive without subdividing it into points or segments. In parallel, a vector branch encodes primitive-level geometric attributes and models inter-primitive relationships through drawing-wide self-attention. The two branches are fused to jointly capture visual appearance, geometric structure, and global contextual information. We further introduce copy-family completion, a training-free post-processing strategy that identifies geometrically identical symbol copies and propagates high-confidence predictions to recover missed instances. On FloorPlanCAD, DraftFormer achieves 89.1 panoptic quality (PQ) without relying on layer, color, or text attributes, surpassing the previously reported best result without CAD-specific metadata by 0.7 points under the conventional evaluation protocol. The model is trained for 50 epochs on a single GPU.",
+   "authors": [
+    "Sungwook Yoon",
+    "Jingdao Chen",
+    "Gunho Sohn",
+    "Jong Won Ma"
+   ],
+   "published": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.49911",
+   "pdf": "https://arxiv.org/pdf/2612.49911v1",
+   "venue": "arXiv cs.CV",
+   "source": "arXiv",
+   "tags": [
+    "测试/评测"
+   ],
+   "score": 4,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2612.46393",
+   "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
+   "abstract": "Scaling artificial intelligence requires increasingly capable and energy-efficient chips. Rising hardware complexity, full-flow verification demands, and costly, irreversible tape-outs at advanced nodes strain engineering capacity. These pressures motivate a shift from AI-assisted electronic design automation (EDA) toward recursive self-improvement (RSI), in which design agents can modify the mechanisms that govern how they learn from feedback. Most RSI research focuses on virtual domains where feedback is inexpensive but rarely grounded in physical outcomes. In chip design, editable and executable design artifacts combined with external verification tools provide objective, reproducible engineering feedback. This survey distinguishes evolution, self-improvement, and recursion. We trace the development of RSI from self-reproducing automata to agents that rewrite their own code. We formalize weak and strong RSI according to whether the meta-level improvement process itself evolves. We propose six levels of chip design automation (L0-L5). At L5, agents can modify their strategies, workflows, tools, code, and memory and retain these changes across tasks. We compare eight application domains to identify four environmental factors that favor RSI in chip design. Mapping academic and industrial systems onto this hierarchy, we find that first-order loops for refining design artifacts are relatively mature and weak second-order loops are emerging. Strong second-order RSI remains an open goal that requires both stronger models and protected verification boundaries. Finally, we review benchmarks for recursive improvement, failure modes of self-modifying systems, and governance mechanisms. We discuss a potential compute flywheel in which better design agents produce more capable chips that, in turn, accelerate the development of better agents.",
+   "authors": [
+    "Biao Shi",
+    "Zhongxin Huang",
+    "Xing 杏 Zhang 张",
+    "Ke Sun",
+    "Chao Gao",
+    "Fengshuo Bai",
+    "Lei Ma",
+    "Yanna Wang",
+    "Hongming Zhang",
+    "Bo Xu"
+   ],
+   "published": "2026-12-29",
+   "url": "https://doi.org/10.48550/arxiv.2612.46393",
+   "pdf": "https://arxiv.org/pdf/2612.46393",
+   "venue": "arXiv",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "EDA/芯片",
+    "LLM/智能体"
+   ],
+   "score": 6,
+   "first_seen": "2027-01-01"
+  },
   {
    "id": "doi:10.1145/3840404.3848213",
    "title": "AgenticPD: A Stage-Aware Agentic Framework for Closed-Loop Physical Design Optimization",
@@ -6965,6 +7015,44 @@
    "first_seen": "2026-10-23"
   },
   {
+   "id": "doi:10.1038/s44172-026-00808-z",
+   "title": "Intelligent generative design framework for semantic driven mechanical design",
+   "abstract": "Mechanical product design integrates functional reasoning, geometric modelling, assembly planning, and engineering validation, yet remains highly dependent on human expertise. Existing large language models lack the spatial reasoning and physical constraint awareness required for engineering-grade design, whereas task-specific neural networks perform well in localised geometric recognition but are restricted to narrowly defined and repetitive tasks. Here we show an Intelligent Generative Design framework that enables autonomous mechanical design from natural-language requirements through biologically inspired coordination of task-specific agents. Integrating multimodal engineering knowledge, the framework decomposes design tasks, performs engineering analysis, generates dimensionally accurate three-dimensional models, infers assembly constraints, and validates kinematic behaviour. Across diverse mechanical systems, the framework produces mechanically consistent designs and completes multi-component tasks beyond standalone large language models. Intelligent Generative Design establishes a framework for practical AI-assisted mechanical product development, with implications spanning intelligent manufacturing, rapid prototyping, and design space exploration within diverse industrial domains.",
+   "authors": [
+    "Yan Shi",
+    "Fangwei Ning",
+    "Jiaxing Lu",
+    "Yishu Cai",
+    "Duc Truong Pham",
+    "Xinze Li",
+    "Xu Xu",
+    "Liman Yang",
+    "Zhibo Sun",
+    "Shaofeng Xu",
+    "Lei Li",
+    "Yanxia Niu",
+    "Xiaomeng Tong",
+    "Jiarui Shang",
+    "Yangyong Wu",
+    "Luhao Wang",
+    "Yushan Ma",
+    "Maolin Cai",
+    "Shaohua Yang",
+    "Yixuan Wang"
+   ],
+   "published": "2026-12-30",
+   "url": "https://doi.org/10.1038/s44172-026-00808-z",
+   "pdf": "https://www.nature.com/articles/s44172-026-00808-z_reference.pdf",
+   "venue": "Communications Engineering",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "LLM/智能体"
+   ],
+   "score": 5,
+   "first_seen": "2026-10-22"
+  },
+  {
    "id": "arxiv:2610.29518",
    "title": "Mitigating Query Shortcuts in Chain-of-Thought with Context-Aware Decoding",
    "abstract": "While Chain-of-Thought (CoT) prompting improves the reasoning performance of large language models (LLMs), recent studies have shown that final answers do not always depend on the generated rationales. In particular, LLMs may rely on query-specific shortcuts rather than the information provided by their reasoning steps. In this paper, we investigate whether context-aware decoding (CAD), an existing contrastive decoding method, can mitigate such shortcut behavior when applied to CoT reasoning. We study this application as Rationale Contrastive Decoding (RCD), which contrasts the next-token distributions conditioned on the query with and without its rationale, amplifying tokens whose likelihood increases due to the rationale. We provide a theoretical interpretation of this decoding rule via a KL-regularized reward-maximization objective. Experiments across five reasoning benchmarks demonstrate that RCD improves answer accuracy over standard CoT. Furthermore, intervention analyses using ground-truth and random rationales reveal that RCD increases the behavioral dependence of final answers on the rationale content. Our findings suggest that contrastive decoding offers a simple, training-free approach to mitigating query shortcuts.",
@@ -7028,44 +7116,6 @@
     "B-rep/几何"
    ],
    "score": 6,
-   "first_seen": "2026-10-22"
-  },
-  {
-   "id": "doi:10.1038/s44172-026-00808-z",
-   "title": "Intelligent generative design framework for semantic driven mechanical design",
-   "abstract": "Mechanical product design integrates functional reasoning, geometric modelling, assembly planning, and engineering validation, yet remains highly dependent on human expertise. Existing large language models lack the spatial reasoning and physical constraint awareness required for engineering-grade design, whereas task-specific neural networks perform well in localised geometric recognition but are restricted to narrowly defined and repetitive tasks. Here we show an Intelligent Generative Design framework that enables autonomous mechanical design from natural-language requirements through biologically inspired coordination of task-specific agents. Integrating multimodal engineering knowledge, the framework decomposes design tasks, performs engineering analysis, generates dimensionally accurate three-dimensional models, infers assembly constraints, and validates kinematic behaviour. Across diverse mechanical systems, the framework produces mechanically consistent designs and completes multi-component tasks beyond standalone large language models. Intelligent Generative Design establishes a framework for practical AI-assisted mechanical product development, with implications spanning intelligent manufacturing, rapid prototyping, and design space exploration within diverse industrial domains.",
-   "authors": [
-    "Yan Shi",
-    "Fangwei Ning",
-    "Jiaxing Lu",
-    "Yishu Cai",
-    "Duc Truong Pham",
-    "Xinze Li",
-    "Xu Xu",
-    "Liman Yang",
-    "Zhibo Sun",
-    "Shaofeng Xu",
-    "Lei Li",
-    "Yanxia Niu",
-    "Xiaomeng Tong",
-    "Jiarui Shang",
-    "Yangyong Wu",
-    "Luhao Wang",
-    "Yushan Ma",
-    "Maolin Cai",
-    "Shaohua Yang",
-    "Yixuan Wang"
-   ],
-   "published": "2026-10-19",
-   "url": "https://doi.org/10.1038/s44172-026-00808-z",
-   "pdf": "https://www.nature.com/articles/s44172-026-00808-z_reference.pdf",
-   "venue": "Communications Engineering",
-   "source": "OpenAlex",
-   "tags": [
-    "测试/评测",
-    "LLM/智能体"
-   ],
-   "score": 5,
    "first_seen": "2026-10-22"
   },
   {
