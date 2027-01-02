@@ -1,8 +1,54 @@
 {
- "updated": "2027-01-01T06:56:36+00:00",
+ "updated": "2027-01-02T06:18:27+00:00",
  "new_today": 2,
  "errors": [],
  "papers": [
+  {
+   "id": "doi:10.21203/rs.3.rs-12244098/v1",
+   "title": "CAD-Harness: An Agent-in-the-Loop Framework for Parametric CAD Design and Physical Verification",
+   "abstract": "Generative artificial intelligence has accelerated automated computer-aided design (CAD), yet most existing pipelines remain limited to isolated single parts evaluated only by geometric overlap. Here we introduce CAD-Harness, an Agent-in-the-Loop (AiL) framework for parametric boundary-representation (B-Rep) CAD generation, multi-part assembly with interactive 3D work instructions, and physics-driven refinement in MuJoCo. Unlike human-in-the-loop (HiL) workflows that require continuous expert steering, CAD-Harness delegates iterative CAD compilation, interference resolution, and physics-guided rework to an autonomous inner loop behind a single upfront Human Review Gate. On blind single-part benchmarks (RealCADBench-V1.0), combining a domain-aware Qwen4-Max visual frontend with DeepSeek 1214 inside CAD-Harness achieves 100.0% strict B-Rep executability and 0.6391 Round-1 / 0.6204 Final Solid intersection over union (IoU) and Chamfer Distance (CD) of 0.53 × 10⁻³ across 20 2D engineering drawings, outperforming standalone DeepSeek 1214 by +0.1407 IoU (6.8× lower geometric error) and exceeding 6.3 Astra (Codex) on Round 1 (0.6252). Same-model ablations show that CAD-Harness alone raises Solid IoU by +67.7% for an edge 3B-active mixture-of-experts (MoE) model (Qwen4-35B-A3B: 0.2491 to 0.4178) on text-to-CAD (N = 30) and +38.0% (0.4494 to 0.6204) for Qwen4-Max + DeepSeek 1214 on 2D drawings (N = 20). On multi-part robots, the framework resolves 1005.63 mm³ of assembly interference and raises 3D assembly sequence accuracy from 30%–50% to 100%. Finally, on a zero-interference 6-degree-of-freedom (6-DOF) robot arm, the agent proposes 18 physical failure test cases, executes four human-selected checkpoints (22.2%) that expose 4/4 baseline failures in MuJoCo, refines only 3/10 links (7/10 stereolithography (STL) link meshes byte-identical by Secure Hash Algorithm 256-bit (SHA-256)), and passes 4/4 on an independent third-party referee with 55.8% less mass (29.9 vs. 67.7 kg) and 57.6% smaller base footprint (560 vs. 860 mm) than 6.3 Astra (Codex).",
+   "authors": [
+    "Zikeng Chen",
+    "Xiaozheng Lai",
+    "Armando Jose Young Zhang",
+    "Xiaoming Zhang"
+   ],
+   "published": "2026-12-31",
+   "url": "https://doi.org/10.21203/rs.3.rs-12244098/v1",
+   "pdf": "https://www.researchsquare.com/article/rs-12244098/v1.pdf?c=1798722935000",
+   "venue": "Research Square",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测",
+    "CAD 生成",
+    "B-rep/几何",
+    "LLM/智能体"
+   ],
+   "score": 7,
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "doi:10.48175/ijarsct-42181",
+   "title": "CiviPilot X Pro: Checked Natural-Language House Planning in Marathi, Hindi and English with Consistent 2D, 3D and CAD Output",
+   "abstract": "A family can describe the house it wants in one sentence, but turning that sentence into a correct floor plan needs drawing skill and usually English. This paper presents the second stage of CiviPilot X Pro, a browser application in which a furnished house is made and changed by text, voice or photo in Marathi, Hindi or English. The language model only proposes rooms, changes or tips in a fixed structure. Ordinary program code repairs the sizes, places doors, windows and furniture, checks the plan and calculates every cost. A built-in planner handles common wishes without any AI service. In tests of this planner, 70 of 84 sentences in three languages were carried out correctly, and 240 of 270 combinations of plot and bedrooms were fulfilled completely. When the rooms of correct plans were shifted and resized at random by up to 2 ft, the checking layer left an overlap in only 5 of 300 plans. Sizes in the exported DXF drawings were equal to those in the house model. The answers of the online language model were tested only with simulated replies. The plans are a starting point for an engineer and not a replacement.",
+   "authors": [
+    "Siddhi Sharad Shinde",
+    "Riya Kamlakar Shinde",
+    "Chetana Bharat Pawar",
+    "Ritu Pundalik Pawar",
+    "P. R. Pingle"
+   ],
+   "published": "2026-12-31",
+   "url": "https://doi.org/10.48175/ijarsct-42181",
+   "pdf": "https://doi.org/10.48175/ijarsct-42181",
+   "venue": "International Journal of Advanced Research in Science, Communication and Technology",
+   "source": "OpenAlex",
+   "tags": [
+    "测试/评测"
+   ],
+   "score": 4,
+   "first_seen": "2027-01-02"
+  },
   {
    "id": "arxiv:2612.49911",
    "title": "DraftFormer: Drawing-wide Attention for Panoptic Symbol Spotting in CAD Drawings",
